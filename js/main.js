@@ -13,6 +13,8 @@ import { initCards, cardPage, branchPage, groupPage, speciesButton, node } from 
 import { setItems, find } from './ui/search.js';
 import { initPerf } from './perf.js';
 import { initWhere, whereChanged } from './ui/where.js';
+import { initStories, intro } from './ui/stories.js';
+import { initDeep } from './ui/deep.js';
 import { tempAt, dayAt, dayText } from './vitals.js';
 
 const STARS = ['dimetrodon', 'tyrannosaurus', 'spinosaurus', 'tiktaalik', 'indohyus', 'basilosaurus', 'archaeopteryx', 'anomalocaris', 'dickinsonia', 'meganeura', 'trilobite', 'woolly-mammoth'];
@@ -43,7 +45,7 @@ export function urlNow() {
   if (['star', 'cousin', 'transition', 'tour'].includes(state.panel)) { const [a, s] = (state.arg || '').split(':'); put(state.panel, a); if (s) put('step', s); } else if (state.panel && state.panel !== 'card') put('page', state.panel + (state.arg ? ':' + state.arg : ''));
   if (old.get('perf')) put('perf', old.get('perf')); return location.pathname + '?' + q.join('&');
 }
-function saveUrl() { clearTimeout(urlTimer); if (state.playing) return; urlTimer = setTimeout(() => history.replaceState(null, '', urlNow()), C.URL_DELAY); }
+function saveUrl() { clearTimeout(urlTimer); if (state.playing || $('#intro')) return; urlTimer = setTimeout(() => history.replaceState(null, '', urlNow()), C.URL_DELAY); }
 
 // ---- moving around ----
 const near = i => { let k = m.index.get(i); for (let s = 0; s < 3 && m.parent[k] >= 0; s++) k = m.parent[k]; return m.src[k].id; };
@@ -69,7 +71,7 @@ pages.search = async () => ({
   }
 });
 export const menu = [];                                                   // { title, items: [[page, label]] }
-pages.home = pages.menu = async () => ({ title: S.menu, html: menu.map(s => `<h3>${s.title}</h3><ul class="list">${s.items.map(([p, t, sub]) => `<li><button data-go="${p}"><span>${esc(t)}${sub ? `<br><small>${esc(sub)}</small>` : ''}</span></button></li>`).join('')}</ul>`).join('') });
+pages.menu = async () => ({ title: S.menu, html: menu.map(s => `<h3>${s.title}</h3><ul class="list">${s.items.map(([p, t, sub]) => `<li><button data-go="${p}"><span>${esc(t)}${sub ? `<br><small>${esc(sub)}</small>` : ''}</span></button></li>`).join('')}</ul>`).join('') });
 pages.legend = async () => ({ title: S.legend, html: `<h2>${S.legend}</h2><p>Time runs from left to right. The tall white line is the moment you have chosen.</p><ul>
   <li><b>Bright lines</b> are lineages alive at that moment. <b>Dim lines</b> had already ended. <b>Faint lines</b> to the right are still to come.</li><li><b>Solid line:</b> the time between the oldest and the youngest known record. It fades where the date is uncertain.</li>
   <li><b>Dotted line:</b> no fossils yet, but the lineage must have existed, because its relatives did. A split between two lineages is usually older than the first fossil of either.</li><li><b>Dashed upright line:</b> a split nobody has dated. Only the limits are known, so its place on the tree is a guess between them.</li>
@@ -107,13 +109,16 @@ async function boot() {
   subscribe(changed);
   // the card texts, needed for the panel
   const [cards, pics, sils, sources, notes] = await Promise.all(['cards.json', 'pictures.json', 'silhouettes.json', 'sources.json', 'notes.json'].map(load));
-  initCards(m, { cards: cards.cards, pics, sils, sources, notes }); setItems(searchItems(notes)); menu.push({ title: 'Look things up', items: [['search', S.search], ['legend', S.legend]] });
+  initCards(m, { cards: cards.cards, pics, sils, sources, notes }); setItems(searchItems(notes)); menu.push({ title: 'Stories', items: [['tours', 'Tours'], ['transitions', 'Great transitions'], ['stars', 'Full stories'], ['events', 'What happened when'], ['today', 'Today’s losses']] },
+    { title: 'Things to do', items: [['cousin', 'Meet your cousin'], ['walk', 'Walk home'], ['together', 'Who lived together?'], ['twice', 'Invented twice'], ['puzzle', 'Daily puzzle']] },
+    { title: 'Look things up', items: [['search', S.search], ['list', S.list], ['legend', S.legend], ['simplified', S.simplified], ['sources', S.credits]] });
   await startParts(cards.cards); ready = true; const u = readUrl(); Object.assign(state, u); resize(); changed({ t: 1, id: 1, focus: 1, view: 1, lost: 1, straight: 1, playing: 1, panel: 1, marks: 1 }); initPerf(new URLSearchParams(location.search).get('perf') === '1');
-  load('events.json').then(e => setEvents(e.events)); Promise.all([load('icons.json'), picture('data/img/icons.webp')]).then(([map, img]) => setIcons(img, map));
+  if (!location.search.replace(/[?&]perf=1/, '') && !store.data.seen) intro();
+  Promise.all([load('icons.json'), picture('data/img/icons.webp')]).then(([map, img]) => setIcons(img, map));
 }
 const picture = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
 async function startParts(cards) {
-  await initWhere(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
+  await initWhere(m, cards); setEvents(await initStories(m)); await initDeep(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
   $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) set({ view: b.dataset.view, panel: null }); }; for (const b of document.querySelectorAll('#tabs button')) b.textContent = S.tabs[b.dataset.view];
   const order = ['tree', 'globe', 'vitals']; let from = null;                        // swiping works on the tabs and the header only
   for (const el of [$('#tabs'), $('#top')]) { el.addEventListener('pointerdown', e => { from = e.clientX; }); el.addEventListener('pointerup', e => { if (from === null || mode !== 'phone') return; const d = e.clientX - from; from = null; if (Math.abs(d) > 60) set({ view: order[Math.max(0, Math.min(2, order.indexOf(state.view) - Math.sign(d)))] }); }); }

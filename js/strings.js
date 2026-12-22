@@ -37,7 +37,7 @@ export const S = {
   kin: 'Closest relatives in this tree', ranks: 'Traditional ranks', how: 'How do we know?', sources: 'Sources', credit: 'Picture', take: 'Take me there', full: 'Full story', walk: 'Walk home', compare: 'Meet your cousin', share: 'Copy link', copied: 'Copied',
   rank: { domain: 'Domain', kingdom: 'Kingdom', phylum: 'Phylum', class: 'Class', order: 'Order', family: 'Family', genus: 'Genus' },
   slab: f => 'Illustration in fossil style.' + (f ? ' Real fossils of this species: ' + f + '.' : ''), plate: 'Drawn from an outline.', relative: 'Outline of a relative', sameGenus: n => 'Outline of ' + n + ', from the same genus',
-  outlineBy: (who, lic) => `Outline by ${who}, ${lic}, from PhyloPic. Changed: shaded and drawn as an engraving.`, noPicture: 'No free outline found yet',
+  outlineBy: (who, lic) => `Outline by ${who}, ${lic}, from PhyloPic. Changed: shaded and shaded by us.`, noPicture: 'No free outline found yet',
   conf: [null, ['Well established', 'many independent lines of evidence'], ['Good estimate', 'the range may shift'], ['Debated', 'serious disagreement'], ['Best guess', 'very little evidence']],
   split: 'Its branches split', splitIn: 'Living members share an ancestor', undated: (a, b) => `Not dated; somewhere ${between(a, b)}.`, holds: (n, l) => `${n} species in this tree, ${l} of them living.`, inside: 'Splits into', partOf: 'Part of', show: 'Show on the tree', noSplit: 'No published date found.',
   range95: 'Published range', midpoint: 'The study gives a range only. The tree draws the middle of it.',

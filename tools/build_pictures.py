@@ -111,4 +111,4 @@ if __name__ == '__main__':
         total += os.path.getsize(f); big = max(big, os.path.getsize(f))
     old['note'] = 'Made from the silhouettes by tools/build_pictures.py. style: plate = living, stone = extinct. Credit and licence: see the same id in silhouettes.json; state that the outline was changed. CC BY-SA silhouettes give CC BY-SA pictures.'
     json.dump(old, open(P, 'w'), ensure_ascii=False, indent=1)
-    print('made', len(sys.argv[1:] or credited), '|', total // 1024, 'KB total, largest', big // 1024, 'KB')
+    print("made", len(sys.argv[1:] or credited), '|', total // 1024, 'KB total, largest', big // 1024, 'KB')

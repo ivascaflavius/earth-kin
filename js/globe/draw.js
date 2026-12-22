@@ -55,12 +55,12 @@ function land(c, L, t, cx, cy, r) {
     if (t > L.from[i] || t < L.to[i]) continue; const a = L.start[i], n = L.start[i + 1] - a; let on = false;
     for (let j = 0; j <= n; j++) { const q = (a + j % n) * 3; if (P[q + 2] <= 0) { on = false; continue; } const x = cx + P[q] * r, y = cy - P[q + 1] * r; if (on) c.lineTo(x, y); else c.moveTo(x, y); on = true; }
   }
-  c.strokeStyle = BONE; c.lineWidth = 2.6; if (t > C.MAP_UNCERTAIN) c.setLineDash([4, 4]); c.stroke(); c.setLineDash([]); c.fillStyle = LAND; c.beginPath();
+  c.strokeStyle = BONE; c.lineWidth = 3.4; if (t > C.MAP_UNCERTAIN) c.setLineDash([4, 4]); c.stroke(); c.setLineDash([]); c.fillStyle = LAND; c.beginPath();
   for (let i = 0; i < L.n; i++) {                                               // hidden points slide to the rim, so shapes close along it
     if (t > L.from[i] || t < L.to[i]) continue; const a = L.start[i], b = L.start[i + 1]; let any = false; for (let j = a; j < b; j++) if (P[j * 3 + 2] > 0) { any = true; break; } if (!any) continue;
     for (let j = a; j < b; j++) { let x = P[j * 3], y = P[j * 3 + 1]; if (P[j * 3 + 2] < 0) { const l = 1 / (Math.hypot(x, y) || 1); x *= l; y *= l; } if (j === a) c.moveTo(cx + x * r, cy - y * r); else c.lineTo(cx + x * r, cy - y * r); } c.closePath();
   }
-  c.fill('nonzero');
+  c.fill('nonzero'); c.strokeStyle = LAND; c.lineWidth = 1.3; c.stroke();                // closes hairline gaps between the pieces
 }
 function pin(c, x, y, r, on) { c.globalAlpha = on ? 1 : .45; c.fillStyle = BONE; c.strokeStyle = '#000'; c.lineWidth = 1.4; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.stroke(); c.globalAlpha = 1; }
 function flag(c, x, y, name) { c.strokeStyle = BONE; c.fillStyle = BONE; c.lineWidth = 2; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y - 22); c.stroke(); c.beginPath(); c.arc(x, y - 24, 5, 0, 7); c.fill(); c.font = `600 13px ${S.sans}`; c.textBaseline = 'middle'; c.textAlign = 'left'; const w = c.measureText(name).width; c.fillStyle = '#000c'; c.fillRect(x + 8, y - 34, w + 8, 20); c.fillStyle = BONE; c.fillText(name, x + 12, y - 23.5); }

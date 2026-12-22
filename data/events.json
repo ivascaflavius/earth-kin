@@ -1,14 +1,5 @@
 {
- "status": "14 of about 30 planned events; texts not written",
- "missing": [
-  "Snowball Earth ice ages",
-  "other ice ages",
-  "Chicxulub impact detail",
-  "supercontinents",
-  "our species",
-  "Great Ordovician diversification",
-  "Cambrian explosion"
- ],
+ "note": "from and to in million years ago. speciesLossPct is a published estimate and never computed from our tree.",
  "events": [
   {
    "id": "last-common-ancestor",
@@ -16,21 +7,61 @@
    "title": "Last common ancestor of everything alive",
    "from": 4519,
    "to": 4477,
-   "node": "life",
+   "text": "Every living thing we know of shares ancestors. One study traced their genes back to a last common ancestor soon after the Earth formed. Many other estimates are younger, so this date is debated. It was not the first life, only the last ancestor that everything alive today has in common.",
    "src": [
     "betts-2018"
-   ]
+   ],
+   "species": [
+    "e-coli",
+    "human"
+   ],
+   "node": "life",
+   "conf": 3
+  },
+  {
+   "id": "first-traces",
+   "type": "origin",
+   "title": "Oldest clear signs of life",
+   "from": 3480,
+   "to": 3480,
+   "text": "Rocks in Western Australia hold stromatolites, layered mounds built by microbes, that are 3.48 billion years old. They are the oldest life that is known directly. Older rocks hold possible traces, such as graphite in Greenland from 3.7 billion years ago, but those are harder to read.",
+   "src": [
+    "wp-earliest-life"
+   ],
+   "species": [
+    "prochlorococcus"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "huronian",
+   "type": "environment",
+   "title": "Three very old ice ages",
+   "from": 2400,
+   "to": 2100,
+   "text": "Rocks from this time show three cold periods. They fall at about the same time as the rise of oxygen, which probably removed gases that had kept the planet warm. Only one known ice age is older.",
+   "src": [
+    "wp-huronian"
+   ],
+   "species": [],
+   "conf": 2
   },
   {
    "id": "great-oxidation",
    "type": "environment",
    "title": "Oxygen builds up in the air",
-   "from": 2400,
-   "to": 2400,
-   "approx": true,
+   "from": 2460,
+   "to": 2000,
+   "text": "Cyanobacteria release oxygen when they use light to split water. For a long time rocks and gases used it up. From about 2.4 billion years ago oxygen stayed in the air, which had held practically none before. For many microbes of that time oxygen was a poison. Later life came to depend on it.",
    "src": [
+    "wp-goe",
     "betts-2018"
-   ]
+   ],
+   "species": [
+    "prochlorococcus",
+    "gloeomargarita"
+   ],
+   "conf": 2
   },
   {
    "id": "mitochondria",
@@ -38,9 +69,17 @@
    "title": "Bacteria move in and become mitochondria",
    "from": 2053,
    "to": 1210,
+   "text": "An archaeal cell took in a bacterium that could use oxygen, and the two stayed together. The bacterium became the mitochondrion. Yours still carry their own DNA. How and in which order the steps happened is disputed.",
    "src": [
-    "betts-2018"
-   ]
+    "betts-2018",
+    "wp-eukaryogenesis",
+    "wp-mito"
+   ],
+   "species": [
+    "asgard",
+    "rickettsia"
+   ],
+   "conf": 3
   },
   {
    "id": "complex-cells",
@@ -48,10 +87,17 @@
    "title": "Living complex cells share an ancestor",
    "from": 1842,
    "to": 1210,
-   "node": "eukaryota",
+   "text": "All animals, plants, fungi, algae and amoebas descend from one kind of complex cell. It already had a nucleus, mitochondria and sex. The date is a wide range, because fossils this old are few and small.",
    "src": [
-    "betts-2018"
-   ]
+    "betts-2018",
+    "wp-eukaryogenesis"
+   ],
+   "species": [
+    "giardia",
+    "euglena"
+   ],
+   "node": "eukaryota",
+   "conf": 2
   },
   {
    "id": "chloroplasts",
@@ -59,9 +105,31 @@
    "title": "Cyanobacteria move in and become chloroplasts",
    "from": 1774,
    "to": 1118,
+   "text": "A complex cell took in a cyanobacterium, which went on using light to make food. It became the chloroplast. Almost every chloroplast alive today, in plants and in algae, goes back to this one event. Some algae then took in other algae.",
    "src": [
-    "betts-2018"
-   ]
+    "betts-2018",
+    "wp-chloro"
+   ],
+   "species": [
+    "gloeomargarita",
+    "bangiomorpha"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "rodinia",
+   "type": "environment",
+   "title": "The supercontinent Rodinia",
+   "from": 1260,
+   "to": 633,
+   "text": "Most land came together into one supercontinent between about 1.26 and 0.9 billion years ago. It broke up between 750 and 633 million years ago. Its shape is still a matter of debate, so treat the globe at this time as a sketch.",
+   "src": [
+    "wp-rodinia"
+   ],
+   "species": [
+    "bangiomorpha"
+   ],
+   "conf": 3
   },
   {
    "id": "animals",
@@ -69,10 +137,98 @@
    "title": "Living animals share an ancestor",
    "from": 833.5,
    "to": 649.8,
-   "node": "metazoa",
+   "text": "Genes suggest that the last shared ancestor of all living animals lived in this span. The first clear animal fossils are much younger. Either the early animals were small and soft and left no trace we know of, or the gene dates are too old.",
    "src": [
     "dosreis-2015"
-   ]
+   ],
+   "species": [
+    "sponge",
+    "comb-jelly"
+   ],
+   "node": "metazoa",
+   "conf": 3
+  },
+  {
+   "id": "sturtian",
+   "type": "environment",
+   "title": "Snowball Earth, first freeze",
+   "from": 717,
+   "to": 660,
+   "text": "Ice sheets reached the sea in the tropics, and the freeze lasted about 57 million years. This is the Snowball Earth idea. Scientists still argue over whether the oceans froze completely or a strip of open water remained near the equator.",
+   "src": [
+    "wp-sturtian",
+    "wp-snowball",
+    "hoffman-2017"
+   ],
+   "species": [],
+   "conf": 3
+  },
+  {
+   "id": "marinoan",
+   "type": "environment",
+   "title": "Snowball Earth, second freeze",
+   "from": 639,
+   "to": 635,
+   "text": "After a warm break, ice covered much of the planet again. Volcanoes kept adding carbon dioxide to the air until it was warm enough to melt the ice. The end of this freeze also begins the Ediacaran, the period of the first large fossils.",
+   "src": [
+    "wp-marinoan",
+    "wp-snowball",
+    "hoffman-2017"
+   ],
+   "species": [],
+   "conf": 2
+  },
+  {
+   "id": "gondwana",
+   "type": "environment",
+   "title": "Gondwana comes together",
+   "from": 600,
+   "to": 530,
+   "text": "Pieces of crust that now lie in South America, Africa, Antarctica, Australia and India joined into one great southern continent. Its remains make up about two thirds of today’s land.",
+   "src": [
+    "wp-gondwana"
+   ],
+   "species": [],
+   "conf": 2
+  },
+  {
+   "id": "ediacaran-life",
+   "type": "origin",
+   "title": "Large soft-bodied life",
+   "from": 575,
+   "to": 538.8,
+   "text": "After billions of years of mostly microscopic life, bodies large enough to see appear in the rocks. *Charnia* looked like a fern leaf but lived on the sea floor. *Dickinsonia* left traces of cholesterol, a sign that it was an animal.",
+   "src": [
+    "wp-avalon",
+    "bobrovskiy-2018"
+   ],
+   "species": [
+    "charnia",
+    "dickinsonia",
+    "kimberella"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "cambrian",
+   "type": "origin",
+   "title": "The Cambrian explosion",
+   "from": 538.8,
+   "to": 513.8,
+   "text": "Within a geologically short time, most of the main groups of animals appear in the fossil record. Many had shells, legs or eyes. *Anomalocaris* hunted with large compound eyes. Some lineages must be older than their first fossils.",
+   "src": [
+    "wp-cambrian",
+    "paterson-2011",
+    "ics-chart"
+   ],
+   "species": [
+    "anomalocaris",
+    "trilobite",
+    "opabinia",
+    "hallucigenia",
+    "haikouichthys"
+   ],
+   "conf": 2
   },
   {
    "id": "land-plants",
@@ -80,10 +236,35 @@
    "title": "Living land plants share an ancestor",
    "from": 514.8,
    "to": 473.5,
-   "node": "embryophyta",
+   "text": "Genes place the last shared ancestor of all living land plants here. Fossils of whole plants on land are younger. *Cooksonia*, a leafless plant with forked stems, is among the first.",
    "src": [
-    "morris-2018"
-   ]
+    "morris-2018",
+    "wp-cooksonia"
+   ],
+   "species": [
+    "liverwort",
+    "cooksonia",
+    "rhynia"
+   ],
+   "node": "embryophyta",
+   "conf": 2
+  },
+  {
+   "id": "ordovician-diversification",
+   "type": "origin",
+   "title": "Sea life multiplies",
+   "from": 486.85,
+   "to": 443.1,
+   "text": "About 40 million years after the Cambrian explosion, the number of kinds of sea animals rose steeply. Many filtered food from the water or swam in the open sea. It happened at different times in different places, and there is probably no single cause.",
+   "src": [
+    "wp-gobe",
+    "ics-chart"
+   ],
+   "species": [
+    "graptolite",
+    "nautilus"
+   ],
+   "conf": 2
   },
   {
    "id": "end-ordovician",
@@ -91,41 +272,57 @@
    "title": "End-Ordovician extinction",
    "from": 445.2,
    "to": 443.1,
+   "text": "Ice spread over the southern continent and the seas fell, then warmed again. Most life was still in the sea. Whole families of brachiopods, trilobites and graptolites disappeared. Even so, the survivors rebuilt seas that worked much as before.",
+   "src": [
+    "barnosky-2011",
+    "harper-2023",
+    "wp-late-ordovician",
+    "ics-chart"
+   ],
+   "species": [
+    "graptolite",
+    "trilobite"
+   ],
    "speciesLossPct": [
     86,
     86
    ],
    "causes": [
     "glaciation",
-    "sea level change",
-    "possible volcanic trigger"
+    "falling and rising seas",
+    "possibly volcanoes"
    ],
-   "src": [
-    "barnosky-2011",
-    "harper-2023",
-    "ics-chart"
-   ]
+   "conf": 2,
+   "peak": 443.1
   },
   {
    "id": "late-devonian",
    "type": "extinction",
-   "title": "Late Devonian extinction",
+   "title": "Late Devonian extinctions",
    "from": 372.15,
-   "to": 372.15,
+   "to": 358.86,
+   "text": "This was a long crisis with two main peaks, about 372 and 359 million years ago. Reef builders were hit hardest and almost disappeared. The 75% shown here is the figure usually quoted for the crisis. A newer study argues that the losses were much smaller, so we mark this as debated.",
+   "src": [
+    "barnosky-2011",
+    "stanley-2016",
+    "wp-late-devonian",
+    "ics-chart"
+   ],
+   "species": [
+    "dunkleosteus",
+    "archaeopteris"
+   ],
    "speciesLossPct": [
     75,
     75
    ],
    "causes": [
-    "climate and sea level change",
+    "changes in climate and sea level",
     "loss of oxygen in the sea",
-    "volcanic activity"
+    "volcanoes"
    ],
-   "src": [
-    "barnosky-2011",
-    "ics-chart"
-   ],
-   "note": "The table puts the date at about 359 Ma, the end of the period; the spec uses 372.15 Ma (Frasnian-Famennian). Say which event is meant."
+   "conf": 3,
+   "peak": 358.86
   },
   {
    "id": "four-limbs",
@@ -133,10 +330,70 @@
    "title": "Living four-limbed animals share an ancestor",
    "from": 351.4,
    "to": 333.1,
-   "node": "tetrapoda",
+   "text": "Frogs, lizards, birds and people share an ancestor from about this time. Animals with limbs and toes are older than that. *Ichthyostega* and *Acanthostega* are side branches that left no living descendants.",
    "src": [
-    "irisarri-2017"
-   ]
+    "irisarri-2017",
+    "wp-tetrapods"
+   ],
+   "species": [
+    "acanthostega",
+    "ichthyostega",
+    "common-frog",
+    "human"
+   ],
+   "node": "tetrapoda",
+   "conf": 2
+  },
+  {
+   "id": "late-paleozoic-ice",
+   "type": "environment",
+   "title": "A long ice age",
+   "from": 360,
+   "to": 255,
+   "text": "For about 100 million years, large ice sheets came and went over the southern land. Near the equator, warm and swampy forests of giant club mosses grew at the same time. Their buried remains became coal.",
+   "src": [
+    "wp-lpia",
+    "wp-crc"
+   ],
+   "species": [
+    "lepidodendron",
+    "glossopteris",
+    "meganeura"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "rainforest-collapse",
+   "type": "environment",
+   "title": "The coal forests break up",
+   "from": 305,
+   "to": 305,
+   "text": "The great swamp forests of Europe and North America shrank into islands of forest. Many plants and animals disappeared. This was a smaller extinction, not one of the big five.",
+   "src": [
+    "wp-crc"
+   ],
+   "species": [
+    "lepidodendron",
+    "arthropleura"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "pangaea",
+   "type": "environment",
+   "title": "Pangaea, one great continent",
+   "from": 335,
+   "to": 175,
+   "text": "The continents joined into one supercontinent that stretched from the far north to the far south. An animal could have walked across most of it. It began to break apart about 175 million years ago, and the Atlantic opened.",
+   "src": [
+    "wp-pangaea",
+    "wp-camp"
+   ],
+   "species": [
+    "lystrosaurus",
+    "dimetrodon"
+   ],
+   "conf": 2
   },
   {
    "id": "end-permian",
@@ -144,21 +401,31 @@
    "title": "End-Permian extinction",
    "from": 251.902,
    "to": 251.902,
+   "text": "The worst extinction we know of. Huge eruptions in Siberia went on for about two million years. They heated the climate, and the sea lost oxygen. Most sea species disappeared, and most land vertebrates too. It was also the worst known loss of insects. *Lystrosaurus* was one of the few large survivors.",
+   "src": [
+    "stanley-2016",
+    "barnosky-2011",
+    "wp-permian",
+    "wp-siberian",
+    "ics-chart"
+   ],
+   "species": [
+    "lystrosaurus",
+    "trilobite",
+    "glossopteris"
+   ],
    "speciesLossPct": [
     81,
     96
    ],
    "causes": [
-    "volcanic activity",
-    "loss of oxygen in the sea",
-    "sea level change"
+    "volcanoes in Siberia",
+    "fast warming",
+    "loss of oxygen in the sea"
    ],
-   "src": [
-    "stanley-2016",
-    "barnosky-2011",
-    "ics-chart"
-   ],
-   "note": "81% is for marine species only and is the newer estimate (Stanley 2016)."
+   "conf": 1,
+   "note": "81% counts sea species only. 96% is an older estimate.",
+   "peak": 251.902
   },
   {
    "id": "flowers",
@@ -166,10 +433,17 @@
    "title": "Living flowering plants share an ancestor",
    "from": 246.5,
    "to": 197.5,
-   "node": "magnoliopsida",
+   "text": "Genes suggest this date for the last shared ancestor of flowering plants. The oldest accepted flower fossils are far younger, from the Cretaceous. The gap between them is one of the open questions about plants.",
    "src": [
-    "morris-2018"
-   ]
+    "morris-2018",
+    "wp-angiosperm"
+   ],
+   "species": [
+    "amborella",
+    "archaefructus"
+   ],
+   "node": "magnoliopsida",
+   "conf": 3
   },
   {
    "id": "end-triassic",
@@ -177,39 +451,142 @@
    "title": "End-Triassic extinction",
    "from": 201.4,
    "to": 201.4,
+   "text": "As Pangaea began to crack, lava spread over about 11 million square kilometres around what is now the Atlantic. The first eruptions match the extinction closely in time. Dinosaurs were among the survivors.",
+   "src": [
+    "barnosky-2011",
+    "wp-camp",
+    "ics-chart"
+   ],
+   "species": [
+    "herrerasaurus",
+    "morganucodon"
+   ],
    "speciesLossPct": [
     80,
     80
    ],
    "causes": [
-    "volcanic activity",
-    "sea level change",
+    "volcanoes as Pangaea split",
+    "changing seas",
     "loss of oxygen in the sea"
    ],
+   "conf": 2,
+   "peak": 201.4
+  },
+  {
+   "id": "flowers-spread",
+   "type": "origin",
+   "title": "Flowers take over the land",
+   "from": 143.1,
+   "to": 66,
+   "text": "During the Cretaceous, flowering plants spread and split into many kinds. By its end, broad-leaved trees had replaced conifers as the main forest trees in many places.",
    "src": [
-    "barnosky-2011",
+    "wp-angiosperm",
     "ics-chart"
-   ]
+   ],
+   "species": [
+    "archaefructus",
+    "amborella",
+    "honeybee"
+   ],
+   "conf": 2
   },
   {
    "id": "end-cretaceous",
    "type": "extinction",
    "title": "End-Cretaceous extinction",
-   "from": 66.0,
-   "to": 66.0,
+   "from": 66,
+   "to": 66,
+   "text": "An asteroid about ten kilometres wide struck what is now Mexico. A thin layer with the rare metal iridium marks the moment in rocks around the world. All dinosaurs except birds died out, and so did almost every four-limbed animal heavier than 25 kg. Volcanoes in India were also erupting.",
+   "src": [
+    "barnosky-2011",
+    "schulte-2010",
+    "wp-kpg",
+    "wp-chicxulub",
+    "ics-chart"
+   ],
+   "species": [
+    "tyrannosaurus",
+    "triceratops",
+    "ammonite",
+    "mosasaurus"
+   ],
    "speciesLossPct": [
     76,
     76
    ],
    "causes": [
     "asteroid impact",
-    "sea level fall",
-    "climate change"
+    "cooling and darkness after it",
+    "volcanoes in India, debated"
    ],
+   "conf": 1,
+   "peak": 66
+  },
+  {
+   "id": "petm",
+   "type": "environment",
+   "title": "A sudden heat wave",
+   "from": 56,
+   "to": 55.8,
+   "text": "A great deal of carbon entered the air and sea, and the world warmed by 5 to 8 °C. The warm spell lasted about 200,000 years. Scientists study it to understand what fast carbon release does today.",
    "src": [
-    "barnosky-2011",
+    "wp-petm"
+   ],
+   "species": [
+    "pakicetus"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "quaternary-ice",
+   "type": "environment",
+   "title": "The ice age we live in",
+   "from": 2.58,
+   "to": 0,
+   "text": "Ice sheets have grown and shrunk again and again since 2.58 million years ago. We live in a warm break. The ice sheets of Antarctica and Greenland are what is left of the last cold phase, when mammoths lived in the cold grasslands of the north.",
+   "src": [
+    "wp-quaternary",
     "ics-chart"
-   ]
+   ],
+   "species": [
+    "woolly-mammoth",
+    "neanderthal",
+    "human"
+   ],
+   "conf": 2
+  },
+  {
+   "id": "our-species",
+   "type": "origin",
+   "title": "Our species",
+   "from": 0.349,
+   "to": 0.281,
+   "text": "The oldest fossils often placed in our species come from Jebel Irhoud in Morocco, about 315,000 years old. Whether they should count as *Homo sapiens* is debated. On the true scale of the slider, all of our history is thinner than one pixel.",
+   "src": [
+    "mounier-2019"
+   ],
+   "species": [
+    "human",
+    "neanderthal"
+   ],
+   "conf": 3
   }
- ]
+ ],
+ "today": {
+  "title": "Today’s losses",
+  "text": [
+   "Of 150,388 species checked for the Red List, 42,108 are at risk of dying out because of what people do.",
+   "Species now disappear an estimated 100 to 1,000 times faster than the usual background rate.",
+   "This is not yet one of the great extinctions. Those lost at least three quarters of all species. How it goes on depends on us."
+  ],
+  "extinct": [
+   "dodo"
+  ],
+  "asOf": "Figures as given in the article on the day we read it, 22 December 2026",
+  "src": [
+   "wp-redlist",
+   "wp-holocene"
+  ]
+ }
 }

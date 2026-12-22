@@ -25,7 +25,7 @@ export async function showPanel(fallback) {
   const slow = setTimeout(() => { if (my === turn) body.innerHTML = `<p class="small">${S.loading}</p>`; }, 120);
   try {
     const p = await pages[name](state.arg); if (my !== turn) return; clearTimeout(slow);
-    $('#panelTitle').textContent = p.title || ''; body.innerHTML = p.html; body.scrollTop = 0; leave = p.leave || null; if (p.after) p.after(body); if (state.panel) body.focus({ preventScroll: true });
+    $('#panelTitle').textContent = p.title || ''; body.innerHTML = p.html; body.scrollTop = 0; el.classList.toggle('low', !!p.low); leave = p.leave || null; if (p.after) p.after(body); if (state.panel) body.focus({ preventScroll: true });
   } catch (err) {
     clearTimeout(slow); if (my !== turn) return; console.error(err); shown = ''; body.innerHTML = `<p>${esc(S.failed)}</p><button id="again">${S.retry}</button>`; $('#again').onclick = () => showPanel(fallback);
   }

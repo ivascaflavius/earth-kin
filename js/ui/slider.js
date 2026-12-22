@@ -33,7 +33,7 @@ export function initSlider(cv) {
   addView((now, dt) => {
     let more = false; const goal = state.straight ? 1 : 0;
     if (axis.m !== goal) { const d = goal - axis.m, s = calm() ? 1 : dt / C.SCALE_ANIM; axis.m = Math.abs(d) <= s ? goal : axis.m + Math.sign(d) * s; dirty = more = true; }
-    if (state.playing) { const a0 = playAxis; playX = toX(a0, state.t) + dt / 1000 / C.PLAY_SECONDS; if (playX >= 1) set({ t: 0, playing: false }); else { set({ t: toT(a0, playX) }); more = true; } }
+    if (state.playing) { const a0 = playAxis; playX = toX(a0, state.t) + dt * state.pace / 1000 / C.PLAY_SECONDS; if (playX >= 1) set({ t: 0, playing: false }); else { set({ t: toT(a0, playX) }); more = true; } }
     if (dirty && sf.visible) { dirty = false; draw(); } return more;
   });
 }

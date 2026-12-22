@@ -12,7 +12,7 @@ export const node = i => m.src[m.index.get(i)];
 export const iconUrl = i => sils[i] ? `--u:url("${new URL('data/' + sils[i].file, document.baseURI)}")` : '';
 export const ico = i => sils[i] ? `<i class="ico" style='${iconUrl(i)}'></i>` : '<i class="ico" style="background:none"></i>';
 export const speciesButton = (i, note = '') => { const d = node(i); return `<li><button data-go="${d.tip ? 'card' : 'branch'}:${i}">${d.tip ? ico(i) : ''}<span>${esc(label(d))}</span>${note ? `<small>${note}</small>` : ''}</button></li>`; };
-const licName = l => /zero|publicdomain/.test(l) ? 'public domain' : /by-sa\/([\d.]+)/.test(l) ? 'CC BY-SA ' + l.match(/by-sa\/([\d.]+)/)[1] : /by\/([\d.]+)/.test(l) ? 'CC BY ' + l.match(/by\/([\d.]+)/)[1] : l;
+export const licName = l => /zero|publicdomain/.test(l) ? 'public domain' : /by-sa\/([\d.]+)/.test(l) ? 'CC BY-SA ' + l.match(/by-sa\/([\d.]+)/)[1] : /by\/([\d.]+)/.test(l) ? 'CC BY ' + l.match(/by\/([\d.]+)/)[1] : l;
 export function credit(i) { const s = sils[i]; if (!s) return ''; const who = s.attribution || s.contributor; return `<a href="${esc(s.page)}" target="_blank" rel="noopener">${esc(S.outlineBy(who, licName(s.licence)))}</a>`; }
 export function sourceLine(k) { const s = sources.find(x => x.id === k); return s ? `<li>${esc(s.cite)} <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 44))}</a> <span class="small">Read ${esc(s.read)}${s.licence ? ', ' + esc(s.licence) : ''}</span></li>` : ''; }
 export const sourceList = ks => `<ul class="small">${[...new Set(ks)].map(sourceLine).join('')}</ul>`;
@@ -55,7 +55,7 @@ function howText(d) {
   if (d.checked) return 'Its first date comes from a published study, listed below, that dated the rock its fossils lay in. Later finds can make it older.';
   return 'These dates come from the Paleobiology Database, where scientists list fossils and the age of the rock they lay in. We have not checked them against a separate paper.';
 }
-const wikiLine = w => w ? `<li>Text based on the Wikipedia article <a href="https://en.wikipedia.org/w/index.php?oldid=${w.rev}" target="_blank" rel="noopener">${esc(w.title)}</a>, CC BY-SA 4.0, shortened and rewritten.</li>` : '';
+export const wikiLine = w => w ? `<li>Text based on the Wikipedia article <a href="https://en.wikipedia.org/w/index.php?oldid=${w.rev}" target="_blank" rel="noopener">${esc(w.title)}</a>, CC BY-SA 4.0, shortened and rewritten.</li>` : '';
 export async function cardPage() {
   const d = node(state.id), i = d.id, c = cards[i], ex = (await Promise.all(extra.map(f => f(d, m)))).filter(Boolean), at = k => ex.filter(e => e.at === k).map(e => e.html).join('');
   const oldest = d.first && !d.flagged; let chip = '';

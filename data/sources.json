@@ -1188,5 +1188,47 @@
   "url": "https://doi.org/10.1126/sciadv.1400253",
   "licence": "facts cited; abstract read",
   "read": "2026-12-22"
+ },
+ {
+  "id": "wp-cooksonia",
+  "cite": "Wikipedia: Cooksonia. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1384379239",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-trilobita",
+  "cite": "Wikipedia: Trilobite. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391701965",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-tetrapod-evolution",
+  "cite": "Wikipedia: Evolution of tetrapods. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1389514340",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-cetacean-evolution",
+  "cite": "Wikipedia: Evolution of cetaceans. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1387910903",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-salamander",
+  "cite": "Wikipedia: Salamander. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390950965",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-polydactyly",
+  "cite": "Wikipedia: Polydactyly in stem-tetrapods. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1318625682",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
  }
 ]

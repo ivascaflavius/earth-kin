@@ -1,7 +1,7 @@
 // One shared state and one subscribe function. Everything on screen follows from here.
 export const state = {
   t: 0, id: null, focus: 'life', view: 'tree', lost: true, straight: false,
-  place: 'Timișoara', panel: null, arg: null, playing: false, marks: null, quality: 'high'
+  place: 'Timișoara', panel: null, arg: null, playing: false, pace: 1, marks: null, quality: 'high'
 };
 const subs = new Set();
 export function subscribe(fn) { subs.add(fn); return () => subs.delete(fn); }
