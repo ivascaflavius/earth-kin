@@ -1,0 +1,457 @@
+{
+ "note": "At most 50 words a stop. Sources: those of the event, plus src.",
+ "tours": [
+  {
+   "id": "five-minutes",
+   "title": "Four billion years in five minutes",
+   "stops": [
+    {
+     "t": 3480,
+     "title": "Life, but no one to see it",
+     "text": "Layered mounds built by microbes stand in shallow water. They are the oldest life that is known directly. For most of the time since then, all life was microscopic.",
+     "event": "first-traces",
+     "id": null,
+     "focus": "life",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 2300,
+     "title": "The air changes",
+     "text": "Cyanobacteria have been releasing oxygen. Now it stays in the air for the first time. For many microbes it is a poison. For your distant family it will become a need.",
+     "event": "great-oxidation",
+     "id": null,
+     "focus": "bacteria",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 1600,
+     "title": "Cells inside cells",
+     "text": "Somewhere in this span an archaeal cell took in a bacterium, and both stayed. All animals, plants and fungi descend from that union. Look for the dotted link on the tree.",
+     "event": "mitochondria",
+     "id": null,
+     "focus": "life",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 700,
+     "title": "A planet of ice",
+     "text": "Glaciers reach the sea in the tropics. Life comes through, though the fossils do not tell us how. On the globe, the dashed outlines mean that these positions are less certain.",
+     "event": "sturtian",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 565,
+     "title": "Bodies you could touch",
+     "text": "After billions of years of mostly microscopic life, large soft bodies lie on the sea floor. *Dickinsonia* is one of the oldest animals confirmed by chemistry.",
+     "event": "ediacaran-life",
+     "id": "dickinsonia",
+     "focus": "metazoa",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 510,
+     "title": "Eyes, legs and hunters",
+     "text": "Most main groups of animals now show up as fossils. *Anomalocaris* swims after prey with grasping front limbs and large compound eyes.",
+     "event": "cambrian",
+     "id": "anomalocaris",
+     "focus": "ecdysozoa",
+     "view": "tree",
+     "src": [
+      "paterson-2011"
+     ]
+    },
+    {
+     "t": 372,
+     "title": "Limbs in the water",
+     "text": "Some fish have strong fins with bones like those in your arm. In the next few million years, relatives of theirs carry limbs with toes.",
+     "event": "four-limbs",
+     "id": "tiktaalik",
+     "focus": "tetrapodomorpha",
+     "view": "tree",
+     "src": [
+      "shubin-2006"
+     ]
+    },
+    {
+     "t": 305,
+     "title": "Forests of giant club mosses",
+     "text": "Swamp forests cover the land near the equator. *Meganeura* flies there on wings that span about 70 centimetres. Far to the south lies ice.",
+     "event": "late-paleozoic-ice",
+     "id": "meganeura",
+     "focus": "arthropoda",
+     "view": "tree",
+     "src": [
+      "wp-crc"
+     ]
+    },
+    {
+     "t": 251.9,
+     "title": "The worst day in the story",
+     "text": "Eruptions in Siberia heat the world and the sea runs short of oxygen. Most species disappear. Everything alive today descends from the few that came through.",
+     "event": "end-permian",
+     "id": null,
+     "focus": "life",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 66,
+     "title": "An asteroid arrives",
+     "text": "All dinosaurs except birds die out. Among the survivors are small mammals, crocodiles, turtles and a few lines of birds.",
+     "event": "end-cretaceous",
+     "id": "tyrannosaurus",
+     "focus": "dinosauria",
+     "view": "tree",
+     "src": [
+      "wp-kpg",
+      "wp-birds"
+     ]
+    },
+    {
+     "t": 0.3,
+     "title": "Us",
+     "text": "The oldest fossils often placed in our species are about 315,000 years old. Now press “Stretched scale” to see how short that is.",
+     "event": "our-species",
+     "id": "human",
+     "focus": "homininae",
+     "view": "tree",
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "great-dyings",
+   "title": "The five great dyings",
+   "stops": [
+    {
+     "t": 460,
+     "title": "Before the first",
+     "text": "Life is still almost all in the sea. The number of kinds of sea animals has been climbing for millions of years.",
+     "event": "ordovician-diversification",
+     "id": null,
+     "focus": "bilateria",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 443.1,
+     "title": "One: ice",
+     "text": "Ice spreads over the south, the seas fall, then warmth returns. An estimated 86% of species are lost. Families of brachiopods, trilobites and graptolites end.",
+     "event": "end-ordovician",
+     "id": "graptolite",
+     "focus": "deuterostomia",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 372.15,
+     "title": "Two: a long crisis",
+     "text": "Reef builders almost vanish. A second blow follows 13 million years later. Scientists disagree about the total loss: 75% is often quoted, and a newer study says much less.",
+     "event": "late-devonian",
+     "id": "dunkleosteus",
+     "focus": "jawed-total",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 260,
+     "title": "The world before the worst",
+     "text": "All land is joined in Pangaea. *Lystrosaurus*, from the mammal side of the family tree, appears before the end of this period.",
+     "event": "pangaea",
+     "id": "lystrosaurus",
+     "focus": "synapsida",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 251.902,
+     "title": "Three: the worst",
+     "text": "Between 81% and 96% of species disappear, depending on the study. The likely cause is about two million years of eruptions in Siberia.",
+     "event": "end-permian",
+     "id": "lystrosaurus",
+     "focus": "synapsida",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 201.4,
+     "title": "Four: Pangaea cracks",
+     "text": "Lava spreads over about 11 million square kilometres where the Atlantic will open. About 80% of species are lost. Dinosaurs are among the survivors.",
+     "event": "end-triassic",
+     "id": null,
+     "focus": "archosauria",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 66,
+     "title": "Five: the asteroid",
+     "text": "A rock about ten kilometres wide strikes what is now Mexico. About 76% of species are lost. Darkness and cold follow.",
+     "event": "end-cretaceous",
+     "id": "triceratops",
+     "focus": "dinosauria",
+     "view": "tree",
+     "src": [
+      "wp-kpg"
+     ]
+    },
+    {
+     "t": 56,
+     "title": "After the dying",
+     "text": "The world is hot and mammals spread. In the period that starts now, *Indohyus*, a relative of whales, wades in rivers in what is now India.",
+     "event": "petm",
+     "id": "indohyus",
+     "focus": "laurasiatheria",
+     "view": "tree",
+     "src": [
+      "thewissen-2007"
+     ]
+    },
+    {
+     "t": 0,
+     "title": "Now",
+     "text": "Species disappear an estimated 100 to 1,000 times faster than the usual rate. It is not yet one of the great dyings. What happens next is not decided.",
+     "event": null,
+     "id": "dodo",
+     "focus": "neognathae",
+     "view": "tree",
+     "src": [
+      "wp-holocene"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flowers",
+   "title": "How flowers changed the world",
+   "stops": [
+    {
+     "t": 470,
+     "title": "Green lands",
+     "text": "Genes suggest that the shared ancestor of all living land plants had lived by now. Liverworts are one branch of that family today. They have no flowers.",
+     "event": "land-plants",
+     "id": null,
+     "focus": "embryophyta",
+     "view": "tree",
+     "src": [
+      "morris-2018"
+     ]
+    },
+    {
+     "t": 420,
+     "title": "Forked stems",
+     "text": "*Cooksonia* is among the first plants with upright stems. At the tips sit capsules of spores. There are no leaves.",
+     "event": null,
+     "id": "cooksonia",
+     "focus": "vascular-total",
+     "view": "tree",
+     "src": [
+      "wp-cooksonia"
+     ]
+    },
+    {
+     "t": 310,
+     "title": "Forests without flowers",
+     "text": "Coal forests are full of club mosses, horsetails and ferns. Nothing in them blooms.",
+     "event": "late-paleozoic-ice",
+     "id": "lepidodendron",
+     "focus": "vascular-total",
+     "view": "tree",
+     "src": [
+      "wp-crc"
+     ]
+    },
+    {
+     "t": 200,
+     "title": "A family without fossils",
+     "text": "Genes say that the shared ancestor of living flowering plants had lived by now. No accepted flower fossil is that old. The puzzle is unsolved.",
+     "event": "flowers",
+     "id": null,
+     "focus": "spermatophyta",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 125,
+     "title": "A plant in a lake",
+     "text": "*Archaefructus* grew in water in what is now China. It is one of the oldest known flowering plants. Its flowers had no petals.",
+     "event": null,
+     "id": "archaefructus",
+     "focus": "magnoliopsida",
+     "view": "tree",
+     "src": [
+      "wp-angiosperm"
+     ]
+    },
+    {
+     "t": 100,
+     "title": "The great spread",
+     "text": "Flowering plants split into many kinds during the Cretaceous and become the main plants on land.",
+     "event": "flowers-spread",
+     "id": null,
+     "focus": "magnoliopsida",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 66,
+     "title": "New forests",
+     "text": "By the end of the Cretaceous, broad-leaved trees have replaced conifers as the main large trees.",
+     "event": "flowers-spread",
+     "id": "oak",
+     "focus": "eudicotyledons",
+     "view": "tree",
+     "src": []
+    },
+    {
+     "t": 10,
+     "title": "Partners",
+     "text": "Many flowers need an animal to carry their pollen. Without pollinators, a third of wild plant species would make no seeds at all, one study estimates.",
+     "event": null,
+     "id": "honeybee",
+     "focus": "insecta",
+     "view": "tree",
+     "src": [
+      "wp-pollinator"
+     ]
+    },
+    {
+     "t": 0,
+     "title": "What you eat",
+     "text": "Wheat, sunflowers and most crops are flowering plants. With about 300,000 known species, they are by far the most varied plants on land.",
+     "event": null,
+     "id": "wheat",
+     "focus": "mesangiospermae",
+     "view": "tree",
+     "src": [
+      "wp-angiosperm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "title": "A small place through deep time",
+   "place": true,
+   "stops": [
+    {
+     "t": 300,
+     "title": "Inside a growing continent",
+     "text": "The continents are joining into Pangaea. Ice lies in the far south.",
+     "event": "pangaea",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 252,
+     "title": "Before the great dying",
+     "text": "One continent, one ocean. Siberia is about to erupt.",
+     "event": "end-permian",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 200,
+     "title": "The crack",
+     "text": "Pangaea is about to break up. Lava has poured out where the Atlantic will be.",
+     "event": "end-triassic",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 150,
+     "title": "Feathers and long necks",
+     "text": "*Archaeopteryx* lives now, and so does *Diplodocus*. The young Atlantic is still narrow.",
+     "event": null,
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": [
+      "wp-pangaea"
+     ]
+    },
+    {
+     "t": 100,
+     "title": "A hot world",
+     "text": "This is one of the warmest stretches on the temperature chart. Flowers are spreading.",
+     "event": "flowers-spread",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": [
+      "judd-2024"
+     ]
+    },
+    {
+     "t": 66,
+     "title": "The impact",
+     "text": "The asteroid strikes Mexico. The effects reach every place on Earth.",
+     "event": "end-cretaceous",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 50,
+     "title": "Hot again",
+     "text": "In the early Eocene, the average temperature is about 18 °C above that of the time before industry.",
+     "event": null,
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": [
+      "judd-2024"
+     ]
+    },
+    {
+     "t": 5,
+     "title": "Nearly here",
+     "text": "The map looks almost like today’s. The shape of the coasts depended on the level of the sea.",
+     "event": null,
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": [
+      "merdith-2021"
+     ]
+    },
+    {
+     "t": 0.02,
+     "title": "The last cold phase",
+     "text": "Ice sheets have grown and shrunk many times. Mammoths live in the north.",
+     "event": "quaternary-ice",
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": []
+    },
+    {
+     "t": 0,
+     "title": "You are here",
+     "text": "The same piece of crust, after a journey over the globe. It is still moving.",
+     "event": null,
+     "id": null,
+     "focus": "life",
+     "view": "globe",
+     "src": [
+      "merdith-2021"
+     ]
+    }
+   ]
+  }
+ ]
+}

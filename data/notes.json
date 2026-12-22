@@ -1,0 +1,204 @@
+{
+ "branches": {
+  "life": {
+   "debate": "how old it is, and what the deepest branches look like",
+   "src": [
+    "betts-2018",
+    "wp-luca",
+    "wp-mito",
+    "wp-chloro"
+   ],
+   "text": [
+    "Near its base, the tree is partly a web. Microbes pass genes sideways to one another, not only from parent to offspring, so different genes can tell different family histories.",
+    "Twice, bacteria moved into other cells and stayed. One group became mitochondria, which release energy in our cells. Later, cyanobacteria became the chloroplasts of plants and algae. The two curved dotted links on the tree show these moves."
+   ]
+  },
+  "asgard-and-eukaryotes": {
+   "debate": "how old the split is, and how the first complex cell formed",
+   "src": [
+    "wp-eukaryogenesis",
+    "kay-2026"
+   ],
+   "text": [
+    "Complex cells seem to have begun when an Asgard archaeon took in a bacterium. The bacterium became the mitochondrion. Whether the archaeon could already swallow other cells, or gained that later, is still argued."
+   ]
+  },
+  "metazoa": {
+   "debate": "which branch split off first, and when",
+   "src": [
+    "wp-comb-jelly",
+    "carlisle-2024"
+   ],
+   "text": [
+    "Which animals split off first is disputed. Some genetic studies say comb jellies, others say sponges. So the tree draws the branches from one point."
+   ]
+  },
+  "sauropsida": {
+   "debate": "older studies placed turtles elsewhere",
+   "src": [
+    "wp-reptile"
+   ],
+   "text": [
+    "Turtles were long thought to be the odd ones out, because their skulls lack the openings of other reptiles. Studies of their molecules place them inside this group, most often next to crocodiles and birds."
+   ]
+  },
+  "actinopterygii": {
+   "debate": "two date sets in one study disagree widely",
+   "src": [
+    "irisarri-2017"
+   ],
+   "text": [
+    "Two time trees from the same study give very different ages for this split, so the range here covers both."
+   ]
+  },
+  "squamata": {
+   "debate": "published ages differ",
+   "src": [
+    "evo-squamates-2025"
+   ],
+   "text": [
+    "Published studies give different ages for this split. The range on this card comes from one of them."
+   ]
+  },
+  "dikarya": {
+   "debate": "published ages differ",
+   "src": [
+    "garnica-2016"
+   ],
+   "text": [
+    "Another study dates this split to between 638 and 452 million years ago."
+   ]
+  },
+  "opisthokonta": {
+   "debate": "published ages differ",
+   "src": [],
+   "text": [
+    "This is where animals and fungi meet. A mushroom is a closer relative of yours than of an oak."
+   ]
+  }
+ },
+ "groups": {
+  "fish": {
+   "name": "Fish",
+   "keys": [
+    "fish",
+    "fishes",
+    "pisces"
+   ],
+   "nodes": [
+    "sea-lamprey",
+    "haikouichthys",
+    "cephalaspis",
+    "dunkleosteus",
+    "lamniformes",
+    "actinopterygii",
+    "coelacanth",
+    "lungfish",
+    "eusthenopteron",
+    "tiktaalik"
+   ],
+   "text": [
+    "Fish are not one complete branch.",
+    "The branch that holds all fish also holds every animal with four limbs, including you. A lungfish is a closer relative of yours than of a shark. “Fish” means the vertebrates that are left when the four-limbed ones are taken out."
+   ],
+   "src": [
+    "wp-fish"
+   ]
+  },
+  "invertebrates": {
+   "name": "Invertebrates",
+   "keys": [
+    "invertebrates",
+    "invertebrate"
+   ],
+   "nodes": [
+    "porifera",
+    "comb-jelly",
+    "trichoplax",
+    "cnidaria",
+    "protostomia",
+    "ambulacraria",
+    "lancelet",
+    "sea-squirt"
+   ],
+   "text": [
+    "Invertebrates are not one complete branch.",
+    "The word means “animals without a backbone”. That covers most animals: one estimate says 97% of species. But a sea squirt is a closer relative of yours than of an insect, so the name does not describe a family."
+   ],
+   "src": [
+    "wp-invertebrate"
+   ]
+  },
+  "algae": {
+   "name": "Algae",
+   "keys": [
+    "algae",
+    "alga",
+    "seaweed"
+   ],
+   "nodes": [
+    "cyanobacteria",
+    "giant-kelp",
+    "euglena",
+    "coccolithophore",
+    "chlamydomonas",
+    "bangiomorpha",
+    "stonewort"
+   ],
+   "text": [
+    "Algae are not one branch, but several.",
+    "“Algae” means living things that use light to make food and are not land plants. This way of life began more than once. Kelp got its chloroplasts by taking in another alga, so it is only a distant relative of the green algae."
+   ],
+   "src": [
+    "wp-algae"
+   ]
+  },
+  "protists": {
+   "name": "Protists",
+   "keys": [
+    "protists",
+    "protist",
+    "protozoa"
+   ],
+   "nodes": [
+    "sar",
+    "euglena",
+    "giardia",
+    "coccolithophore",
+    "amoebozoa",
+    "choanoflagellate"
+   ],
+   "text": [
+    "Protists are not one complete branch.",
+    "The word covers all complex-celled life that is not an animal, a land plant or a fungus. Some protists are closer relatives of animals or plants than of other protists."
+   ],
+   "src": [
+    "wp-protist"
+   ]
+  },
+  "reptiles": {
+   "name": "Reptiles",
+   "keys": [
+    "reptiles",
+    "reptile",
+    "reptilia"
+   ],
+   "nodes": [
+    "lepidosauria",
+    "green-turtle",
+    "ichthyosaurus",
+    "plesiosaurus",
+    "nile-crocodile",
+    "pteranodon",
+    "dinosauria"
+   ],
+   "text": [
+    "Reptiles, in the everyday sense, leave out some close family.",
+    "Crocodiles are closer relatives of birds than of lizards. So a complete branch of reptiles has to include the birds. *Dimetrodon* is on the mammal side and was no reptile at all in this sense."
+   ],
+   "src": [
+    "wp-reptile"
+   ]
+  }
+ }
+}

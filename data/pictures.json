@@ -1,8 +1,6 @@
 {
  "note": "Made from the silhouettes by tools/build_pictures.py. style: plate = living, stone = extinct. Credit and licence: see the same id in silhouettes.json; state that the outline was changed. CC BY-SA silhouettes give CC BY-SA pictures.",
- "missing": [
-  "glossopteris"
- ],
+ "missing": [],
  "items": {
   "acanthostega": {
    "file": "img/pictures/acanthostega.webp",
@@ -37,8 +35,7 @@
    "style": "stone",
    "w": 710,
    "h": 780,
-   "review": "detail",
-   "note": "add coil and ribs"
+   "review": "ok"
   },
   "amoeba": {
    "file": "img/pictures/amoeba.webp",
@@ -120,10 +117,9 @@
   "bacillus": {
    "file": "img/pictures/bacillus.webp",
    "style": "plate",
-   "w": 792,
-   "h": 800,
-   "review": "detail",
-   "note": "outline is a colony, not one cell"
+   "w": 800,
+   "h": 625,
+   "review": "ok"
   },
   "bakers-yeast": {
    "file": "img/pictures/bakers-yeast.webp",
@@ -135,10 +131,9 @@
   "bangiomorpha": {
    "file": "img/pictures/bangiomorpha.webp",
    "style": "stone",
-   "w": 721,
+   "w": 419,
    "h": 780,
-   "review": "redraw",
-   "note": "Outline is a leafy living relative; Bangiomorpha was a thread of cells"
+   "review": "ok"
   },
   "basilosaurus": {
    "file": "img/pictures/basilosaurus.webp",
@@ -150,10 +145,9 @@
   "belemnite": {
    "file": "img/pictures/belemnite.webp",
    "style": "stone",
-   "w": 419,
+   "w": 420,
    "h": 780,
-   "review": "redraw",
-   "note": "Outline is Trachyteuthis, a different squid relative"
+   "review": "ok"
   },
   "blue-whale": {
    "file": "img/pictures/blue-whale.webp",
@@ -237,8 +231,7 @@
    "style": "plate",
    "w": 733,
    "h": 800,
-   "review": "detail",
-   "note": "add plates"
+   "review": "ok"
   },
   "coelacanth": {
    "file": "img/pictures/coelacanth.webp",
@@ -280,8 +273,7 @@
    "style": "stone",
    "w": 725,
    "h": 780,
-   "review": "detail",
-   "note": "add body segments"
+   "review": "ok"
   },
   "dictyostelium": {
    "file": "img/pictures/dictyostelium.webp",
@@ -400,8 +392,7 @@
    "style": "plate",
    "w": 421,
    "h": 800,
-   "review": "detail",
-   "note": "add shell spiral"
+   "review": "ok"
   },
   "garden-spider": {
    "file": "img/pictures/garden-spider.webp",
@@ -448,10 +439,9 @@
   "graptolite": {
    "file": "img/pictures/graptolite.webp",
    "style": "stone",
-   "w": 775,
+   "w": 419,
    "h": 780,
-   "review": "redraw",
-   "note": "Outline is a net-shaped relative; Didymograptus looks like a tuning fork"
+   "review": "ok"
   },
   "great-white": {
    "file": "img/pictures/great-white.webp",
@@ -696,8 +686,7 @@
    "style": "plate",
    "w": 800,
    "h": 701,
-   "review": "detail",
-   "note": "add coil and stripes"
+   "review": "ok"
   },
   "neanderthal": {
    "file": "img/pictures/neanderthal.webp",
@@ -710,9 +699,8 @@
    "file": "img/pictures/nile-crocodile.webp",
    "style": "plate",
    "w": 800,
-   "h": 347,
-   "review": "redraw",
-   "note": "Outline shows only a skull"
+   "h": 345,
+   "review": "ok"
   },
   "oak": {
    "file": "img/pictures/oak.webp",
@@ -747,8 +735,7 @@
    "style": "plate",
    "w": 462,
    "h": 800,
-   "review": "detail",
-   "note": "add shell layers"
+   "review": "ok"
   },
   "pakicetus": {
    "file": "img/pictures/pakicetus.webp",
@@ -942,10 +929,9 @@
   "streptomyces": {
    "file": "img/pictures/streptomyces.webp",
    "style": "plate",
-   "w": 675,
+   "w": 733,
    "h": 800,
-   "review": "detail",
-   "note": "outline is a plain blob"
+   "review": "ok"
   },
   "sulfolobus": {
    "file": "img/pictures/sulfolobus.webp",
@@ -1006,10 +992,9 @@
   "trilobite": {
    "file": "img/pictures/trilobite.webp",
    "style": "stone",
-   "w": 615,
+   "w": 652,
    "h": 780,
-   "review": "redraw",
-   "note": "Outline is Holmia, an early relative with a different shape; needs Elrathia"
+   "review": "ok"
   },
   "tuatara": {
    "file": "img/pictures/tuatara.webp",
@@ -1058,6 +1043,13 @@
    "style": "plate",
    "w": 800,
    "h": 199,
+   "review": "ok"
+  },
+  "glossopteris": {
+   "file": "img/pictures/glossopteris.webp",
+   "style": "stone",
+   "w": 420,
+   "h": 780,
    "review": "ok"
   }
  }

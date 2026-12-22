@@ -41,23 +41,23 @@
  },
  "bacillus": {
   "title": "Bacillus subtilis",
-  "attribution": null,
-  "contributor": "Guillaume Dera",
-  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/db8dbb26-b62b-465e-981d-27dff7720bc9",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://en.wikipedia.org/wiki/Bacillus_subtilis",
   "file": "img/silhouettes/bacillus.svg",
   "match": "species",
-  "bytes": 6858
+  "own": true
  },
  "streptomyces": {
-  "title": "Streptomyces griseus",
-  "attribution": null,
-  "contributor": "Guillaume Dera",
-  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/2b4e7574-3341-4837-a841-67bb24130eb5",
+  "title": "Streptomyces",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://en.wikipedia.org/wiki/Streptomyces",
   "file": "img/silhouettes/streptomyces.svg",
-  "match": "same genus",
-  "bytes": 1124
+  "match": "species",
+  "own": true
  },
  "deinococcus": {
   "title": "Deinococcus radiodurans",
@@ -200,14 +200,14 @@
   "bytes": 33554
  },
  "bangiomorpha": {
-  "title": "Porphyra yezoensis",
-  "attribution": "Arcadia Science",
-  "contributor": "Arcadia Science",
-  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/357cdb3f-0ba4-4050-908e-f8b8d50d9561",
+  "title": "Bangiomorpha pubescens",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangiomorpha_pubescens,_Hunting_Formation_(Sumerset_Island,_Nunavut,_Canada).jpg",
   "file": "img/silhouettes/bangiomorpha.svg",
-  "match": "relative",
-  "bytes": 10785
+  "match": "species",
+  "own": true
  },
  "choanoflagellate": {
   "title": "Monosiga brevicollis",
@@ -309,7 +309,16 @@
   "match": "species",
   "bytes": 138790
  },
- "glossopteris": null,
+ "glossopteris": {
+  "title": "Glossopteris",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Glossopteris_sp.,_seed_ferns,_Permian_-_Triassic_-_Houston_Museum_of_Natural_Science_-_DSC01765.JPG",
+  "file": "img/silhouettes/glossopteris.svg",
+  "match": "species",
+  "own": true
+ },
  "ginkgo": {
   "title": "Ginkgo biloba",
   "attribution": null,
@@ -591,14 +600,14 @@
   "bytes": 7415
  },
  "trilobite": {
-  "title": "Holmia kjerulfi",
-  "attribution": "Jagged Fang Designs",
-  "contributor": "Jagged Fang Designs",
-  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/02020aea-5c46-4f8f-8405-eb0cabe86596",
+  "title": "Elrathia kingii",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:ElrathiakingiUtahWheelerCambrian.jpg",
   "file": "img/silhouettes/trilobite.svg",
-  "match": "relative",
-  "bytes": 12363
+  "match": "species",
+  "own": true
  },
  "eurypterus": {
   "title": "Eurypterus remipes",
@@ -711,14 +720,14 @@
   "bytes": 5675
  },
  "belemnite": {
-  "title": "Trachyteuthis hastiformis",
-  "attribution": "Dean Schnabel",
-  "contributor": "Dean Schnabel",
-  "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/d261e4fa-9b44-4aec-9a13-b3c93a421504",
+  "title": "Belemnitella americana",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Belemnitella_americana.jpg",
   "file": "img/silhouettes/belemnite.svg",
-  "match": "relative",
-  "bytes": 3982
+  "match": "same genus",
+  "own": true
  },
  "octopus": {
   "title": "Octopus vulgaris",
@@ -821,14 +830,14 @@
   "bytes": 11192
  },
  "graptolite": {
-  "title": "Rhabdinopora flabelliformis parabola",
-  "attribution": "DW Bapst (modified from Cooper et al., 1998)",
-  "contributor": "David Bapst",
-  "licence": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.phylopic.org/images/142da253-0fa5-4c9b-ad6b-5b00188364ec",
+  "title": "Didymograptus murchisoni",
+  "attribution": "Earth Kin, drawn after the linked source",
+  "contributor": "Earth Kin",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Didymograptus_murchisoni_small.jpg",
   "file": "img/silhouettes/graptolite.svg",
-  "match": "relative",
-  "bytes": 37195
+  "match": "species",
+  "own": true
  },
  "pikaia": {
   "title": "Pikaia gracilens",
@@ -1102,13 +1111,12 @@
  },
  "nile-crocodile": {
   "title": "Crocodylus niloticus",
-  "attribution": "Ananth Srinivas",
-  "contributor": "Ananth Srinivas",
+  "attribution": null,
+  "contributor": "Guillaume Dera",
   "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "page": "https://www.phylopic.org/images/b43ea475-18b3-44d5-8ab9-7a08266e6d62",
+  "page": "https://www.phylopic.org/images/2fa0c118-f96c-407e-91eb-522065829f14",
   "file": "img/silhouettes/nile-crocodile.svg",
-  "match": "species",
-  "bytes": 5735
+  "match": "species"
  },
  "herrerasaurus": {
   "title": "Herrerasaurus ischigualastensis",

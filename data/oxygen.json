@@ -43,13 +43,18 @@
  "steps": [
   {
    "before": 2400,
-   "text": "almost none",
-   "status": "wording needs a source"
+   "text": "practically none",
+   "src": "wp-goe",
+   "basis": "\"a weakly reducing state practically devoid of oxygen\""
   },
   {
    "from": 2400,
    "text": "a little, after the Great Oxidation at about 2.4 billion years ago",
    "src": "betts-2018"
   }
- ]
+ ],
+ "today": {
+  "value": 21,
+  "src": "wp-goe"
+ }
 }

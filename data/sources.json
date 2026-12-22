@@ -656,5 +656,565 @@
   "url": "https://doi.org/10.1126/sciadv.add2499",
   "licence": "facts cited",
   "read": "2026-12-22"
+ },
+ {
+  "id": "wp-fish",
+  "cite": "Wikipedia: Fish. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392633543",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-algae",
+  "cite": "Wikipedia: Algae. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391186926",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-protist",
+  "cite": "Wikipedia: Protist. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392314790",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-invertebrate",
+  "cite": "Wikipedia: Invertebrate. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392674497",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-reptile",
+  "cite": "Wikipedia: Reptile. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392590348",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-eukaryogenesis",
+  "cite": "Wikipedia: Eukaryogenesis. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385823049",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-luca",
+  "cite": "Wikipedia: Last universal common ancestor. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392793625",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-mito",
+  "cite": "Wikipedia: Mitochondrion. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1388486330",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-chloro",
+  "cite": "Wikipedia: Chloroplast. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385979266",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-goe",
+  "cite": "Wikipedia: Great Oxidation Event. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391229095",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-snowball",
+  "cite": "Wikipedia: Snowball Earth. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391413990",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-sturtian",
+  "cite": "Wikipedia: Sturtian glaciation. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385829892",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-marinoan",
+  "cite": "Wikipedia: Marinoan glaciation. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1373644298",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-huronian",
+  "cite": "Wikipedia: Huronian glaciation. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385631352",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-lpia",
+  "cite": "Wikipedia: Late Paleozoic icehouse. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1388812149",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-quaternary",
+  "cite": "Wikipedia: Quaternary glaciation. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390659235",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-chicxulub",
+  "cite": "Wikipedia: Chicxulub crater. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392655709",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-pangaea",
+  "cite": "Wikipedia: Pangaea. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1384319796",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-rodinia",
+  "cite": "Wikipedia: Rodinia. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392580982",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-gondwana",
+  "cite": "Wikipedia: Gondwana. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392581218",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-gobe",
+  "cite": "Wikipedia: Great Ordovician Biodiversification Event. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385824022",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-cambrian",
+  "cite": "Wikipedia: Cambrian explosion. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391245522",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-avalon",
+  "cite": "Wikipedia: Avalon explosion. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390456679",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-petm",
+  "cite": "Wikipedia: Paleocene–Eocene Thermal Maximum. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1388805834",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-siberian",
+  "cite": "Wikipedia: Siberian Traps. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385829599",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-camp",
+  "cite": "Wikipedia: Central Atlantic magmatic province. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392495270",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-deccan",
+  "cite": "Wikipedia: Deccan Traps. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385821964",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-late-devonian",
+  "cite": "Wikipedia: Late Devonian mass extinction. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392667243",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-late-ordovician",
+  "cite": "Wikipedia: Late Ordovician mass extinction. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1389451548",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-permian",
+  "cite": "Wikipedia: Permian–Triassic extinction event. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391264309",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-kpg",
+  "cite": "Wikipedia: Cretaceous–Paleogene extinction event. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392636823",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-holocene",
+  "cite": "Wikipedia: Holocene extinction. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392672210",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-crc",
+  "cite": "Wikipedia: Carboniferous rainforest collapse. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391990322",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-earliest-life",
+  "cite": "Wikipedia: Earliest known life forms. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392440914",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-eye",
+  "cite": "Wikipedia: Evolution of the eye. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385793664",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-flying",
+  "cite": "Wikipedia: Flying and gliding animals. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390400678",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-endotherm",
+  "cite": "Wikipedia: Endotherm. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1382897380",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-multicell",
+  "cite": "Wikipedia: Multicellular organism. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385088910",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-cetaceans",
+  "cite": "Wikipedia: Evolution of cetaceans. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1387910903",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-tetrapods",
+  "cite": "Wikipedia: Evolution of tetrapods. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1389514340",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-zachelmie",
+  "cite": "Wikipedia: Zachelmie trackways. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392279366",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-convergent",
+  "cite": "Wikipedia: Convergent evolution. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392666860",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-ichthyosaur",
+  "cite": "Wikipedia: Ichthyosaur. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1357831992",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-dolphin",
+  "cite": "Wikipedia: Dolphin. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392620926",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-angiosperm",
+  "cite": "Wikipedia: Angiosperm. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392107791",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-pollinator",
+  "cite": "Wikipedia: Pollinator. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1386562141",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-stromatolite",
+  "cite": "Wikipedia: Stromatolite. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1389457641",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-redlist",
+  "cite": "Wikipedia: IUCN Red List. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1388130538",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-living-fossil",
+  "cite": "Wikipedia: Living fossil. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392625409",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-placentalia",
+  "cite": "Wikipedia: Placentalia. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1388606159",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-birds",
+  "cite": "Wikipedia: Evolution of birds. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1385823087",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-kemkem",
+  "cite": "Wikipedia: Kem Kem Group. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390120647",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-insect-flight",
+  "cite": "Wikipedia: Insect flight. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392203981",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-pterosaur",
+  "cite": "Wikipedia: Pterosaur. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390107950",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-bat",
+  "cite": "Wikipedia: Bat. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1392830640",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-comb-jelly",
+  "cite": "Wikipedia: Mnemiopsis. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391433353",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "hoffman-2017",
+  "cite": "Hoffman et al. (2017). Snowball Earth climate dynamics and Cryogenian geology-geobiology. Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.1600983",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "niedzwiedzki-2010",
+  "cite": "Niedźwiedzki et al. (2010). Tetrapod trackways from the early Middle Devonian period of Poland. Nature.",
+  "url": "https://doi.org/10.1038/nature08623",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "daeschler-2006",
+  "cite": "Daeschler, Shubin & Jenkins (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature.",
+  "url": "https://doi.org/10.1038/nature04639",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "shubin-2006",
+  "cite": "Shubin, Daeschler & Jenkins (2006). The pectoral fin of Tiktaalik roseae and the origin of the tetrapod limb. Nature.",
+  "url": "https://doi.org/10.1038/nature04637",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "shubin-2014",
+  "cite": "Shubin, Daeschler & Jenkins (2014). Pelvic girdle and fin of Tiktaalik roseae. PNAS.",
+  "url": "https://doi.org/10.1073/pnas.1322559111",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "thewissen-2007",
+  "cite": "Thewissen et al. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. Nature.",
+  "url": "https://doi.org/10.1038/nature06343",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "thewissen-2001",
+  "cite": "Thewissen et al. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. Nature.",
+  "url": "https://doi.org/10.1038/35095005",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "thewissen-1994",
+  "cite": "Thewissen, Hussain & Arif (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science.",
+  "url": "https://doi.org/10.1126/science.263.5144.210",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "gingerich-1990",
+  "cite": "Gingerich, Smith & Simons (1990). Hind limbs of Eocene Basilosaurus: evidence of feet in whales. Science.",
+  "url": "https://doi.org/10.1126/science.249.4965.154",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "voss-2019",
+  "cite": "Voss et al. (2019). Stomach contents of the archaeocete Basilosaurus isis. PLOS ONE.",
+  "url": "https://doi.org/10.1371/journal.pone.0209021",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "sereno-2022",
+  "cite": "Sereno et al. (2022). Spinosaurus is not an aquatic dinosaur. eLife.",
+  "url": "https://doi.org/10.7554/eLife.80092",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "henderson-2018",
+  "cite": "Henderson (2018). A buoyancy, balance and stability challenge to the hypothesis of a semi-aquatic Spinosaurus. PeerJ.",
+  "url": "https://doi.org/10.7717/peerj.5409",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bobrovskiy-2018",
+  "cite": "Bobrovskiy et al. (2018). Ancient steroids establish the Ediacaran fossil Dickinsonia as one of the earliest animals. Science.",
+  "url": "https://doi.org/10.1126/science.aat7228",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bicknell-2023",
+  "cite": "Bicknell et al. (2023). Raptorial appendages of the Cambrian apex predator Anomalocaris canadensis are built for soft prey and speed. Proc. R. Soc. B.",
+  "url": "https://doi.org/10.1098/rspb.2023.0638",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "paterson-2011",
+  "cite": "Paterson et al. (2011). Acute vision in the giant Cambrian predator Anomalocaris and the origin of compound eyes. Nature.",
+  "url": "https://doi.org/10.1038/nature10689",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "kaye-2020",
+  "cite": "Kaye, Pittman & Wahl (2020). Archaeopteryx feather sheaths reveal sequential center-out flight-related molting strategy. Communications Biology.",
+  "url": "https://doi.org/10.1038/s42003-020-01467-2",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "huttenlocker-2010",
+  "cite": "Huttenlocker, Rega & Sumida (2010). Hyperelongate neural spines in Sphenacodon and Dimetrodon. Journal of Morphology.",
+  "url": "https://doi.org/10.1002/jmor.10876",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "schulte-2010",
+  "cite": "Schulte et al. (2010). The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. Science.",
+  "url": "https://doi.org/10.1126/science.1177265",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "legendre-2020",
+  "cite": "Legendre & Davesne (2020). The evolution of mechanisms involved in vertebrate endothermy. Phil. Trans. R. Soc. B.",
+  "url": "https://doi.org/10.1098/rstb.2019.0136",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "ceballos-2015",
+  "cite": "Ceballos et al. (2015). Accelerated modern human-induced species losses. Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.1400253",
+  "licence": "facts cited; abstract read",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-cooksonia",
+  "cite": "Wikipedia: Cooksonia. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1384379239",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-trilobita",
+  "cite": "Wikipedia: Trilobite. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391701965",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-salamander",
+  "cite": "Wikipedia: Salamander. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1390950965",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wp-polydactyly",
+  "cite": "Wikipedia: Polydactyly in stem-tetrapods. Shortened and rewritten.",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1318625682",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
  }
 ]

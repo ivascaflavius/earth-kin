@@ -17,12 +17,20 @@ The GPL-3.0 in `LICENSE` covers the code only (`js/`, `css/`, `tools/`, `tests/`
 
 All of these were selected, simplified or converted for this project. `sources.json` has the full list.
 
+## Texts
+
+The texts in `cards.json`, `notes.json`, `events.json`, `tours.json`, `stars.json`, `transitions.json` and `twice.json` were written for this project. Many are based on English Wikipedia articles, so all of them are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each card links the exact article revision that was used, and `sources.json` lists the rest.
+
 ## Pictures
 
-Silhouettes come from PhyloPic (https://www.phylopic.org). The pictures in `data/img/pictures/` were made from them by `tools/build_pictures.py`, so they are changed versions and keep the licence of their silhouette.
+Most silhouettes come from PhyloPic (https://www.phylopic.org). The pictures in `data/img/pictures/` and the small icons in `data/img/icons.webp` were made from them, so they are changed versions and keep the licence of their silhouette.
 
-- Public domain (CC0 or Public Domain Mark): 123 pictures. Contributors are credited in `silhouettes.json`.
-- The pictures below need credit. Pictures made from CC BY-SA silhouettes are CC BY-SA too.
+- Public domain (CC0 or Public Domain Mark): 118 pictures. Contributors are credited in `silhouettes.json`.
+- Drawn for this project, CC BY-SA 4.0: 7 pictures.
+- From others, credit needed: 25 pictures. Pictures made from CC BY-SA silhouettes are CC BY-SA too.
+- The icon and share image in `img/` were made for this project. The share image uses public domain silhouettes only.
+
+### Credited silhouettes
 
 | Picture | Shows | Credit | Licence | Source |
 |---|---|---|---|---|
@@ -38,7 +46,6 @@ Silhouettes come from PhyloPic (https://www.phylopic.org). The pictures in `data
 | `dimetrodon` | Dimetrodon giganhomogenes | Will Toosey | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [PhyloPic](https://www.phylopic.org/images/c5dbbce1-9b2b-4236-a6e3-0d9cd9ab0ff6) |
 | `eryops` | Eryops megacephalus | Dmitry Bogdanov | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/cc47c5a8-70ae-4b65-93ab-24a29e72805e) |
 | `giant-kelp` | Macrocystis pyrifera | Harold N Eyster | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [PhyloPic](https://www.phylopic.org/images/9acf11fa-89dd-4a56-b3da-8665c406c6f5) |
-| `graptolite` | Rhabdinopora flabelliformis parabola | DW Bapst (modified from Cooper et al., 1998) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [PhyloPic](https://www.phylopic.org/images/142da253-0fa5-4c9b-ad6b-5b00188364ec) |
 | `haikouichthys` | Haikouichthys ercaicunensis | Nobu Tamura | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/2cf72aa7-f948-48db-a1f7-514b6695053b) |
 | `hallucigenia` | Hallucigenia sparsa | Caleb M. Brown | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/d22339f4-2d2e-42ca-9bec-4c9dfdac2a23) |
 | `halobacterium` | Halobacterium salinarum | Matt Crook | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/785c0c53-c669-44ab-b4e6-733379ef8d35) |
@@ -52,3 +59,40 @@ Silhouettes come from PhyloPic (https://www.phylopic.org). The pictures in `data
 | `rickettsia` | Rickettsia rickettsii | Matt Crook | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/41feb63b-c31e-46c1-b811-598163a69125) |
 | `starfish` | Asterias rubens | Hans Hillewaert (photo) and T. Michael Keesey (vectorization) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/a3dd3044-648c-4e45-93f0-21a156247132) |
 | `sulfolobus` | Sulfolobus acidocaldarius | Matt Crook | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [PhyloPic](https://www.phylopic.org/images/e0fc6004-a5cb-44a2-af72-f76cfdef01fb) |
+
+### Our own drawings
+
+Outlines, inner lines and bone diagrams drawn for this project, CC BY-SA 4.0. "After" names what we looked at.
+
+| Picture | What we drew | After |
+|---|---|---|
+| `acanthostega` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Acanthostega) |
+| `ambulocetus` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Ambulocetus) |
+| `ammonite` | inner lines | [coil and ribs as in photographs in the article Ammonoidea](https://en.wikipedia.org/wiki/Ammonoidea) |
+| `anomalocaris` | inner lines | [reconstruction by Junnn11 (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:20191203_Anomalocaris_canadensis.png) |
+| `archaeopteryx` | inner lines | [skeletons of seven specimens, J. A. Headden (CC BY 3.0); feather lines after the Berlin specimen](https://commons.wikimedia.org/wiki/File:Archaeopteryx_skeletals.jpg) |
+| `bacillus` | outline and inner lines | [the description of the cells in the article Bacillus subtilis](https://en.wikipedia.org/wiki/Bacillus_subtilis) |
+| `bangiomorpha` | outline and inner lines | [Bangiomorpha pubescens microfossil, Anderson, Mughal and Wedlake (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Bangiomorpha_pubescens,_Hunting_Formation_(Sumerset_Island,_Nunavut,_Canada).jpg) |
+| `basilosaurus` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Basilosaurus) |
+| `belemnite` | outline and inner lines | [Belemnitella americana, two guards, photo by Skye McDavid (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Belemnitella_americana.jpg) |
+| `blue-whale` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Blue_whale) |
+| `coccolithophore` | inner lines | [plates as in the electron-microscope pictures in the article Coccolithophore](https://en.wikipedia.org/wiki/Coccolithophore) |
+| `dickinsonia` | inner lines | [growth diagram of Dickinsonia costata, S. Wasif for Evans, Droser and Gehling (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Dickinsonia_growth.png) |
+| `dimetrodon` | inner lines | [skeleton AMNH 4636, photo by Smokeybjb (CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Dimetrodon_limbatus_AMNH_4636.JPG) |
+| `eusthenopteron` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Eusthenopteron) |
+| `garden-snail` | inner lines | [shell as in photographs in the article Cornu aspersum](https://en.wikipedia.org/wiki/Cornu_aspersum) |
+| `glossopteris` | outline and inner lines | [Glossopteris leaves, Houston Museum of Natural Science, photo by Daderot (CC0)](https://commons.wikimedia.org/wiki/File:Glossopteris_sp.,_seed_ferns,_Permian_-_Triassic_-_Houston_Museum_of_Natural_Science_-_DSC01765.JPG) |
+| `graptolite` | outline and inner lines | [Didymograptus murchisoni, photo by Kevin Walsh, retouched by Verisimilus (CC BY 2.0)](https://commons.wikimedia.org/wiki/File:Didymograptus_murchisoni_small.jpg) |
+| `hippo` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Hippopotamus) |
+| `ichthyostega` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Ichthyostega) |
+| `indohyus` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Indohyus) |
+| `meganeura` | inner lines | [eye and body rings placed on the outline](https://en.wikipedia.org/wiki/Meganeura) |
+| `nautilus` | inner lines | [shell, hood and eye as in photographs in the article Chambered nautilus](https://en.wikipedia.org/wiki/Chambered_nautilus) |
+| `oyster` | inner lines | [growth lines follow the outline itself](https://en.wikipedia.org/wiki/Pacific_oyster) |
+| `pakicetus` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Pakicetus) |
+| `spinosaurus` | inner lines | [spines of the sail as in the skeletal drawings in the article Spinosaurus](https://en.wikipedia.org/wiki/Spinosaurus) |
+| `streptomyces` | outline and inner lines | [the description of the filaments and spore chains in the article Streptomyces](https://en.wikipedia.org/wiki/Streptomyces) |
+| `tiktaalik` | inner lines | [eye, mouth and limb lines placed on the outline](https://en.wikipedia.org/wiki/Tiktaalik) |
+| `trilobite` | outline and inner lines | [Elrathia kingii, Wheeler Shale, photo by Wilson44691 (public domain)](https://commons.wikimedia.org/wiki/File:ElrathiakingiUtahWheelerCambrian.jpg) |
+| `tyrannosaurus` | inner lines | [eye, mouth and limbs placed on the outline](https://en.wikipedia.org/wiki/Tyrannosaurus) |
+| `woolly-mammoth` | inner lines | [eye, ear and hair placed on the outline](https://en.wikipedia.org/wiki/Woolly_mammoth) |

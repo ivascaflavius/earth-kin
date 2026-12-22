@@ -1,0 +1,132 @@
+{
+ "note": "Our own drawings. outline: we drew the whole shape. Without it: we drew only the inner lines. Licence CC BY-SA 4.0.",
+ "items": {
+  "acanthostega": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Acanthostega"
+  },
+  "ambulocetus": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Ambulocetus"
+  },
+  "ammonite": {
+   "after": "coil and ribs as in photographs in the article Ammonoidea",
+   "url": "https://en.wikipedia.org/wiki/Ammonoidea"
+  },
+  "anomalocaris": {
+   "after": "reconstruction by Junnn11 (CC BY-SA 4.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:20191203_Anomalocaris_canadensis.png"
+  },
+  "archaeopteryx": {
+   "after": "skeletons of seven specimens, J. A. Headden (CC BY 3.0); feather lines after the Berlin specimen",
+   "url": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_skeletals.jpg"
+  },
+  "bacillus": {
+   "after": "the description of the cells in the article Bacillus subtilis",
+   "url": "https://en.wikipedia.org/wiki/Bacillus_subtilis",
+   "outline": true
+  },
+  "bangiomorpha": {
+   "after": "Bangiomorpha pubescens microfossil, Anderson, Mughal and Wedlake (CC BY 4.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bangiomorpha_pubescens,_Hunting_Formation_(Sumerset_Island,_Nunavut,_Canada).jpg",
+   "outline": true
+  },
+  "basilosaurus": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Basilosaurus"
+  },
+  "belemnite": {
+   "after": "Belemnitella americana, two guards, photo by Skye McDavid (CC BY 4.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Belemnitella_americana.jpg",
+   "outline": true
+  },
+  "blue-whale": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Blue_whale"
+  },
+  "coccolithophore": {
+   "after": "plates as in the electron-microscope pictures in the article Coccolithophore",
+   "url": "https://en.wikipedia.org/wiki/Coccolithophore"
+  },
+  "dickinsonia": {
+   "after": "growth diagram of Dickinsonia costata, S. Wasif for Evans, Droser and Gehling (CC BY 4.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Dickinsonia_growth.png"
+  },
+  "dimetrodon": {
+   "after": "skeleton AMNH 4636, photo by Smokeybjb (CC BY-SA 3.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Dimetrodon_limbatus_AMNH_4636.JPG"
+  },
+  "eusthenopteron": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Eusthenopteron"
+  },
+  "garden-snail": {
+   "after": "shell as in photographs in the article Cornu aspersum",
+   "url": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+  },
+  "glossopteris": {
+   "after": "Glossopteris leaves, Houston Museum of Natural Science, photo by Daderot (CC0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Glossopteris_sp.,_seed_ferns,_Permian_-_Triassic_-_Houston_Museum_of_Natural_Science_-_DSC01765.JPG",
+   "outline": true
+  },
+  "graptolite": {
+   "after": "Didymograptus murchisoni, photo by Kevin Walsh, retouched by Verisimilus (CC BY 2.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Didymograptus_murchisoni_small.jpg",
+   "outline": true
+  },
+  "hippo": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+  },
+  "ichthyostega": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Ichthyostega"
+  },
+  "indohyus": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Indohyus"
+  },
+  "meganeura": {
+   "after": "eye and body rings placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Meganeura"
+  },
+  "nautilus": {
+   "after": "shell, hood and eye as in photographs in the article Chambered nautilus",
+   "url": "https://en.wikipedia.org/wiki/Chambered_nautilus"
+  },
+  "oyster": {
+   "after": "growth lines follow the outline itself",
+   "url": "https://en.wikipedia.org/wiki/Pacific_oyster"
+  },
+  "pakicetus": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Pakicetus"
+  },
+  "spinosaurus": {
+   "after": "spines of the sail as in the skeletal drawings in the article Spinosaurus",
+   "url": "https://en.wikipedia.org/wiki/Spinosaurus"
+  },
+  "streptomyces": {
+   "after": "the description of the filaments and spore chains in the article Streptomyces",
+   "url": "https://en.wikipedia.org/wiki/Streptomyces",
+   "outline": true
+  },
+  "tiktaalik": {
+   "after": "eye, mouth and limb lines placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Tiktaalik"
+  },
+  "trilobite": {
+   "after": "Elrathia kingii, Wheeler Shale, photo by Wilson44691 (public domain)",
+   "url": "https://commons.wikimedia.org/wiki/File:ElrathiakingiUtahWheelerCambrian.jpg",
+   "outline": true
+  },
+  "tyrannosaurus": {
+   "after": "eye, mouth and limbs placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+  },
+  "woolly-mammoth": {
+   "after": "eye, ear and hair placed on the outline",
+   "url": "https://en.wikipedia.org/wiki/Woolly_mammoth"
+  }
+ }
+}

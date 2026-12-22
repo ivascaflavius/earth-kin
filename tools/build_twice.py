@@ -1,0 +1,18 @@
+"""Writes data/twice.json: features that came up more than once. The number of origins comes from the source, never from our tree."""
+import json, pathlib
+R = pathlib.Path(__file__).resolve().parent.parent / 'data'
+o = lambda name, node, note='': dict(name=name, node=node, note=note)
+T = [
+ dict(id='flight', title='Powered flight', count='At least four times', text='Gliding is common. Flying with beating wings is not. Insects did it first. Pterosaurs, birds and bats each turned an arm into a wing, and each in its own way.',
+  origins=[o('Insects', 'insecta', 'thin outgrowths of the outer shell'), o('Pterosaurs', 'pteranodon', 'skin on one very long finger'), o('Birds', 'aves', 'feathers on arm and hand'), o('Bats', 'flying-fox', 'skin between long fingers')], note='Some studies count more origins, among dinosaurs close to birds.', src=['wp-flying', 'wp-pterosaur', 'wp-bat']),
+ dict(id='eyes', title='Camera eyes', count='At least three times', text='A camera eye has one lens that throws a picture on the back of the eye. Yours is one. So is the eye of an octopus, though your shared ancestor could probably only sense light. Box jellyfish have such eyes too, without a brain.',
+  origins=[o('Vertebrates', 'vertebrata'), o('Octopuses and squids', 'coleoidea'), o('Box jellyfish', 'cnidaria', 'not in our tree; the dot marks jellyfish and corals')], note='Complex eyes of all kinds have come up several times. Insects and trilobites have eyes with many lenses.', src=['wp-eye']),
+ dict(id='shape', title='The shape of a sea hunter', count='Three examples', text='Fast swimmers need a smooth, pointed body. Fish had it first. Ichthyosaurs were reptiles whose ancestors had walked on land. So did the ancestors of dolphins and whales. Water pushes back in the same way on everyone.',
+  origins=[o('Fish such as sharks', 'great-white'), o('Ichthyosaurs', 'ichthyosaurus', 'reptiles'), o('Dolphins and whales', 'pelagiceti', 'mammals; our tree has whales but no dolphin')], note='Our source gives examples and no accepted number of origins.', src=['wp-convergent', 'wp-ichthyosaur', 'wp-dolphin']),
+ dict(id='bodies', title='Bodies of many cells', count='At least 25 times, six of them complex', text='Cells have joined into simple groups again and again. Large bodies with many kinds of cells are rarer. They are known from six groups, all with cells that have a nucleus.',
+  origins=[o('Animals', 'metazoa'), o('Land plants', 'embryophyta'), o('Green algae', 'stonewort'), o('Red algae', 'bangiomorpha'), o('Brown algae', 'giant-kelp'), o('Fungi', 'dikarya')], note='The higher number counts simple clusters and threads too.', src=['wp-multicell']),
+ dict(id='warm', title='Warm-bloodedness', count='Twice', text='Birds and mammals make so much heat that they stay warm in the cold. Their shared ancestor lived over 300 million years ago and most likely did not. Tuna and some sharks warm only parts of the body.',
+  origins=[o('Birds and their dinosaur relatives', 'avemetatarsalia', 'the exact starting point is debated'), o('Mammals and their early relatives', 'therapsida', 'the exact starting point is debated')], note='The dots mark likely groups, not a known moment.', src=['legendre-2020', 'wp-endotherm'])]
+N = {n['id'] for n in json.load(open(R / 'tree.json'))['nodes']}; S = {s['id'] for s in json.load(open(R / 'sources.json'))}
+for t in T: assert all(q['node'] in N for q in t['origins']) and all(q in S for q in t['src']) and len(t['text'].split()) <= 60, (t['id'], len(t['text'].split()))
+json.dump(dict(items=T), open(R / 'twice.json', 'w'), ensure_ascii=False, indent=1); print('ok')
