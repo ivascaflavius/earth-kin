@@ -1,0 +1,1064 @@
+{
+ "note": "Made from the silhouettes by tools/build_pictures.py. style: plate = living, stone = extinct. Credit and licence: see the same id in silhouettes.json; state that the outline was changed. CC BY-SA silhouettes give CC BY-SA pictures.",
+ "missing": [
+  "glossopteris"
+ ],
+ "items": {
+  "acanthostega": {
+   "file": "img/pictures/acanthostega.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 419,
+   "review": "ok"
+  },
+  "african-elephant": {
+   "file": "img/pictures/african-elephant.webp",
+   "style": "plate",
+   "w": 435,
+   "h": 800,
+   "review": "ok"
+  },
+  "amborella": {
+   "file": "img/pictures/amborella.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 401,
+   "review": "ok"
+  },
+  "ambulocetus": {
+   "file": "img/pictures/ambulocetus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "ammonite": {
+   "file": "img/pictures/ammonite.webp",
+   "style": "stone",
+   "w": 710,
+   "h": 780,
+   "review": "detail",
+   "note": "add coil and ribs"
+  },
+  "amoeba": {
+   "file": "img/pictures/amoeba.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 655,
+   "review": "ok"
+  },
+  "anomalocaris": {
+   "file": "img/pictures/anomalocaris.webp",
+   "style": "stone",
+   "w": 768,
+   "h": 780,
+   "review": "ok"
+  },
+  "archaefructus": {
+   "file": "img/pictures/archaefructus.webp",
+   "style": "stone",
+   "w": 765,
+   "h": 780,
+   "review": "ok"
+  },
+  "archaeocyathus": {
+   "file": "img/pictures/archaeocyathus.webp",
+   "style": "stone",
+   "w": 434,
+   "h": 780,
+   "review": "ok"
+  },
+  "archaeopteris": {
+   "file": "img/pictures/archaeopteris.webp",
+   "style": "stone",
+   "w": 457,
+   "h": 780,
+   "review": "ok"
+  },
+  "archaeopteryx": {
+   "file": "img/pictures/archaeopteryx.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 725,
+   "review": "ok"
+  },
+  "armadillo": {
+   "file": "img/pictures/armadillo.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 305,
+   "review": "ok"
+  },
+  "arthropleura": {
+   "file": "img/pictures/arthropleura.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "asgard": {
+   "file": "img/pictures/asgard.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 466,
+   "review": "ok"
+  },
+  "australopithecus": {
+   "file": "img/pictures/australopithecus.webp",
+   "style": "stone",
+   "w": 526,
+   "h": 780,
+   "review": "ok"
+  },
+  "axolotl": {
+   "file": "img/pictures/axolotl.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 588,
+   "review": "ok"
+  },
+  "bacillus": {
+   "file": "img/pictures/bacillus.webp",
+   "style": "plate",
+   "w": 792,
+   "h": 800,
+   "review": "detail",
+   "note": "outline is a colony, not one cell"
+  },
+  "bakers-yeast": {
+   "file": "img/pictures/bakers-yeast.webp",
+   "style": "plate",
+   "w": 483,
+   "h": 800,
+   "review": "ok"
+  },
+  "bangiomorpha": {
+   "file": "img/pictures/bangiomorpha.webp",
+   "style": "stone",
+   "w": 721,
+   "h": 780,
+   "review": "redraw",
+   "note": "Outline is a leafy living relative; Bangiomorpha was a thread of cells"
+  },
+  "basilosaurus": {
+   "file": "img/pictures/basilosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "belemnite": {
+   "file": "img/pictures/belemnite.webp",
+   "style": "stone",
+   "w": 419,
+   "h": 780,
+   "review": "redraw",
+   "note": "Outline is Trachyteuthis, a different squid relative"
+  },
+  "blue-whale": {
+   "file": "img/pictures/blue-whale.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 259,
+   "review": "ok"
+  },
+  "bracken": {
+   "file": "img/pictures/bracken.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 639,
+   "review": "ok"
+  },
+  "bread-mould": {
+   "file": "img/pictures/bread-mould.webp",
+   "style": "plate",
+   "w": 741,
+   "h": 800,
+   "review": "ok"
+  },
+  "cat": {
+   "file": "img/pictures/cat.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 661,
+   "review": "ok"
+  },
+  "cephalaspis": {
+   "file": "img/pictures/cephalaspis.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 452,
+   "review": "ok"
+  },
+  "charnia": {
+   "file": "img/pictures/charnia.webp",
+   "style": "stone",
+   "w": 420,
+   "h": 780,
+   "review": "ok"
+  },
+  "chicken": {
+   "file": "img/pictures/chicken.webp",
+   "style": "plate",
+   "w": 798,
+   "h": 800,
+   "review": "ok"
+  },
+  "chimpanzee": {
+   "file": "img/pictures/chimpanzee.webp",
+   "style": "plate",
+   "w": 626,
+   "h": 800,
+   "review": "ok"
+  },
+  "chlamydomonas": {
+   "file": "img/pictures/chlamydomonas.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 776,
+   "review": "ok"
+  },
+  "choanoflagellate": {
+   "file": "img/pictures/choanoflagellate.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 309,
+   "review": "ok"
+  },
+  "chytrid": {
+   "file": "img/pictures/chytrid.webp",
+   "style": "plate",
+   "w": 641,
+   "h": 800,
+   "review": "ok"
+  },
+  "coccolithophore": {
+   "file": "img/pictures/coccolithophore.webp",
+   "style": "plate",
+   "w": 733,
+   "h": 800,
+   "review": "detail",
+   "note": "add plates"
+  },
+  "coelacanth": {
+   "file": "img/pictures/coelacanth.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 435,
+   "review": "ok"
+  },
+  "comb-jelly": {
+   "file": "img/pictures/comb-jelly.webp",
+   "style": "plate",
+   "w": 545,
+   "h": 800,
+   "review": "ok"
+  },
+  "common-frog": {
+   "file": "img/pictures/common-frog.webp",
+   "style": "plate",
+   "w": 770,
+   "h": 800,
+   "review": "ok"
+  },
+  "cooksonia": {
+   "file": "img/pictures/cooksonia.webp",
+   "style": "stone",
+   "w": 562,
+   "h": 780,
+   "review": "ok"
+  },
+  "deinococcus": {
+   "file": "img/pictures/deinococcus.webp",
+   "style": "plate",
+   "w": 710,
+   "h": 800,
+   "review": "ok"
+  },
+  "dickinsonia": {
+   "file": "img/pictures/dickinsonia.webp",
+   "style": "stone",
+   "w": 725,
+   "h": 780,
+   "review": "detail",
+   "note": "add body segments"
+  },
+  "dictyostelium": {
+   "file": "img/pictures/dictyostelium.webp",
+   "style": "plate",
+   "w": 422,
+   "h": 800,
+   "review": "ok"
+  },
+  "dimetrodon": {
+   "file": "img/pictures/dimetrodon.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 507,
+   "review": "ok"
+  },
+  "diplodocus": {
+   "file": "img/pictures/diplodocus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 486,
+   "review": "ok"
+  },
+  "dodo": {
+   "file": "img/pictures/dodo.webp",
+   "style": "stone",
+   "w": 630,
+   "h": 780,
+   "review": "ok"
+  },
+  "dog": {
+   "file": "img/pictures/dog.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 786,
+   "review": "ok"
+  },
+  "dunkleosteus": {
+   "file": "img/pictures/dunkleosteus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 469,
+   "review": "ok"
+  },
+  "e-coli": {
+   "file": "img/pictures/e-coli.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 772,
+   "review": "ok"
+  },
+  "earthworm": {
+   "file": "img/pictures/earthworm.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 536,
+   "review": "ok"
+  },
+  "emperor-penguin": {
+   "file": "img/pictures/emperor-penguin.webp",
+   "style": "plate",
+   "w": 519,
+   "h": 800,
+   "review": "ok"
+  },
+  "eryops": {
+   "file": "img/pictures/eryops.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 454,
+   "review": "ok"
+  },
+  "euglena": {
+   "file": "img/pictures/euglena.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 592,
+   "review": "ok"
+  },
+  "eurypterus": {
+   "file": "img/pictures/eurypterus.webp",
+   "style": "stone",
+   "w": 596,
+   "h": 780,
+   "review": "ok"
+  },
+  "eusthenopteron": {
+   "file": "img/pictures/eusthenopteron.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "fly-agaric": {
+   "file": "img/pictures/fly-agaric.webp",
+   "style": "plate",
+   "w": 576,
+   "h": 800,
+   "review": "ok"
+  },
+  "flying-fox": {
+   "file": "img/pictures/flying-fox.webp",
+   "style": "plate",
+   "w": 544,
+   "h": 800,
+   "review": "ok"
+  },
+  "fruit-fly": {
+   "file": "img/pictures/fruit-fly.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 486,
+   "review": "ok"
+  },
+  "garden-snail": {
+   "file": "img/pictures/garden-snail.webp",
+   "style": "plate",
+   "w": 421,
+   "h": 800,
+   "review": "detail",
+   "note": "add shell spiral"
+  },
+  "garden-spider": {
+   "file": "img/pictures/garden-spider.webp",
+   "style": "plate",
+   "w": 550,
+   "h": 800,
+   "review": "ok"
+  },
+  "giant-kelp": {
+   "file": "img/pictures/giant-kelp.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 534,
+   "review": "ok"
+  },
+  "giant-sequoia": {
+   "file": "img/pictures/giant-sequoia.webp",
+   "style": "plate",
+   "w": 260,
+   "h": 800,
+   "review": "ok"
+  },
+  "giardia": {
+   "file": "img/pictures/giardia.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 483,
+   "review": "ok"
+  },
+  "ginkgo": {
+   "file": "img/pictures/ginkgo.webp",
+   "style": "plate",
+   "w": 489,
+   "h": 800,
+   "review": "ok"
+  },
+  "gloeomargarita": {
+   "file": "img/pictures/gloeomargarita.webp",
+   "style": "plate",
+   "w": 395,
+   "h": 800,
+   "review": "ok"
+  },
+  "graptolite": {
+   "file": "img/pictures/graptolite.webp",
+   "style": "stone",
+   "w": 775,
+   "h": 780,
+   "review": "redraw",
+   "note": "Outline is a net-shaped relative; Didymograptus looks like a tuning fork"
+  },
+  "great-white": {
+   "file": "img/pictures/great-white.webp",
+   "style": "plate",
+   "w": 334,
+   "h": 800,
+   "review": "ok"
+  },
+  "green-turtle": {
+   "file": "img/pictures/green-turtle.webp",
+   "style": "plate",
+   "w": 693,
+   "h": 800,
+   "review": "ok"
+  },
+  "haikouichthys": {
+   "file": "img/pictures/haikouichthys.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "hallucigenia": {
+   "file": "img/pictures/hallucigenia.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 517,
+   "review": "ok"
+  },
+  "halobacterium": {
+   "file": "img/pictures/halobacterium.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 613,
+   "review": "ok"
+  },
+  "herrerasaurus": {
+   "file": "img/pictures/herrerasaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 531,
+   "review": "ok"
+  },
+  "hippo": {
+   "file": "img/pictures/hippo.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 431,
+   "review": "ok"
+  },
+  "honeybee": {
+   "file": "img/pictures/honeybee.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 773,
+   "review": "ok"
+  },
+  "horse": {
+   "file": "img/pictures/horse.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 460,
+   "review": "ok"
+  },
+  "horseshoe-crab": {
+   "file": "img/pictures/horseshoe-crab.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 440,
+   "review": "ok"
+  },
+  "horsetail": {
+   "file": "img/pictures/horsetail.webp",
+   "style": "plate",
+   "w": 293,
+   "h": 800,
+   "review": "ok"
+  },
+  "house-mouse": {
+   "file": "img/pictures/house-mouse.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 425,
+   "review": "ok"
+  },
+  "human": {
+   "file": "img/pictures/human.webp",
+   "style": "plate",
+   "w": 654,
+   "h": 800,
+   "review": "ok"
+  },
+  "ichthyosaurus": {
+   "file": "img/pictures/ichthyosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "ichthyostega": {
+   "file": "img/pictures/ichthyostega.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 649,
+   "review": "ok"
+  },
+  "indohyus": {
+   "file": "img/pictures/indohyus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "kimberella": {
+   "file": "img/pictures/kimberella.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "komodo-dragon": {
+   "file": "img/pictures/komodo-dragon.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 447,
+   "review": "ok"
+  },
+  "ladybird": {
+   "file": "img/pictures/ladybird.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 566,
+   "review": "ok"
+  },
+  "lancelet": {
+   "file": "img/pictures/lancelet.webp",
+   "style": "plate",
+   "w": 136,
+   "h": 800,
+   "review": "ok"
+  },
+  "lepidodendron": {
+   "file": "img/pictures/lepidodendron.webp",
+   "style": "stone",
+   "w": 419,
+   "h": 780,
+   "review": "ok"
+  },
+  "lingula": {
+   "file": "img/pictures/lingula.webp",
+   "style": "plate",
+   "w": 148,
+   "h": 800,
+   "review": "ok"
+  },
+  "liverwort": {
+   "file": "img/pictures/liverwort.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 556,
+   "review": "ok"
+  },
+  "lobster": {
+   "file": "img/pictures/lobster.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 471,
+   "review": "ok"
+  },
+  "lungfish": {
+   "file": "img/pictures/lungfish.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 216,
+   "review": "ok"
+  },
+  "lystrosaurus": {
+   "file": "img/pictures/lystrosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 422,
+   "review": "ok"
+  },
+  "megalodon": {
+   "file": "img/pictures/megalodon.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 438,
+   "review": "ok"
+  },
+  "meganeura": {
+   "file": "img/pictures/meganeura.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 739,
+   "review": "ok"
+  },
+  "methanocaldococcus": {
+   "file": "img/pictures/methanocaldococcus.webp",
+   "style": "plate",
+   "w": 699,
+   "h": 800,
+   "review": "ok"
+  },
+  "monarch": {
+   "file": "img/pictures/monarch.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 471,
+   "review": "ok"
+  },
+  "moon-jelly": {
+   "file": "img/pictures/moon-jelly.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 764,
+   "review": "ok"
+  },
+  "morganucodon": {
+   "file": "img/pictures/morganucodon.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "mosasaurus": {
+   "file": "img/pictures/mosasaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 681,
+   "review": "ok"
+  },
+  "mucrospirifer": {
+   "file": "img/pictures/mucrospirifer.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 419,
+   "review": "ok"
+  },
+  "nautilus": {
+   "file": "img/pictures/nautilus.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 701,
+   "review": "detail",
+   "note": "add coil and stripes"
+  },
+  "neanderthal": {
+   "file": "img/pictures/neanderthal.webp",
+   "style": "stone",
+   "w": 420,
+   "h": 780,
+   "review": "ok"
+  },
+  "nile-crocodile": {
+   "file": "img/pictures/nile-crocodile.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 347,
+   "review": "redraw",
+   "note": "Outline shows only a skull"
+  },
+  "oak": {
+   "file": "img/pictures/oak.webp",
+   "style": "plate",
+   "w": 231,
+   "h": 800,
+   "review": "ok"
+  },
+  "octopus": {
+   "file": "img/pictures/octopus.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 590,
+   "review": "ok"
+  },
+  "opabinia": {
+   "file": "img/pictures/opabinia.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 488,
+   "review": "ok"
+  },
+  "ostrich": {
+   "file": "img/pictures/ostrich.webp",
+   "style": "plate",
+   "w": 697,
+   "h": 800,
+   "review": "ok"
+  },
+  "oyster": {
+   "file": "img/pictures/oyster.webp",
+   "style": "plate",
+   "w": 462,
+   "h": 800,
+   "review": "detail",
+   "note": "add shell layers"
+  },
+  "pakicetus": {
+   "file": "img/pictures/pakicetus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "paleopyrenomycites": {
+   "file": "img/pictures/paleopyrenomycites.webp",
+   "style": "stone",
+   "w": 664,
+   "h": 780,
+   "review": "ok"
+  },
+  "paramecium": {
+   "file": "img/pictures/paramecium.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 452,
+   "review": "ok"
+  },
+  "parasaurolophus": {
+   "file": "img/pictures/parasaurolophus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 560,
+   "review": "ok"
+  },
+  "penicillium": {
+   "file": "img/pictures/penicillium.webp",
+   "style": "plate",
+   "w": 736,
+   "h": 800,
+   "review": "ok"
+  },
+  "pikaia": {
+   "file": "img/pictures/pikaia.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "plasmodium": {
+   "file": "img/pictures/plasmodium.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 773,
+   "review": "ok"
+  },
+  "platypus": {
+   "file": "img/pictures/platypus.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 436,
+   "review": "ok"
+  },
+  "plesiosaurus": {
+   "file": "img/pictures/plesiosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 677,
+   "review": "ok"
+  },
+  "prochlorococcus": {
+   "file": "img/pictures/prochlorococcus.webp",
+   "style": "plate",
+   "w": 395,
+   "h": 800,
+   "review": "ok"
+  },
+  "pteranodon": {
+   "file": "img/pictures/pteranodon.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 444,
+   "review": "ok"
+  },
+  "raven": {
+   "file": "img/pictures/raven.webp",
+   "style": "plate",
+   "w": 690,
+   "h": 800,
+   "review": "ok"
+  },
+  "red-kangaroo": {
+   "file": "img/pictures/red-kangaroo.webp",
+   "style": "plate",
+   "w": 637,
+   "h": 800,
+   "review": "ok"
+  },
+  "rhynia": {
+   "file": "img/pictures/rhynia.webp",
+   "style": "stone",
+   "w": 524,
+   "h": 780,
+   "review": "ok"
+  },
+  "rickettsia": {
+   "file": "img/pictures/rickettsia.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 625,
+   "review": "ok"
+  },
+  "root-fungus": {
+   "file": "img/pictures/root-fungus.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 636,
+   "review": "ok"
+  },
+  "sago-cycad": {
+   "file": "img/pictures/sago-cycad.webp",
+   "style": "plate",
+   "w": 775,
+   "h": 800,
+   "review": "ok"
+  },
+  "sea-lamprey": {
+   "file": "img/pictures/sea-lamprey.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 565,
+   "review": "ok"
+  },
+  "sea-squirt": {
+   "file": "img/pictures/sea-squirt.webp",
+   "style": "plate",
+   "w": 293,
+   "h": 800,
+   "review": "ok"
+  },
+  "sea-urchin": {
+   "file": "img/pictures/sea-urchin.webp",
+   "style": "plate",
+   "w": 795,
+   "h": 800,
+   "review": "ok"
+  },
+  "seahorse": {
+   "file": "img/pictures/seahorse.webp",
+   "style": "plate",
+   "w": 477,
+   "h": 800,
+   "review": "ok"
+  },
+  "spinosaurus": {
+   "file": "img/pictures/spinosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 429,
+   "review": "ok"
+  },
+  "sponge": {
+   "file": "img/pictures/sponge.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 482,
+   "review": "ok"
+  },
+  "staghorn-coral": {
+   "file": "img/pictures/staghorn-coral.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 490,
+   "review": "ok"
+  },
+  "starfish": {
+   "file": "img/pictures/starfish.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 736,
+   "review": "ok"
+  },
+  "stegosaurus": {
+   "file": "img/pictures/stegosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 435,
+   "review": "ok"
+  },
+  "stonewort": {
+   "file": "img/pictures/stonewort.webp",
+   "style": "plate",
+   "w": 343,
+   "h": 800,
+   "review": "ok"
+  },
+  "streptomyces": {
+   "file": "img/pictures/streptomyces.webp",
+   "style": "plate",
+   "w": 675,
+   "h": 800,
+   "review": "detail",
+   "note": "outline is a plain blob"
+  },
+  "sulfolobus": {
+   "file": "img/pictures/sulfolobus.webp",
+   "style": "plate",
+   "w": 711,
+   "h": 800,
+   "review": "ok"
+  },
+  "sunflower": {
+   "file": "img/pictures/sunflower.webp",
+   "style": "plate",
+   "w": 796,
+   "h": 800,
+   "review": "ok"
+  },
+  "tardigrade": {
+   "file": "img/pictures/tardigrade.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 593,
+   "review": "ok"
+  },
+  "thermotoga": {
+   "file": "img/pictures/thermotoga.webp",
+   "style": "plate",
+   "w": 463,
+   "h": 800,
+   "review": "ok"
+  },
+  "thrinaxodon": {
+   "file": "img/pictures/thrinaxodon.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 420,
+   "review": "ok"
+  },
+  "tiktaalik": {
+   "file": "img/pictures/tiktaalik.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 419,
+   "review": "ok"
+  },
+  "triceratops": {
+   "file": "img/pictures/triceratops.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 453,
+   "review": "ok"
+  },
+  "trichoplax": {
+   "file": "img/pictures/trichoplax.webp",
+   "style": "plate",
+   "w": 630,
+   "h": 800,
+   "review": "ok"
+  },
+  "trilobite": {
+   "file": "img/pictures/trilobite.webp",
+   "style": "stone",
+   "w": 615,
+   "h": 780,
+   "review": "redraw",
+   "note": "Outline is Holmia, an early relative with a different shape; needs Elrathia"
+  },
+  "tuatara": {
+   "file": "img/pictures/tuatara.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 476,
+   "review": "ok"
+  },
+  "tyrannosaurus": {
+   "file": "img/pictures/tyrannosaurus.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 468,
+   "review": "ok"
+  },
+  "velociraptor": {
+   "file": "img/pictures/velociraptor.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 441,
+   "review": "ok"
+  },
+  "wheat": {
+   "file": "img/pictures/wheat.webp",
+   "style": "plate",
+   "w": 453,
+   "h": 800,
+   "review": "ok"
+  },
+  "wiwaxia": {
+   "file": "img/pictures/wiwaxia.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 702,
+   "review": "ok"
+  },
+  "woolly-mammoth": {
+   "file": "img/pictures/woolly-mammoth.webp",
+   "style": "stone",
+   "w": 780,
+   "h": 584,
+   "review": "ok"
+  },
+  "zebrafish": {
+   "file": "img/pictures/zebrafish.webp",
+   "style": "plate",
+   "w": 800,
+   "h": 199,
+   "review": "ok"
+  }
+ }
+}

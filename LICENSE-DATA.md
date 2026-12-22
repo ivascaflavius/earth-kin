@@ -19,10 +19,10 @@ All of these were selected, simplified or converted for this project. `sources.j
 
 ## Pictures
 
-Silhouettes come from PhyloPic (https://www.phylopic.org). The engravings in `data/img/engravings/` were made from them by `tools/build_engravings.py`, so they are changed versions and keep the licence of their silhouette.
+Silhouettes come from PhyloPic (https://www.phylopic.org). The pictures in `data/img/pictures/` were made from them by `tools/build_pictures.py`, so they are changed versions and keep the licence of their silhouette.
 
 - Public domain (CC0 or Public Domain Mark): 123 pictures. Contributors are credited in `silhouettes.json`.
-- The pictures below need credit. Engravings made from CC BY-SA pictures are CC BY-SA too.
+- The pictures below need credit. Pictures made from CC BY-SA silhouettes are CC BY-SA too.
 
 | Picture | Shows | Credit | Licence | Source |
 |---|---|---|---|---|

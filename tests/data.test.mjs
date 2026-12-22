@@ -14,9 +14,9 @@ const want={Bacteria:8,Archaea:4,'Single-celled and algae':10,Plants:18,Fungi:7,
 tips.forEach(t=>got[t.group]=(got[t.group]||0)+1);for(const g in want)if(got[g]!==want[g])err(`group ${g}: ${got[g]} not ${want[g]}`);
 const okLic=l=>/(publicdomain|licenses\/by(-sa)?\/|^cc[ -]by(-sa)?[ -]|^cc0|^public domain|^pdm|^no restrictions)/i.test(l)&&!/[- ]n[cd]\b/i.test(l);
 for(const[f,o]of[['silhouettes',J('silhouettes.json')],['images',fs.existsSync(D+'images.json')?J('images.json'):{}]])for(const[id,i]of Object.entries(o)){if(!by.has(id))err(f+': unknown tip '+id);if(!i)continue;if(!okLic(i.licence))err(`${f} ${id}: licence ${i.licence}`);if(!i.page)err(`${f} ${id}: no link`);if(!(i.author||i.attribution||i.contributor))err(`${f} ${id}: no author`);if(i.file&&!fs.existsSync(D+i.file))err(`${f} ${id}: file missing`)}
-{const sil=J('silhouettes.json'),en=J('engravings.json').items;for(const[id,x]of Object.entries(sil))if(x&&!en[id])err('no engraving: '+id);
-for(const[id,x]of Object.entries(en)){if(!sil[id])err('engraving without credited silhouette: '+id);if(!fs.existsSync(D+x.file))err('engraving file missing: '+id)}
-for(const[d,ext]of[['silhouettes','.svg'],['engravings','.webp']])for(const f of fs.readdirSync(D+'img/'+d))if(!sil[f.replace(ext,'')])err(`uncredited picture: ${d}/${f}`);
+{const sil=J('silhouettes.json'),en=J('pictures.json').items;for(const[id,x]of Object.entries(sil))if(x&&!en[id])err('no picture: '+id);
+for(const[id,x]of Object.entries(en)){if(!sil[id])err('picture without credited silhouette: '+id);if((by.get(id)?.status==='living')!==(x.style==='plate'))err('wrong picture style: '+id);if(!fs.existsSync(D+x.file))err('picture file missing: '+id)}
+for(const[d,ext]of[['silhouettes','.svg'],['pictures','.webp']])for(const f of fs.readdirSync(D+'img/'+d))if(!sil[f.replace(ext,'')])err(`uncredited picture: ${d}/${f}`);
 console.log('PICTURES: to redraw',Object.entries(en).filter(([,x])=>x.review==='redraw').map(([k])=>k).join(', '),'| need inner detail',Object.values(en).filter(x=>x.review==='detail').length,'| none: glossopteris')}
 for(const e of J('events.json').events){useSrc('event '+e.id,e.src);if(!e.src.length)err('event without source '+e.id);if(e.node&&!by.has(e.node))err('event node '+e.node);if(e.from<e.to)err('event dates '+e.id)}
 const dl=J('daylength.json');dl.points.forEach(p=>{if(p.src)useSrc('daylength',[p.src]);else if(p.age)err('day length without source at '+p.age)});

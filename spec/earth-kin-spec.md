@@ -102,8 +102,8 @@ data/                 ready: tree.json (draft), timescale.json, climate.json,
                       sites.json, places.json, daylength.json,
                       oxygen.json, events.json (part), splits.json,
                       sources.json, silhouettes.json,
-                      engravings.json, img/silhouettes/,
-                      img/engravings/, raw/ (for checking only)
+                      pictures.json, img/silhouettes/,
+                      img/pictures/, raw/ (for checking only)
                       to write: cards/, tours.json, transitions.json, stars/
 tools/                data scripts (developer use only)
 tests/                headless, run with node
@@ -395,7 +395,7 @@ This is what makes the product educational and not just pretty.
 
 Opens as a bottom sheet on phones and a side panel elsewhere.
 
-1. Engraving (section 10), common name, scientific name in italics, status.
+1. Picture, stone or ink (section 10), common name, scientific name in italics, status.
 2. **One sentence on why it matters.**
 3. Lived from and to, with a bar on the time axis.
 4. Size, shown as a silhouette next to a person or a hand where a sourced size exists.
@@ -413,7 +413,7 @@ Some organisms deserve more than a card. A **star species** has a full page, ope
 **Launch with 12:** *Dimetrodon*, *Tyrannosaurus*, *Spinosaurus*, *Tiktaalik*, *Indohyus*, *Basilosaurus*, *Archaeopteryx*, *Anomalocaris*, *Dickinsonia*, *Meganeura*, a trilobite, woolly mammoth. Grow to 40 in Phase 5; propose the other 28 for my approval, and include plants, microbes and living species, not only large animals.
 
 **Page contents**
-1. A large engraving with its inner detail drawn in (section 10).
+1. A large picture, stone or ink, with its inner detail (section 10).
 2. Size next to a person.
 3. Four to six labelled body features, each saying what it did and what the evidence is. Labels are HTML placed over the picture, with a numbered list below it, so they work on phones and with screen readers.
 4. The story: 200 to 300 words in short sections.
@@ -428,18 +428,42 @@ If a section has no sourced content, leave it out. Do not pad it.
 
 ## 10. Pictures
 
-**One look for everything.** All organisms are shown as engraved plates made from their silhouettes, bone white on black. No photos, no downloaded artwork, no mix of styles.
+**One look, two materials.** Every picture is made from the species' silhouette. The material tells the visitor something:
+
+- **Extinct: a sandstone slab** with the shape raised in it, like a fossil.
+- **Living: a hatched book plate**, cream lines on black, like an old natural history book.
+
+So stone means gone and ink means alive, everywhere in the product. No photos, no downloaded artwork, no mix of other styles.
 
 ### 10.1 How they are made **[tested]**
-`tools/build_engravings.py` inflates each outline into a soft relief, lights it from the upper left and draws it with fine lines. It is a calculation, not an image model, so **it cannot invent anatomy**: it adds shading and nothing else. All 149 are in `data/img/engravings/` (WebP with transparency, 800 px, about 4.6 MB in total, 100 KB at most each).
+`tools/build_pictures.py` inflates each outline into a soft relief, lights it from the upper left, then draws it as stone or as ink. It reads `status` in `tree.json` to choose. It is a calculation, not an image model, so **it cannot invent anatomy**. All 149 are in `data/img/pictures/`: 58 slabs and 91 plates, WebP with transparency, 8 MB in total, 150 KB at most each.
 
-- `tools/engraving_settings.json` flattens leaves and wings (`cap`) and marks thin parts such as the sails of *Dimetrodon* and *Spinosaurus* (`thin`), which would otherwise look like balloons.
-- Below 96 px **[start]** use the plain silhouette SVG, because the lines blur together. On the tree, use silhouettes only.
-- Lazy-load engravings, with width and height from `engravings.json`.
-- Every picture says "Drawn from an outline. Surface and colour are not shown." once, in the legend and on the credits page.
+- `tools/picture_settings.json` flattens leaves and wings (`cap`) and marks thin parts such as the sails of *Dimetrodon* and *Spinosaurus* (`thin`), which would otherwise look like balloons.
+- On the tree and below 96 px **[start]**, use the plain silhouette SVG for both kinds.
+- Lazy-load pictures, with width, height and `style` from `pictures.json`.
+- Slab brown is the one exception to "timescale colours only" in section 12. Never use it for anything else.
 
-### 10.2 Outlines that need work
-`engravings.json` has a `review` field for each picture:
+### 10.2 Being honest about the stone
+The slabs are illustrations, not photographs of fossils. Most real fossils are bones, teeth, shells, leaves or prints, and rarely a whole body shape.
+
+- Under every slab: "Illustration in fossil style. Real fossils of this species: …", completed from a source, for example "bones and teeth". If no source was read, end after "style."
+- Never call a slab "the fossil of" anything, and never show one as evidence.
+- "Found by" on star pages links to a museum or paper with the real specimen.
+
+### 10.3 Living species have fossils too
+46 of the 91 living species have a dated fossil record in our data, either their own or that of a close relative (`rangeOf` says which). Being alive decides the picture, but the fossils are not hidden:
+
+- The card shows a small stone chip reading "Also known from fossils", with the date of the oldest one. Follow the trust rules in section 13: if the range is in doubt, write "first fossil uncertain" and no date; if it belongs to the genus or a relative, say so.
+- The other 45 have no dated record in our data. Say "No dated fossil in our data", never "has no fossils".
+- The chip opens the fossil sites on the globe, if there are any.
+
+### 10.4 When time moves
+- **In the extinction view**, when a species disappears its silhouette on the tree fades to stone brown, then to the dim state. With reduced motion, it changes at once.
+- **In a great transition**, the extinct steps are slabs and the living end point is a plate, so the last step visibly comes to life.
+- A species card always shows its status today, whatever `T` is.
+
+### 10.5 Outlines that need work
+`pictures.json` has a `review` field for each picture:
 
 | Status | Species | What to do |
 |---|---|---|
@@ -449,18 +473,18 @@ If a section has no sourced content, leave it out. Do not pad it.
 
 Until a `redraw` picture is fixed, the card must say "Outline of a relative". The same goes for every silhouette whose `match` is `relative`; for `same genus`, name the species shown.
 
-### 10.3 Inner detail
-A second layer adds what an outline cannot show: eye, mouth, shell coil, body segments, sail spines, feathers. It is a hand-written SVG per species, `data/img/details/<id>.svg`, in the same line style, laid over the engraving.
+### 10.6 Inner detail
+Inner lines add what an outline cannot show: eye, mouth, shell coil, body segments, sail spines, feathers. Write them as strokes in `data/img/details/<id>.svg`, with the same `viewBox` as the silhouette, then run `python3 tools/build_pictures.py <id>`. The script carves them into the stone or inks them on the plate **[tested]**.
 
 - Needed for the 12 star species, the 8 plain ones above and every step of a great transition. Optional elsewhere.
 - Base each on a cited published figure. Redraw, never trace. Leave out anything the figure does not show.
 - List them all for my review, next to the figure they came from.
 
-### 10.4 Pictures from an AI image model
+### 10.7 Pictures from an AI image model
 Not needed, and not part of the build: Claude Code has no image generator. If I later add some for star species, they must start from the same silhouette, use one fixed style description, match the outline, and be labelled "AI-generated reconstruction". I check each against a cited reconstruction for the number of fingers, limb position, teeth and feathers before it goes in. The site must be complete without them.
 
-### 10.5 Credits
-- Silhouettes come from PhyloPic: 123 public domain, 11 CC BY, 15 CC BY-SA. Each engraving keeps the credit of its silhouette and says that it was changed. Engravings made from CC BY-SA outlines are CC BY-SA too.
+### 10.8 Credits
+- Silhouettes come from PhyloPic: 123 public domain, 11 CC BY, 15 CC BY-SA. Each picture keeps the credit of its silhouette and says that it was changed. Pictures made from CC BY-SA outlines are CC BY-SA too.
 - **Allowed licences:** public domain, CC0, CC BY and CC BY-SA. **Not allowed:** NonCommercial or NoDerivatives, so that a future app with adverts or a price remains possible.
 - Credits show on the card and on one full credits page. `tests/data.test.mjs` fails on any picture without a credit.
 
@@ -510,7 +534,7 @@ Rules for every transition:
 
 ## 12. Interface
 
-**Art direction:** a natural history museum after closing time. True black background (#000000, good on OLED), bone-white line drawing, and small engraved-style labels. **The official timescale colours are the only colours used.** They mark time everywhere: slider, branches, globe edge, charts. A visitor slowly learns that purple means Triassic. Those colours are for bands and lines, never small text, because several have poor contrast. Serif system font for names, clean sans for data.
+**Art direction:** a natural history museum after closing time. True black background (#000000, good on OLED), bone-white line drawing, and small engraved-style labels. **The official timescale colours are the only colours used, apart from the sandstone of extinct species (section 10).** They mark time everywhere: slider, branches, globe edge, charts. A visitor slowly learns that purple means Triassic. Those colours are for bands and lines, never small text, because several have poor contrast. Serif system font for names, clean sans for data.
 
 This keeps it clearly different from Lineage, which uses a gold and ink atlas look.
 
@@ -645,7 +669,7 @@ Recalculate on resize, zoom, rotation and when the window moves to another monit
 - Load in this order: page and tree index, timescale, then globe and climate data, then card texts by group. The tree must be usable before the globe arrives.
 - Estimate from made-up data the size of 600 species: 15 KB for the tree index and 50 KB for all card texts, both gzipped.
 - Pictures: lazy-loaded, with width and height set so nothing jumps, and `decoding="async"`.
-- Keep at most about ten engravings decoded in memory. Phones and tablets close heavy tabs.
+- Keep at most about ten pictures decoded in memory. Phones and tablets close heavy tabs.
 - Stop everything when the tab is hidden.
 - Offline support through a small service worker, added in Phase 5 only.
 
@@ -740,6 +764,14 @@ Recalculate on resize, zoom, rotation and when the window moves to another monit
 | 11 | two examples corrected to the newer dates | they still used old database values |
 | 18 | one-run mode | your request |
 
+**Fifth update, the same day**
+
+| Section | Change | Why |
+|---|---|---|
+| 10 | extinct species are sandstone slabs, living ones hatched book plates | your decision; the material now carries meaning |
+| 10.2, 10.3 | honesty rules for the slabs; living species show their fossil record as a chip | slabs could be mistaken for real fossils, and living species have fossils too |
+| 2 | `engravings` renamed to `pictures` | there are two styles now |
+
 ---
 
 ## 18. One-run mode
@@ -761,7 +793,7 @@ Use this only when I ask for it. It builds Phases 1 to 4, and the polish part of
 - [ ] Shared state, URL state, strings, config, and the single animation loop
 - [ ] Time axis, timescale bands, slider, true-scale toggle, play button; test against section 3
 - [ ] Tree model, layout and zoom, alive-at-T, lost branches, faint undated joins; test against section 4.3
-- [ ] Cards with silhouettes, engravings, ranges by trust level, sources
+- [ ] Cards with silhouettes, pictures, fossil chip, ranges by trust level, sources
 - [ ] Card texts for 150 species, each from a source opened in the session
 - [ ] Sizes, living regions, ranks and confidence levels, or logged gaps
 - [ ] Search; performance overlay and test
@@ -775,7 +807,7 @@ Use this only when I ask for it. It builds Phases 1 to 4, and the polish part of
 *Phase 3: Stories*
 - [ ] Complete `events.json` to about 30, with sources and texts
 - [ ] Extinction view; trust layer; "What we simplified" page; opening play-through
-- [ ] Pictures: section 10.2 fixes and section 10.3 details
+- [ ] Pictures: section 10.5 fixes, section 10.6 details, and what the real fossils are (10.2)
 - [ ] 12 star pages
 - [ ] Fins to limbs, then land to whales, with diagrams
 - [ ] Four tours
