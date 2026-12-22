@@ -26,7 +26,7 @@ export const S = {
   slider: 'Time slider', lostOn: 'Lost life shown', lostOff: 'Living only', lostHint: 'Show or hide everything that has died out', list: 'List view',
   treeLabel: n => `Tree of life with ${n} species. A list version is available with the List view button.`,
   openCard: n => 'Open ' + n, openBranch: n => 'Go to ' + n, about: 'About this branch',
-  alive: (n, all) => `${n} of the ${all} in this tree`, aliveShort: (n, all) => `${n} of ${all} species`,
+  alive: (n, all) => `${n} of the ${all} species in this tree are known from this time`, aliveShort: (n, all) => `${n} of ${all} species known`,
   notYet: 'not known yet', loading: 'Loading…', failed: 'This part could not be loaded. Check your connection and try again.', retry: 'Try again',
   status: { living: 'Living', extinct: 'Extinct', 'recently extinct': 'Died out recently' },
   lived: 'Lived', since: 'since', fossilDb: 'from a fossil database', uncertain: 'first fossil uncertain', noRecord: 'No dated fossil in our data',
@@ -43,5 +43,8 @@ export const S = {
   range95: 'Published range', midpoint: 'The study gives a range only. The tree draws the middle of it.',
   searchHint: 'Name of a species or group', nothing: 'Nothing found. Try another name.', results: n => n === 1 ? '1 result' : n + ' results', group: 'group', branch: 'branch', species: 'species', star: 'full story',
   legend: 'How to read this', simplified: 'What we simplified', credits: 'Sources and credits',
+  mapNote: 'Today’s outlines, moved to where they were. Real coastlines were different, because seas rose and fell.', lessCertain: 'Less certain: dashed outlines', noMap: 'No reliable map this far back',
+  pinPlace: 'Pin a place', placeTitle: 'Your place through time', placeAt: (n, l) => `${n}: ${Math.abs(l).toFixed(0)}° ${l >= 0 ? 'north' : 'south'}`, noCrust: (n, t) => `This piece of crust had not formed, or cannot be placed, before ${span(t)} ago.`, custom: 'Your place',
+  globeLabel: 'Globe with the continents at the chosen time', vitalsLabel: 'Charts of temperature, carbon dioxide, day length and oxygen', pinCount: n => `${n} fossil ${n === 1 ? 'site' : 'sites'} shown`, day: t => t + ' a day',
   yearsOfDays: (h, d) => `${h} hours in a day, about ${d} days in a year`
 };

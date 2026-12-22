@@ -12,7 +12,7 @@ export const xOf = (t, w) => PAD + toX(axis, t) * (w - 2 * PAD);
 export const tOf = (x, w) => Math.max(0, Math.min(C.OLDEST, toT(axis, Math.max(0, Math.min(1, (x - PAD) / (w - 2 * PAD))))));
 export function setEvents(list) { events = list; dirty = true; wake(); }
 export function readout() {
-  const p = periodAt(state.t), e = epochAt(state.t); $('#age').textContent = age(state.t); $('#period').textContent = p.name + (e && e.name !== p.name ? ' · ' + e.name : ''); $('#swatch').style.background = p.colour;
+  const p = periodAt(state.t), e = epochAt(state.t); $('#age').textContent = age(state.t); $('#period').textContent = p.name; $('#epoch').textContent = e && e.name !== p.name ? e.name : ''; $('#swatch').style.background = p.colour;
   const s = $('#slider'); s.setAttribute('aria-valuenow', Math.round(C.OLDEST - state.t)); s.setAttribute('aria-valuetext', age(state.t) + ', ' + p.name);
 }
 export function step(dir) {

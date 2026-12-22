@@ -5,13 +5,15 @@ import { state, set, subscribe, wake } from './state.js';
 import { $, esc, load, store } from './dom.js';
 import { resize } from './canvas.js';
 import { setTimescale } from './time.js';
-import { buildModel, countAt, label, path, midAge, within } from './tree/model.js';
+import { buildModel, countAt, label, path, midAge } from './tree/model.js';
 import { initTree, setIcons, poke, relayout, setZoom, treeInfo, act } from './tree/draw.js';
-import { initSlider, sliderChanged, setEvents, readout } from './ui/slider.js';
+import { initSlider, sliderChanged, setEvents } from './ui/slider.js';
 import { pages, open, initPanel, showPanel, ln, refresh } from './ui/panel.js';
-import { initCards, cardPage, branchPage, groupPage, speciesButton, node, sourceList } from './ui/card.js';
+import { initCards, cardPage, branchPage, groupPage, speciesButton, node } from './ui/card.js';
 import { setItems, find } from './ui/search.js';
 import { initPerf } from './perf.js';
+import { initWhere, whereChanged } from './ui/where.js';
+import { tempAt, dayAt, dayText } from './vitals.js';
 
 const STARS = ['dimetrodon', 'tyrannosaurus', 'spinosaurus', 'tiktaalik', 'indohyus', 'basilosaurus', 'archaeopteryx', 'anomalocaris', 'dickinsonia', 'meganeura', 'trilobite', 'woolly-mammoth'];
 let m, mode = 'phone', ready = false;
@@ -99,26 +101,30 @@ async function boot() {
   $('#searchBtn').onclick = () => open('search'); $('#menuBtn').onclick = () => open('menu'); $('#listBtn').onclick = () => open(pages.list ? 'list' : 'legend');
   $('#lost').onclick = () => set({ lost: !state.lost }); $('#zoomIn').onclick = () => setZoom(treeInfo().zoom * 1.7);
   $('#zoomOut').onclick = () => { if (treeInfo().zoom <= 1.01) goUp(); else setZoom(treeInfo().zoom / 1.7); }; $('#crumbs').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.id === state.focus) open('branch', b.dataset.id); else set({ focus: b.dataset.id }); };
-  document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; if (b.dataset.act === 'take') { takeMeThere(state.id); if (mode === 'phone') set({ panel: null }); } if (b.dataset.act === 'path') { set({ focus: near(state.id), marks: { paths: [state.id] } }); if (!side()) set({ panel: null, view: 'tree' }); } if (b.dataset.act === 'focus') { const i = b.dataset.id; set({ focus: i, view: 'tree', ...(side() ? {} : { panel: null }) }); } });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; if (b.dataset.act === 'take') { takeMeThere(state.id); if (mode === 'phone') set({ panel: null }); } if (b.dataset.act === 'globe') { const t = midAge(node(state.id)); set({ t: node(state.id).status === 'living' ? 0 : t ?? 0, view: 'globe', ...(side() ? {} : { panel: null }) }); } if (b.dataset.act === 'path') { set({ focus: near(state.id), marks: { paths: [state.id] } }); if (!side()) set({ panel: null, view: 'tree' }); } if (b.dataset.act === 'focus') { const i = b.dataset.id; set({ focus: i, view: 'tree', ...(side() ? {} : { panel: null }) }); } });
   addEventListener('keydown', e => { if (e.key === 'Escape' && state.panel) $('#panelClose').click(); if (e.key === '/' && !/INPUT/.test(e.target.tagName)) { e.preventDefault(); open('search'); } });
   addEventListener('resize', () => { const was = mode; pickMode(); resize(); if (was !== mode) { refresh(); showPanel(side() ? 'home' : null); } }); addEventListener('popstate', () => set(readUrl()));
   subscribe(changed);
   // the card texts, needed for the panel
   const [cards, pics, sils, sources, notes] = await Promise.all(['cards.json', 'pictures.json', 'silhouettes.json', 'sources.json', 'notes.json'].map(load));
   initCards(m, { cards: cards.cards, pics, sils, sources, notes }); setItems(searchItems(notes)); menu.push({ title: 'Look things up', items: [['search', S.search], ['legend', S.legend]] });
-  await startParts(); ready = true; const u = readUrl(); Object.assign(state, u); resize(); changed({ t: 1, id: 1, focus: 1, view: 1, lost: 1, straight: 1, playing: 1, panel: 1, marks: 1 }); initPerf(new URLSearchParams(location.search).get('perf') === '1');
+  await startParts(cards.cards); ready = true; const u = readUrl(); Object.assign(state, u); resize(); changed({ t: 1, id: 1, focus: 1, view: 1, lost: 1, straight: 1, playing: 1, panel: 1, marks: 1 }); initPerf(new URLSearchParams(location.search).get('perf') === '1');
   load('events.json').then(e => setEvents(e.events)); Promise.all([load('icons.json'), picture('data/img/icons.webp')]).then(([map, img]) => setIcons(img, map));
 }
 const picture = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
-async function startParts() {}
+async function startParts(cards) {
+  await initWhere(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
+  $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) set({ view: b.dataset.view, panel: null }); }; for (const b of document.querySelectorAll('#tabs button')) b.textContent = S.tabs[b.dataset.view];
+  const order = ['tree', 'globe', 'vitals']; let from = null;                        // swiping works on the tabs and the header only
+  for (const el of [$('#tabs'), $('#top')]) { el.addEventListener('pointerdown', e => { from = e.clientX; }); el.addEventListener('pointerup', e => { if (from === null || mode !== 'phone') return; const d = e.clientX - from; from = null; if (Math.abs(d) > 60) set({ view: order[Math.max(0, Math.min(2, order.indexOf(state.view) - Math.sign(d)))] }); }); }
+}
 function changed(c) {
-  if (!ready) return; sliderChanged(c);
+  if (!ready) return; sliderChanged(c); whereChanged(c);
   if (c.t) { summary(); poke(); }
   if (c.focus) crumbs(); if (c.focus || c.lost || c.straight || c.id || c.marks) relayout();
   if (c.lost) { $('#lost').textContent = state.lost ? S.lostOn : S.lostOff; $('#lost').setAttribute('aria-pressed', state.lost); store.put('lost', state.lost); }
-  if (c.straight) store.put('straight', state.straight); if (c.view) { $('#app').dataset.view = state.view; resize(); }
+  if (c.straight) store.put('straight', state.straight); if (c.view) { $('#app').dataset.view = state.view; for (const b of document.querySelectorAll('#tabs button')) b.setAttribute('aria-pressed', b.dataset.view === state.view); resize(); }
   if (c.panel || c.arg || c.id) { showPanel(side() ? 'home' : null); }
   if (c.playing && state.playing) wake(); wake(); saveUrl();
 }
 boot().catch(fatal);
-export { m, within, readout, sourceList };

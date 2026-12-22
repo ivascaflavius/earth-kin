@@ -16,3 +16,8 @@ Started 2026-12-22. Finished at the end of the run; see the bottom for what to c
 | 8 | "Desktop" starts at 1180 px, not 1100 | an iPad mini on its side is 1133 px wide and should get the tablet layout | 1100 |
 | 9 | Tree icons come from one packed image made from the silhouettes | 150 separate files of up to 165 KB would be slow on a phone | load each SVG |
 | 10 | A sideways drag on the tree moves time; an up-and-down drag scrolls when zoomed in | makes the whole screen a time control | slider only |
+| 11 | On wide screens the order is tree, species panel, globe | the spec also asks that a card and its place in the tree are not at opposite edges | tree, globe, panel |
+| 12 | Land is drawn as one shape: only outer edges show, not the borders between pieces of crust | 969 separate outlines looked like cracked glass | draw every outline |
+| 13 | Day length at a moment is shown as the span of the nearest measurements on either side | the methods disagree, so no single value is honest | no number between points |
+| 14 | "Species known" in the summary line counts species with a fossil record at that moment, not lineages that must have existed | it can be checked against the data | count lineages |
+| 15 | Tapping land on the globe pins that place, on any plate | works at every age, not only today | cities only |
