@@ -82,10 +82,12 @@ js/tree/draw.js
 js/globe/rotate.js    plate rotations (pure functions)
 js/globe/draw.js
 js/vitals.js
-js/ui/                slider, card, search, tours, cousins, puzzle, sources
+js/ui/                slider, card, search, tours, stars, transitions,
+                      cousins, puzzle, sources
 data/                 tree.json, cards/, plates.json, coast.json,
                       timescale.json, climate.json, daylength.json,
-                      events.json, tours.json, sources.json, img/
+                      events.json, tours.json, transitions.json,
+                      stars/, sources.json, img/
 tools/                data scripts (developer use only)
 tests/                headless, run with node
 ```
@@ -196,7 +198,7 @@ Quality over quantity. Phase 1 has **150 tips**; the finished v1 has **600**. Do
 
 **Choose a species if** it is well known, marks a turning point, represents a big branch, survived or died in a major extinction, or shows a surprising relationship. About 35% to 45% should be extinct. Avoid filling groups with near-duplicates.
 
-**Must be included:** human, chimpanzee, dog, cat, horse, blue whale, platypus, chicken, *Archaeopteryx*, *Tyrannosaurus*, *Triceratops*, *Stegosaurus*, *Dimetrodon*, *Tiktaalik*, *Ichthyostega*, coelacanth, a trilobite, *Anomalocaris*, *Hallucigenia*, *Dickinsonia*, an ammonite, octopus, honeybee, horseshoe crab, *Meganeura*, a graptolite, oak, wheat, *Ginkgo*, *Archaeopteris*, *Glossopteris*, *Cooksonia*, baker's yeast, fly agaric, a cyanobacterium, *E. coli*, an Asgard archaeon, woolly mammoth, dodo, Neanderthal.
+**Must be included:** human, chimpanzee, dog, cat, horse, blue whale, platypus, chicken, *Archaeopteryx*, *Tyrannosaurus*, *Triceratops*, *Stegosaurus*, *Dimetrodon*, *Tiktaalik*, *Ichthyostega*, coelacanth, a trilobite, *Anomalocaris*, *Hallucigenia*, *Dickinsonia*, an ammonite, octopus, honeybee, horseshoe crab, *Meganeura*, a graptolite, oak, wheat, *Ginkgo*, *Archaeopteris*, *Glossopteris*, *Cooksonia*, baker's yeast, fly agaric, a cyanobacterium, *E. coli*, an Asgard archaeon, woolly mammoth, dodo, Neanderthal, *Spinosaurus*, and the steps of the first two great transitions: *Eusthenopteron*, *Acanthostega*, *Indohyus*, *Pakicetus*, *Ambulocetus*, *Basilosaurus*. Steps of a transition do not count as near-duplicates.
 
 Show me the full list of 150 before writing any cards. I will approve or change it.
 
@@ -368,6 +370,23 @@ Opens as a bottom sheet on phones and a side panel elsewhere.
 
 "Take me there" sets `T` to the middle of its range and moves the tree and globe.
 
+### 9.1 Star species
+Some organisms deserve more than a card. A **star species** has a full page, opened from its card with "Full story", from search, or by link (`?star=dimetrodon`). Stars have a small star mark on the tree and keep their own row earlier than others when zooming in.
+
+**Launch with 12:** *Dimetrodon*, *Tyrannosaurus*, *Spinosaurus*, *Tiktaalik*, *Indohyus*, *Basilosaurus*, *Archaeopteryx*, *Anomalocaris*, *Dickinsonia*, *Meganeura*, a trilobite, woolly mammoth. Grow to 40 in Phase 5; propose the other 28 for my approval, and include plants, microbes and living species, not only large animals.
+
+**Page contents**
+1. A large illustration, or the best fossil photo if no suitable art exists (section 10).
+2. Size next to a person.
+3. Four to six labelled body features, each saying what it did and what the evidence is. Labels are HTML placed over the picture, with a numbered list below it, so they work on phones and with screen readers.
+4. The story: 200 to 300 words in short sections.
+5. **Its world:** globe, climate and day length at its time, and who lived alongside it in the same region.
+6. **Found by:** who, where and when, with a photo of the real fossil.
+7. **What we got wrong:** how ideas about it changed, or what is still argued about. Examples to research: how well *Spinosaurus* swam; *Dimetrodon* being closer to mammals than to dinosaurs. **[verify]**
+8. Its place in a great transition, if any, then sources and credits.
+
+If a section has no sourced content, leave it out. Do not pad it.
+
 ---
 
 ## 10. Pictures
@@ -375,9 +394,11 @@ Opens as a bottom sheet on phones and a side panel elsewhere.
 - **Silhouettes** for nearly every tip from PhyloPic, as SVG recoloured by CSS. If a species has none, use its nearest relative's and label it "a relative".
 - **Photos** for living species from Wikimedia Commons.
 - **Extinct species:** a fossil photo first. Artwork is allowed only if the licence permits and it looks current; label it "Artist's reconstruction".
+- **Star species** need an illustration search on Wikimedia Commons first. For each one, give me two or three candidates with licence, artist, year and any known mistakes, and let me choose. Commons marks some outdated reconstructions as inaccurate; never use those.
+- **No AI-generated pictures of organisms.** If no good art exists, use a fossil photo and the silhouette, and list the gap for me.
 - **Allowed licences:** public domain, CC0, CC BY and CC BY-SA. **Not allowed:** anything NonCommercial or NoDerivatives, so that a future app with adverts or a price remains possible.
 - `tools/images.mjs` records author, licence, link and source page for each file. The validator fails if any is missing. Credits show on the card and on one full credits page.
-- Photos: WebP, 800 px on the long side, 60 KB at most **[start]**, lazy-loaded.
+- Photos: WebP, 800 px on the long side, 60 KB at most **[start]**, lazy-loaded. Star illustrations: 1600 px, 200 KB at most **[start]**, loaded only on their page.
 
 ---
 
@@ -391,13 +412,31 @@ Opens as a bottom sheet on phones and a side panel elsewhere.
 
 **Invented twice.** Highlight every separate origin of a feature. Launch with five: powered flight, camera-like eyes, streamlined sea-hunter shape, true multicellular bodies, and warm-bloodedness. Each needs a source for how many origins are accepted.
 
-**Tours.** Each has 8 to 12 stops; a stop sets `T`, focus and view and shows at most 50 words. Next and Back only, no autoplay. Launch with six:
+**Great transitions.** Big changes that can be followed step by step. The visitor scrubs along a path of 5 to 8 species. At each step `T`, the tree and the globe move, the species appears, and one or two tracked features change in a simple diagram.
+
+| Transition | Steps | Features to follow | When |
+|---|---|---|---|
+| **Fins to limbs** | *Eusthenopteron*, *Tiktaalik*, *Acanthostega*, *Ichthyostega*, a living amphibian | limb bones, neck | launch |
+| **Land to whales** | *Indohyus*, *Pakicetus*, *Ambulocetus*, *Basilosaurus*, blue whale; hippo shown as the closest living relative | hind legs, nostril position | launch |
+| **Dinosaurs to birds** | propose steps | feathers, arm to wing | Phase 5 |
+| **Early relatives to mammals** | from *Dimetrodon* onwards; propose steps | jaw bones becoming ear bones | Phase 5 |
+| **Plants onto land** | propose steps | water transport, roots, seeds | Phase 5 |
+| **Apes to humans** | propose steps | walking upright, brain size | Phase 5 |
+
+Rules for every transition:
+- **It is not a chain of ancestors.** Draw each species as a side branch off the route, never as beads on a line, and never use an arrow from one species to the next. A fixed line on the screen says: "These are cousins of the real ancestors. They show what the change looked like."
+- Order the steps by how closely each is related to the end point, not by age. When a step is younger than the one after it, say so on screen. *Indohyus* and *Pakicetus* are a good example **[verify]**. So are the fossil footprints that appear to be older than *Tiktaalik* **[verify]**.
+- Show the gaps. If millions of years have no fossils, leave the space empty and label it.
+- Never imply a goal. Fins did not become legs "in order to" walk on land. Say what the feature was useful for at each step.
+- Diagrams are simple original line drawings in SVG, with the same bone in the same tone at every step so the eye can follow it. Base each on a published figure, cite it, redraw it rather than trace it, and mark it "Simplified". I approve each diagram.
+- At most 60 words per step. Shareable by link: `?transition=whales&step=3`.
+- Every step species must exist in the tree and have a card.
+
+**Tours.** Each has 8 to 12 stops; a stop sets `T`, focus and view and shows at most 50 words. Next and Back only, no autoplay. Launch with four:
 1. Four billion years in five minutes
 2. The five great dyings
-3. Out of the water
-4. Dinosaurs never died out
-5. How flowers changed the world
-6. A small place through deep time (the pinned city)
+3. How flowers changed the world
+4. A small place through deep time (the pinned city)
 
 **Daily puzzle.** One mystery species a day, the same for everyone, picked by hashing the UTC date (mulberry32). The visitor sees a silhouette and taps where it belongs on the tree. Each wrong try reveals a clue: when, where, a feature, then a relative. Five tries. The result says how close the last guess was in shared history, with a spoiler-free text to copy. No streaks.
 
@@ -417,7 +456,7 @@ This keeps it clearly different from Lineage, which uses a gold and ink atlas lo
 
 **Desktop (≥1100 px):** tree, globe and species panel side by side, with vitals and slider across the full bottom, sharing one time axis.
 
-**First visit:** no tutorial. The page opens on the play-through from the first life to now, with a Skip button. It ends on "You are here", with the human tip selected and three choices: Explore, Meet your cousin, Take a tour. With reduced motion, go straight to the end state.
+**First visit:** no tutorial. The page opens on the play-through from the first life to now, with a Skip button. It ends on "You are here", with the human tip selected and four choices: Explore, Meet your cousin, Take a tour, Great transitions. With reduced motion, go straight to the end state.
 
 **Accessibility:** touch targets at least 44 × 44 px, text contrast at least 4.5:1, `prefers-reduced-motion` respected, safe-area insets, `100dvh` layout. The tree also exists as a nested HTML list ("List view") for screen readers and anyone who prefers it.
 
@@ -454,7 +493,9 @@ This keeps it clearly different from Lineage, which uses a gold and ink atlas lo
 - an image is missing its author, licence or link, or has a banned licence
 - a card or tour stop is over its word limit, or contains a banned phrase from section 8
 - any **[verify]** value is still marked unchecked
-- a tour, event or puzzle points to something that does not exist
+- a tour, event, puzzle, transition or star page points to something that does not exist
+- a transition step is an ancestor node instead of a tip, or a diagram has no cited figure
+- a star page has no source for a labelled feature
 
 It also prints a summary: tips by group, share extinct, confidence counts, and total file sizes.
 
@@ -481,11 +522,12 @@ It also prints a summary: tips by group, share extinct, confidence counts, and t
 **Phase 2: Globe and vitals.** Section 5 and 6, all layouts, pinned place.
 *Pass if:* I can watch Timișoara travel and tell what the climate was.
 
-**Phase 3: Stories.** Events, extinction view, six tours, trust layer, opening play-through.
+**Phase 3: Stories.** Events, extinction view, trust layer, opening play-through, 12 star species, the first two great transitions, then four tours. Build one star page (*Tiktaalik*) and the fins-to-limbs transition first, and stop for my review before making the rest.
+*Pass if:* I would send the whale transition to a friend.
 
 **Phase 4: Things to do.** Cousins, Walk home, Who lived together, Invented twice, daily puzzle.
 
-**Phase 5: Grow and polish.** Grow to 600 species in batches of about 75, each batch passing the validator with a list of ten random facts for me to check by hand. Then photos, list view, performance and accessibility passes, offline support, icon and share image, README, GitHub Pages deployment.
+**Phase 5: Grow and polish.** Grow to 600 species in batches of about 75, each batch passing the validator with a list of ten random facts for me to check by hand. Grow to 40 star species and add the remaining four transitions. Then photos, list view, performance and accessibility passes, offline support, icon and share image, README, GitHub Pages deployment.
 
 **Later, not in this build:** Romanian translation, sea level, Moon distance, detailed range maps, more than 600 species, 3D models, sound, sharing data with Deep Time or Lineage. Do not add hooks or stubs for these.
 
@@ -500,5 +542,6 @@ It also prints a summary: tips by group, share extinct, confidence counts, and t
 - [ ] Works in portrait and landscape at 360, 768 and 1440 px wide with no page scroll or clipped controls
 - [ ] No external requests and no console errors
 - [ ] Uncertain things look uncertain
+- [ ] No transition reads as a ladder or a line of ancestors
 - [ ] Every image has its credit, and none has a banned licence
 - [ ] README covers running locally, deploying, project structure, adding a species, refreshing data, and licences: GPL-3.0 for code, and each source's own terms for data and images
