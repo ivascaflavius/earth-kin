@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Earth Kin</title>
+<meta name="description" content="Meet your fellow earthlings, four billion years of them. A tree of life with a time machine.">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/main.js">
+</head>
+<body>
+<div id="app" data-mode="phone" data-view="tree">
+  <header id="top">
+    <h1>Earth Kin</h1>
+    <button id="searchBtn" class="ghost"></button>
+    <button id="menuBtn" class="ghost"></button>
+  </header>
+  <main id="main">
+    <section id="tree" class="view">
+      <nav id="crumbs"></nav>
+      <div class="stage"><canvas id="treeCanvas" role="img"></canvas><button id="rowAct" class="main" hidden></button></div>
+      <div id="treeTools" class="tools">
+        <button id="lost" aria-pressed="true"></button><button id="listBtn"></button>
+        <span class="gap"></span><button id="zoomOut" class="sq"></button><button id="zoomIn" class="sq"></button>
+      </div>
+    </section>
+  </main>
+  <aside id="panel" hidden><div id="panelHead"><button id="panelBack" class="sq"></button><span id="panelTitle"></span><button id="panelClose" class="sq"></button></div><div id="panelBody" tabindex="-1"></div></aside>
+  <footer id="bottom">
+    <div id="line"><i id="swatch"></i><b id="age"></b><span id="period"></span><span id="summary"></span></div>
+    <div id="slider" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="4567"><canvas id="sliderCanvas"></canvas></div>
+    <div id="controls">
+      <button id="prev" class="sq"></button><button id="play" class="sq"></button><button id="next" class="sq"></button><button id="now"></button>
+      <span class="gap"></span><button id="scale" aria-pressed="false"></button>
+    </div>
+  </footer>
+</div>
+<div id="live" class="sr" aria-live="polite"></div>
+<noscript>Earth Kin needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
