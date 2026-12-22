@@ -4,12 +4,12 @@
    "id": "flight",
    "title": "Powered flight",
    "count": "At least four times",
-   "text": "Gliding is common. Flying with beating wings is not. Insects did it first, on wings that are not legs. Pterosaurs, birds and bats each turned an arm into a wing, and each in its own way.",
+   "text": "Gliding is common. Flying with beating wings is not. Insects did it first. Pterosaurs, birds and bats each turned an arm into a wing, and each in its own way.",
    "origins": [
     {
      "name": "Insects",
      "node": "insecta",
-     "note": "thin plates of shell"
+     "note": "thin outgrowths of the outer shell"
     },
     {
      "name": "Pterosaurs",

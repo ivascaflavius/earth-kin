@@ -16,6 +16,7 @@ import { initWhere, whereChanged } from './ui/where.js';
 import { initStories, intro } from './ui/stories.js';
 import { initDeep } from './ui/deep.js';
 import { initPlay, guess } from './ui/play.js';
+import { initList } from './ui/list.js';
 import { tempAt, dayAt, dayText } from './vitals.js';
 
 const STARS = ['dimetrodon', 'tyrannosaurus', 'spinosaurus', 'tiktaalik', 'indohyus', 'basilosaurus', 'archaeopteryx', 'anomalocaris', 'dickinsonia', 'meganeura', 'trilobite', 'woolly-mammoth'];
@@ -101,7 +102,7 @@ async function boot() {
   const txt = { searchBtn: S.search, menuBtn: S.menu, listBtn: S.list, now: S.now }; for (const k in txt) $('#' + k).textContent = txt[k];
   const ics = { prev: ['<path d="M15 5l-7 7 7 7"/><path d="M19 5v14" opacity=".5"/>', S.prevEvent], next: ['<path d="M9 5l7 7-7 7"/><path d="M5 5v14" opacity=".5"/>', S.nextEvent], zoomIn: ['<path d="M12 5v14M5 12h14"/>', S.zoomIn], zoomOut: ['<path d="M5 12h14"/>', S.zoomOut] };
   for (const k in ics) { $('#' + k).innerHTML = ln(ics[k][0]); $('#' + k).setAttribute('aria-label', ics[k][1]); } $('#scale').title = S.scaleHint; $('#lost').title = S.lostHint; $('#slider').setAttribute('aria-label', S.slider);
-  $('#searchBtn').onclick = () => open('search'); $('#menuBtn').onclick = () => open('menu'); $('#listBtn').onclick = () => open(pages.list ? 'list' : 'legend');
+  $('#searchBtn').onclick = () => open('search'); $('#menuBtn').onclick = () => open('menu'); $('#listBtn').onclick = () => open('list');
   $('#lost').onclick = () => set({ lost: !state.lost }); $('#zoomIn').onclick = () => setZoom(treeInfo().zoom * 1.7);
   $('#zoomOut').onclick = () => { if (treeInfo().zoom <= 1.01) goUp(); else setZoom(treeInfo().zoom / 1.7); }; $('#crumbs').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.id === state.focus) open('branch', b.dataset.id); else set({ focus: b.dataset.id }); };
   document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; if (b.dataset.act === 'take') { takeMeThere(b.dataset.id || state.id); if (mode === 'phone') set({ panel: null }); } if (b.dataset.act === 'globe') { const t = midAge(node(state.id)); set({ t: node(state.id).status === 'living' ? 0 : t ?? 0, view: 'globe', ...(side() ? {} : { panel: null }) }); } if (b.dataset.act === 'path') { set({ focus: near(state.id), marks: { paths: [state.id] } }); if (!side()) set({ panel: null, view: 'tree' }); } if (b.dataset.act === 'focus') { const i = b.dataset.id; set({ focus: i, view: 'tree', ...(side() ? {} : { panel: null }) }); } });
@@ -119,7 +120,7 @@ async function boot() {
 }
 const picture = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
 async function startParts(cards) {
-  await initWhere(m, cards); setEvents(await initStories(m)); await initDeep(m, cards); await initPlay(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
+  await initWhere(m, cards); setEvents(await initStories(m)); await initDeep(m, cards); await initPlay(m, cards); initList(m); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
   $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) set({ view: b.dataset.view, panel: null }); }; for (const b of document.querySelectorAll('#tabs button')) b.textContent = S.tabs[b.dataset.view];
   const order = ['tree', 'globe', 'vitals']; let from = null;                        // swiping works on the tabs and the header only
   for (const el of [$('#tabs'), $('#top')]) { el.addEventListener('pointerdown', e => { from = e.clientX; }); el.addEventListener('pointerup', e => { if (from === null || mode !== 'phone') return; const d = e.clientX - from; from = null; if (Math.abs(d) > 60) set({ view: order[Math.max(0, Math.min(2, order.indexOf(state.view) - Math.sign(d)))] }); }); }
@@ -134,3 +135,5 @@ function changed(c) {
   if (c.playing && state.playing) wake(); wake(); saveUrl();
 }
 boot().catch(fatal);
+// Offline copy. Not on localhost, where it would hide changes; add ?sw=1 to test it there.
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || /[?&]sw=1/.test(location.search))) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
