@@ -38,7 +38,7 @@
      "limb": "eus",
      "neck": "joined",
      "src": [
-      "wp-tetrapod-evolution",
+      "wp-tetrapods",
       "shubin-2006"
      ]
     },
@@ -79,7 +79,7 @@
      "neck": "free",
      "src": [
       "wp-salamander",
-      "wp-tetrapod-evolution"
+      "wp-tetrapods"
      ]
     }
    ],
@@ -139,7 +139,7 @@
      "nose": 0.04,
      "noseNote": "near the tip of the snout",
      "src": [
-      "wp-cetacean-evolution",
+      "wp-cetaceans",
       "thewissen-2001"
      ]
     },
@@ -151,7 +151,7 @@
      "noseNote": "not shown: we found no source for this species",
      "src": [
       "thewissen-1994",
-      "wp-cetacean-evolution"
+      "wp-cetaceans"
      ]
     },
     {
@@ -162,7 +162,7 @@
      "noseNote": "higher up the snout, not yet a blowhole on top",
      "src": [
       "gingerich-1990",
-      "wp-cetacean-evolution"
+      "wp-cetaceans"
      ]
     },
     {
@@ -172,14 +172,14 @@
      "nose": 0.72,
      "noseNote": "two blowholes on top of the head",
      "src": [
-      "wp-cetacean-evolution"
+      "wp-cetaceans"
      ]
     }
    ],
    "side": "The closest living relative of whales is the hippopotamus. Hippos did not turn into whales. The two lines split about 55 million years ago.",
    "sideId": "hippo",
    "sideSrc": [
-    "wp-cetacean-evolution"
+    "wp-cetaceans"
    ],
    "figure": [
     "Leg parts and nostril positions simplified after Gingerich, Smith and Simons 1990, Thewissen and others 1994 and 2007, and the article Evolution of cetaceans",

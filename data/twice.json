@@ -1,0 +1,159 @@
+{
+ "items": [
+  {
+   "id": "flight",
+   "title": "Powered flight",
+   "count": "At least four times",
+   "text": "Gliding is common. Flying with beating wings is not. Insects did it first, on wings that are not legs. Pterosaurs, birds and bats each turned an arm into a wing, and each in its own way.",
+   "origins": [
+    {
+     "name": "Insects",
+     "node": "insecta",
+     "note": "thin plates of shell"
+    },
+    {
+     "name": "Pterosaurs",
+     "node": "pteranodon",
+     "note": "skin on one very long finger"
+    },
+    {
+     "name": "Birds",
+     "node": "aves",
+     "note": "feathers on arm and hand"
+    },
+    {
+     "name": "Bats",
+     "node": "flying-fox",
+     "note": "skin between long fingers"
+    }
+   ],
+   "note": "Some studies count more origins, among dinosaurs close to birds.",
+   "src": [
+    "wp-flying",
+    "wp-pterosaur",
+    "wp-bat"
+   ]
+  },
+  {
+   "id": "eyes",
+   "title": "Camera eyes",
+   "count": "At least three times",
+   "text": "A camera eye has one lens that throws a picture on the back of the eye. Yours is one. So is the eye of an octopus, though your shared ancestor could probably only sense light. Box jellyfish have such eyes too, without a brain.",
+   "origins": [
+    {
+     "name": "Vertebrates",
+     "node": "vertebrata",
+     "note": ""
+    },
+    {
+     "name": "Octopuses and squids",
+     "node": "coleoidea",
+     "note": ""
+    },
+    {
+     "name": "Box jellyfish",
+     "node": "cnidaria",
+     "note": "not in our tree; the dot marks jellyfish and corals"
+    }
+   ],
+   "note": "Complex eyes of all kinds have come up several times. Insects and trilobites have eyes with many lenses.",
+   "src": [
+    "wp-eye"
+   ]
+  },
+  {
+   "id": "shape",
+   "title": "The shape of a sea hunter",
+   "count": "Three examples",
+   "text": "Fast swimmers need a smooth, pointed body. Fish had it first. Ichthyosaurs were reptiles whose ancestors had walked on land. So did the ancestors of dolphins and whales. Water pushes back in the same way on everyone.",
+   "origins": [
+    {
+     "name": "Fish such as sharks",
+     "node": "great-white",
+     "note": ""
+    },
+    {
+     "name": "Ichthyosaurs",
+     "node": "ichthyosaurus",
+     "note": "reptiles"
+    },
+    {
+     "name": "Dolphins and whales",
+     "node": "pelagiceti",
+     "note": "mammals; our tree has whales but no dolphin"
+    }
+   ],
+   "note": "Our source gives examples and no accepted number of origins.",
+   "src": [
+    "wp-convergent",
+    "wp-ichthyosaur",
+    "wp-dolphin"
+   ]
+  },
+  {
+   "id": "bodies",
+   "title": "Bodies of many cells",
+   "count": "At least 25 times, six of them complex",
+   "text": "Cells have joined into simple groups again and again. Large bodies with many kinds of cells are rarer. They are known from six groups, all with cells that have a nucleus.",
+   "origins": [
+    {
+     "name": "Animals",
+     "node": "metazoa",
+     "note": ""
+    },
+    {
+     "name": "Land plants",
+     "node": "embryophyta",
+     "note": ""
+    },
+    {
+     "name": "Green algae",
+     "node": "stonewort",
+     "note": ""
+    },
+    {
+     "name": "Red algae",
+     "node": "bangiomorpha",
+     "note": ""
+    },
+    {
+     "name": "Brown algae",
+     "node": "giant-kelp",
+     "note": ""
+    },
+    {
+     "name": "Fungi",
+     "node": "dikarya",
+     "note": ""
+    }
+   ],
+   "note": "The higher number counts simple clusters and threads too.",
+   "src": [
+    "wp-multicell"
+   ]
+  },
+  {
+   "id": "warm",
+   "title": "Warm-bloodedness",
+   "count": "Twice",
+   "text": "Birds and mammals make so much heat that they stay warm in the cold. Their shared ancestor lived over 300 million years ago and most likely did not. Tuna and some sharks warm only parts of the body.",
+   "origins": [
+    {
+     "name": "Birds and their dinosaur relatives",
+     "node": "avemetatarsalia",
+     "note": "the exact starting point is debated"
+    },
+    {
+     "name": "Mammals and their early relatives",
+     "node": "therapsida",
+     "note": "the exact starting point is debated"
+    }
+   ],
+   "note": "The dots mark likely groups, not a known moment.",
+   "src": [
+    "legendre-2020",
+    "wp-endotherm"
+   ]
+  }
+ ]
+}

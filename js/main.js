@@ -15,6 +15,7 @@ import { initPerf } from './perf.js';
 import { initWhere, whereChanged } from './ui/where.js';
 import { initStories, intro } from './ui/stories.js';
 import { initDeep } from './ui/deep.js';
+import { initPlay, guess } from './ui/play.js';
 import { tempAt, dayAt, dayText } from './vitals.js';
 
 const STARS = ['dimetrodon', 'tyrannosaurus', 'spinosaurus', 'tiktaalik', 'indohyus', 'basilosaurus', 'archaeopteryx', 'anomalocaris', 'dickinsonia', 'meganeura', 'trilobite', 'woolly-mammoth'];
@@ -92,7 +93,7 @@ async function boot() {
   const I = i => m.index.get(i), sym = (await load('splits.json')).endosymbiosis;
   const t = $('#treeCanvas'); t.setAttribute('aria-label', S.treeLabel(m.nTips));
   initTree(t, m, {
-    act: { focus: i => set({ focus: i }), open: openSpecies, up: goUp, arm(i) { const b = $('#rowAct'); b.hidden = i < 0; if (i >= 0) { const d = m.src[i]; b.textContent = d.tip ? S.openCard(label(d)) : S.openBranch(label(d)); b.onclick = () => act(i); } } },
+    act: { focus: i => set({ focus: i }), open: i => guess.on ? guess.on(i) : openSpecies(i), up: goUp, arm(i) { const b = $('#rowAct'); b.hidden = i < 0; if (i >= 0) { const d = m.src[i]; b.textContent = d.tip ? S.openCard(label(d)) : S.openBranch(label(d)); b.onclick = () => act(i); } } },
     links: [{ a: I('proteobacteria'), b: I('eukaryota'), ...sym.mitochondria }, { a: I('cyanobacteria'), b: I('archaeplastida'), ...sym.chloroplast }]
   });
   initSlider($('#sliderCanvas')); initPanel(); if (saved.lost === false) state.lost = false; if (saved.straight) state.straight = true;
@@ -103,7 +104,7 @@ async function boot() {
   $('#searchBtn').onclick = () => open('search'); $('#menuBtn').onclick = () => open('menu'); $('#listBtn').onclick = () => open(pages.list ? 'list' : 'legend');
   $('#lost').onclick = () => set({ lost: !state.lost }); $('#zoomIn').onclick = () => setZoom(treeInfo().zoom * 1.7);
   $('#zoomOut').onclick = () => { if (treeInfo().zoom <= 1.01) goUp(); else setZoom(treeInfo().zoom / 1.7); }; $('#crumbs').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.id === state.focus) open('branch', b.dataset.id); else set({ focus: b.dataset.id }); };
-  document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; if (b.dataset.act === 'take') { takeMeThere(state.id); if (mode === 'phone') set({ panel: null }); } if (b.dataset.act === 'globe') { const t = midAge(node(state.id)); set({ t: node(state.id).status === 'living' ? 0 : t ?? 0, view: 'globe', ...(side() ? {} : { panel: null }) }); } if (b.dataset.act === 'path') { set({ focus: near(state.id), marks: { paths: [state.id] } }); if (!side()) set({ panel: null, view: 'tree' }); } if (b.dataset.act === 'focus') { const i = b.dataset.id; set({ focus: i, view: 'tree', ...(side() ? {} : { panel: null }) }); } });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; if (b.dataset.act === 'take') { takeMeThere(b.dataset.id || state.id); if (mode === 'phone') set({ panel: null }); } if (b.dataset.act === 'globe') { const t = midAge(node(state.id)); set({ t: node(state.id).status === 'living' ? 0 : t ?? 0, view: 'globe', ...(side() ? {} : { panel: null }) }); } if (b.dataset.act === 'path') { set({ focus: near(state.id), marks: { paths: [state.id] } }); if (!side()) set({ panel: null, view: 'tree' }); } if (b.dataset.act === 'focus') { const i = b.dataset.id; set({ focus: i, view: 'tree', ...(side() ? {} : { panel: null }) }); } });
   addEventListener('keydown', e => { if (e.key === 'Escape' && state.panel) $('#panelClose').click(); if (e.key === '/' && !/INPUT/.test(e.target.tagName)) { e.preventDefault(); open('search'); } });
   addEventListener('resize', () => { const was = mode; pickMode(); resize(); if (was !== mode) { refresh(); showPanel(side() ? 'home' : null); } }); addEventListener('popstate', () => set(readUrl()));
   subscribe(changed);
@@ -118,7 +119,7 @@ async function boot() {
 }
 const picture = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
 async function startParts(cards) {
-  await initWhere(m, cards); setEvents(await initStories(m)); await initDeep(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
+  await initWhere(m, cards); setEvents(await initStories(m)); await initDeep(m, cards); await initPlay(m, cards); summaryParts.push(t => { const v = tempAt(t); return v === null ? '' : Math.round(v) + ' °C'; }, t => { const d = dayAt(t); return d ? S.day(dayText(d)) : ''; });
   $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) set({ view: b.dataset.view, panel: null }); }; for (const b of document.querySelectorAll('#tabs button')) b.textContent = S.tabs[b.dataset.view];
   const order = ['tree', 'globe', 'vitals']; let from = null;                        // swiping works on the tabs and the header only
   for (const el of [$('#tabs'), $('#top')]) { el.addEventListener('pointerdown', e => { from = e.clientX; }); el.addEventListener('pointerup', e => { if (from === null || mode !== 'phone') return; const d = e.clientX - from; from = null; if (Math.abs(d) > 60) set({ view: order[Math.max(0, Math.min(2, order.indexOf(state.view) - Math.sign(d)))] }); }); }

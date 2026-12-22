@@ -146,7 +146,7 @@ function names(T) {
   for (let r = 0; r < out.n; r++) {
     const i = out.rows[r], d = m.src[i], y = cur[i]; if (y < top || y > bot) continue;
     const on = started(i) && lives(i) && !(d.tip && d.first && !d.flagged && d.first[0] < T); let tx = x, dead = m.end[i] > T + 1e-9;
-    if (d.tip && icons && icons.cells[d.id]) {
+    if (d.tip && icons && icons.cells[d.id] && !state.marks?.blind) {
       const c = icons.cells[d.id], h = Math.min(tall - 4, 30), w = h * c[2] / icons.h, slot = h * 1.5; let a = on ? 1 : .38;
       let src = sheet; if (loss && dead && m.end[i] >= loss.to - .6 && m.end[i] <= loss.from + .6) { src = brown.c; a = .35 + .65 * (1 - loss.k); }
       g.globalAlpha = a; g.drawImage(src, c[0], c[1], c[2], icons.h, tx + (slot - w) / 2, y - h / 2, w, h); tx += slot + 6;
