@@ -1,0 +1,151 @@
+# id|common|scientific|group|status|name used in Paleobiology Database|Wikipedia title
+prochlorococcus|Ocean cyanobacterium|Prochlorococcus marinus|Bacteria|living|-|Prochlorococcus
+gloeomargarita|Freshwater cyanobacterium|Gloeomargarita lithophora|Bacteria|living|-|Gloeomargarita lithophora
+e-coli|E. coli|Escherichia coli|Bacteria|living|-|Escherichia coli
+rickettsia|Typhus bacterium|Rickettsia prowazekii|Bacteria|living|-|Rickettsia prowazekii
+bacillus|Hay bacillus|Bacillus subtilis|Bacteria|living|-|Bacillus subtilis
+streptomyces|Soil streptomycete|Streptomyces coelicolor|Bacteria|living|-|Streptomyces coelicolor
+deinococcus|Radiation-resistant bacterium|Deinococcus radiodurans|Bacteria|living|-|Deinococcus radiodurans
+thermotoga|Hot-vent bacterium|Thermotoga maritima|Bacteria|living|-|Thermotoga maritima
+asgard|Asgard archaeon|Promethearchaeum syntrophicum|Archaea|living|-|Promethearchaeum
+methanocaldococcus|Methane-making archaeon|Methanocaldococcus jannaschii|Archaea|living|-|Methanocaldococcus jannaschii
+sulfolobus|Hot-spring archaeon|Sulfolobus acidocaldarius|Archaea|living|-|Sulfolobus acidocaldarius
+halobacterium|Salt-loving archaeon|Halobacterium salinarum|Archaea|living|-|Halobacterium salinarum
+giardia|Giardia|Giardia intestinalis|Single-celled and algae|living|-|Giardia duodenalis
+euglena|Euglena|Euglena gracilis|Single-celled and algae|living|-|Euglena gracilis
+amoeba|Giant amoeba|Amoeba proteus|Single-celled and algae|living|-|Amoeba proteus
+dictyostelium|Social amoeba|Dictyostelium discoideum|Single-celled and algae|living|-|Dictyostelium discoideum
+paramecium|Slipper animalcule|Paramecium caudatum|Single-celled and algae|living|-|Paramecium caudatum
+plasmodium|Malaria parasite|Plasmodium falciparum|Single-celled and algae|living|-|Plasmodium falciparum
+coccolithophore|Coccolithophore|Emiliania huxleyi|Single-celled and algae|living|Emiliania|Emiliania huxleyi
+giant-kelp|Giant kelp|Macrocystis pyrifera|Single-celled and algae|living|-|Macrocystis
+bangiomorpha|Bangiomorpha|Bangiomorpha pubescens|Single-celled and algae|extinct|Bangiomorpha|Bangiomorpha
+choanoflagellate|Choanoflagellate|Monosiga brevicollis|Single-celled and algae|living|-|Monosiga brevicollis
+chlamydomonas|Green alga|Chlamydomonas reinhardtii|Plants|living|-|Chlamydomonas reinhardtii
+stonewort|Stonewort|Chara braunii|Plants|living|Chara|Chara braunii
+liverwort|Common liverwort|Marchantia polymorpha|Plants|living|Marchantia|Marchantia polymorpha
+cooksonia|Cooksonia|Cooksonia pertoni|Plants|extinct|Cooksonia|Cooksonia
+rhynia|Rhynia|Rhynia gwynne-vaughanii|Plants|extinct|Rhynia|Rhynia
+lepidodendron|Scale tree|Lepidodendron aculeatum|Plants|extinct|Lepidodendron|Lepidodendron
+horsetail|Field horsetail|Equisetum arvense|Plants|living|Equisetum|Equisetum arvense
+bracken|Bracken|Pteridium aquilinum|Plants|living|Pteridium|Pteridium aquilinum
+archaeopteris|Archaeopteris|Archaeopteris|Plants|extinct|Archaeopteris|Archaeopteris
+glossopteris|Glossopteris|Glossopteris|Plants|extinct|Glossopteris|Glossopteris
+ginkgo|Ginkgo|Ginkgo biloba|Plants|living|Ginkgo|Ginkgo biloba
+sago-cycad|Sago cycad|Cycas revoluta|Plants|living|Cycas|Cycas revoluta
+giant-sequoia|Giant sequoia|Sequoiadendron giganteum|Plants|living|Sequoiadendron|Sequoiadendron giganteum
+archaefructus|Archaefructus|Archaefructus liaoningensis|Plants|extinct|Archaefructus|Archaefructus
+amborella|Amborella|Amborella trichopoda|Plants|living|-|Amborella
+oak|English oak|Quercus robur|Plants|living|Quercus|Quercus robur
+wheat|Bread wheat|Triticum aestivum|Plants|living|-|Common wheat
+sunflower|Sunflower|Helianthus annuus|Plants|living|-|Helianthus annuus
+bakers-yeast|Baker's yeast|Saccharomyces cerevisiae|Fungi|living|-|Saccharomyces cerevisiae
+fly-agaric|Fly agaric|Amanita muscaria|Fungi|living|-|Amanita muscaria
+paleopyrenomycites|Rhynie sac fungus|Paleopyrenomycites devonicus|Fungi|extinct|-|Paleopyrenomycites
+penicillium|Penicillin mould|Penicillium rubens|Fungi|living|-|Penicillium rubens
+root-fungus|Root-partner fungus|Rhizophagus irregularis|Fungi|living|-|Rhizophagus irregularis
+chytrid|Frog-killing chytrid|Batrachochytrium dendrobatidis|Fungi|living|-|Batrachochytrium dendrobatidis
+bread-mould|Black bread mould|Rhizopus stolonifer|Fungi|living|-|Rhizopus stolonifer
+sponge|Reef sponge|Amphimedon queenslandica|Early animals|living|-|Amphimedon queenslandica
+comb-jelly|Sea walnut|Mnemiopsis leidyi|Early animals|living|-|Mnemiopsis
+trichoplax|Trichoplax|Trichoplax adhaerens|Early animals|living|-|Trichoplax
+moon-jelly|Moon jelly|Aurelia aurita|Early animals|living|-|Aurelia aurita
+staghorn-coral|Staghorn coral|Acropora millepora|Early animals|living|Acropora|Acropora millepora
+charnia|Charnia|Charnia masoni|Early animals|extinct|Charnia|Charnia
+dickinsonia|Dickinsonia|Dickinsonia costata|Early animals|extinct|Dickinsonia|Dickinsonia
+kimberella|Kimberella|Kimberella quadrata|Early animals|extinct|Kimberella|Kimberella
+archaeocyathus|Reef-building cup sponge|Archaeocyathus atlanticus|Early animals|extinct|Archaeocyathus|Archaeocyatha
+anomalocaris|Anomalocaris|Anomalocaris canadensis|Arthropods|extinct|Anomalocaris|Anomalocaris
+hallucigenia|Hallucigenia|Hallucigenia sparsa|Arthropods|extinct|Hallucigenia|Hallucigenia
+opabinia|Opabinia|Opabinia regalis|Arthropods|extinct|Opabinia|Opabinia
+tardigrade|Water bear|Ramazzottius varieornatus|Arthropods|living|-|Ramazzottius varieornatus
+trilobite|Trilobite (Elrathia)|Elrathia kingii|Arthropods|extinct|Elrathia|Elrathia
+eurypterus|Sea scorpion|Eurypterus remipes|Arthropods|extinct|Eurypterus|Eurypterus
+horseshoe-crab|Atlantic horseshoe crab|Limulus polyphemus|Arthropods|living|Limulus|Atlantic horseshoe crab
+garden-spider|European garden spider|Araneus diadematus|Arthropods|living|Araneus|Araneus diadematus
+arthropleura|Giant millipede|Arthropleura armata|Arthropods|extinct|Arthropleura|Arthropleura
+lobster|American lobster|Homarus americanus|Arthropods|living|Homarus|American lobster
+meganeura|Meganeura|Meganeura monyi|Arthropods|extinct|Meganeura|Meganeura
+honeybee|Western honeybee|Apis mellifera|Arthropods|living|Apis mellifera|Western honey bee
+fruit-fly|Fruit fly|Drosophila melanogaster|Arthropods|living|Drosophila|Drosophila melanogaster
+monarch|Monarch butterfly|Danaus plexippus|Arthropods|living|-|Monarch butterfly
+ladybird|Seven-spot ladybird|Coccinella septempunctata|Arthropods|living|Coccinella|Coccinella septempunctata
+ammonite|Ammonite (Dactylioceras)|Dactylioceras commune|Molluscs and relatives|extinct|Dactylioceras|Dactylioceras
+belemnite|Belemnite (Belemnitella)|Belemnitella mucronata|Molluscs and relatives|extinct|Belemnitella|Belemnitella
+octopus|Common octopus|Octopus vulgaris|Molluscs and relatives|living|-|Common octopus
+nautilus|Chambered nautilus|Nautilus pompilius|Molluscs and relatives|living|Nautilus|Chambered nautilus
+garden-snail|Garden snail|Cornu aspersum|Molluscs and relatives|living|-|Cornu aspersum
+oyster|Pacific oyster|Magallana gigas|Molluscs and relatives|living|Crassostrea|Magallana gigas
+earthworm|Common earthworm|Lumbricus terrestris|Molluscs and relatives|living|-|Lumbricus terrestris
+lingula|Lingula|Lingula anatina|Molluscs and relatives|living|Lingula|Lingula anatina
+mucrospirifer|Winged brachiopod|Mucrospirifer mucronatus|Molluscs and relatives|extinct|Mucrospirifer|Mucrospirifer
+wiwaxia|Wiwaxia|Wiwaxia corrugata|Molluscs and relatives|extinct|Wiwaxia|Wiwaxia
+sea-urchin|Purple sea urchin|Strongylocentrotus purpuratus|Echinoderms and early chordates|living|Strongylocentrotus|Strongylocentrotus purpuratus
+starfish|Common starfish|Asterias rubens|Echinoderms and early chordates|living|Asterias|Common starfish
+graptolite|Graptolite (Didymograptus)|Didymograptus murchisoni|Echinoderms and early chordates|extinct|Didymograptus|Didymograptus
+pikaia|Pikaia|Pikaia gracilens|Echinoderms and early chordates|extinct|Pikaia|Pikaia
+sea-squirt|Sea squirt|Ciona intestinalis|Echinoderms and early chordates|living|-|Ciona intestinalis
+lancelet|Lancelet|Branchiostoma lanceolatum|Echinoderms and early chordates|living|-|Branchiostoma lanceolatum
+haikouichthys|Haikouichthys|Haikouichthys ercaicunensis|Fish|extinct|Haikouichthys|Haikouichthys
+sea-lamprey|Sea lamprey|Petromyzon marinus|Fish|living|-|Sea lamprey
+cephalaspis|Armoured jawless fish|Cephalaspis lyelli|Fish|extinct|Cephalaspis|Cephalaspis
+dunkleosteus|Dunkleosteus|Dunkleosteus terrelli|Fish|extinct|Dunkleosteus|Dunkleosteus
+great-white|Great white shark|Carcharodon carcharias|Fish|living|Carcharodon carcharias|Great white shark
+megalodon|Megalodon|Otodus megalodon|Fish|extinct|Otodus megalodon|Megalodon
+zebrafish|Zebrafish|Danio rerio|Fish|living|-|Zebrafish
+seahorse|Short-snouted seahorse|Hippocampus hippocampus|Fish|living|Hippocampus|Short-snouted seahorse
+coelacanth|Coelacanth|Latimeria chalumnae|Fish|living|Latimeria|West Indian Ocean coelacanth
+lungfish|Australian lungfish|Neoceratodus forsteri|Fish|living|Neoceratodus|Australian lungfish
+eusthenopteron|Eusthenopteron|Eusthenopteron foordi|Fish|extinct|Eusthenopteron|Eusthenopteron
+tiktaalik|Tiktaalik|Tiktaalik roseae|Amphibians and early tetrapods|extinct|Tiktaalik|Tiktaalik
+acanthostega|Acanthostega|Acanthostega gunnari|Amphibians and early tetrapods|extinct|Acanthostega gunnari|Acanthostega
+ichthyostega|Ichthyostega|Ichthyostega stensioei|Amphibians and early tetrapods|extinct|Ichthyostega|Ichthyostega
+eryops|Eryops|Eryops megacephalus|Amphibians and early tetrapods|extinct|Eryops|Eryops
+axolotl|Axolotl|Ambystoma mexicanum|Amphibians and early tetrapods|living|Ambystoma|Axolotl
+common-frog|Common frog|Rana temporaria|Amphibians and early tetrapods|living|Rana temporaria|Common frog
+ichthyosaurus|Ichthyosaurus|Ichthyosaurus communis|Other reptiles|extinct|Ichthyosaurus|Ichthyosaurus
+plesiosaurus|Plesiosaurus|Plesiosaurus dolichodeirus|Other reptiles|extinct|Plesiosaurus dolichodeirus|Plesiosaurus
+mosasaurus|Mosasaurus|Mosasaurus hoffmannii|Other reptiles|extinct|Mosasaurus|Mosasaurus
+pteranodon|Pteranodon|Pteranodon longiceps|Other reptiles|extinct|Pteranodon|Pteranodon
+tuatara|Tuatara|Sphenodon punctatus|Other reptiles|living|Sphenodon|Tuatara
+komodo-dragon|Komodo dragon|Varanus komodoensis|Other reptiles|living|Varanus komodoensis|Komodo dragon
+green-turtle|Green sea turtle|Chelonia mydas|Other reptiles|living|Chelonia mydas|Green sea turtle
+nile-crocodile|Nile crocodile|Crocodylus niloticus|Other reptiles|living|Crocodylus niloticus|Nile crocodile
+herrerasaurus|Herrerasaurus|Herrerasaurus ischigualastensis|Dinosaurs and birds|extinct|Herrerasaurus|Herrerasaurus
+diplodocus|Diplodocus|Diplodocus carnegii|Dinosaurs and birds|extinct|Diplodocus|Diplodocus
+stegosaurus|Stegosaurus|Stegosaurus stenops|Dinosaurs and birds|extinct|Stegosaurus|Stegosaurus
+triceratops|Triceratops|Triceratops horridus|Dinosaurs and birds|extinct|Triceratops|Triceratops
+parasaurolophus|Parasaurolophus|Parasaurolophus walkeri|Dinosaurs and birds|extinct|Parasaurolophus|Parasaurolophus
+spinosaurus|Spinosaurus|Spinosaurus aegyptiacus|Dinosaurs and birds|extinct|Spinosaurus|Spinosaurus
+tyrannosaurus|Tyrannosaurus|Tyrannosaurus rex|Dinosaurs and birds|extinct|Tyrannosaurus|Tyrannosaurus
+velociraptor|Velociraptor|Velociraptor mongoliensis|Dinosaurs and birds|extinct|Velociraptor|Velociraptor
+archaeopteryx|Archaeopteryx|Archaeopteryx lithographica|Dinosaurs and birds|extinct|Archaeopteryx|Archaeopteryx
+ostrich|Common ostrich|Struthio camelus|Dinosaurs and birds|living|Struthio camelus|Common ostrich
+chicken|Chicken|Gallus gallus|Dinosaurs and birds|living|Gallus gallus|Red junglefowl
+dodo|Dodo|Raphus cucullatus|Dinosaurs and birds|recently extinct|Raphus cucullatus|Dodo
+emperor-penguin|Emperor penguin|Aptenodytes forsteri|Dinosaurs and birds|living|Aptenodytes|Emperor penguin
+raven|Common raven|Corvus corax|Dinosaurs and birds|living|Corvus corax|Common raven
+dimetrodon|Dimetrodon|Dimetrodon limbatus|Mammals and relatives|extinct|Dimetrodon|Dimetrodon
+lystrosaurus|Lystrosaurus|Lystrosaurus murrayi|Mammals and relatives|extinct|Lystrosaurus|Lystrosaurus
+thrinaxodon|Thrinaxodon|Thrinaxodon liorhinus|Mammals and relatives|extinct|Thrinaxodon|Thrinaxodon
+morganucodon|Morganucodon|Morganucodon watsoni|Mammals and relatives|extinct|Morganucodon|Morganucodon
+platypus|Platypus|Ornithorhynchus anatinus|Mammals and relatives|living|Ornithorhynchus anatinus|Platypus
+red-kangaroo|Red kangaroo|Osphranter rufus|Mammals and relatives|living|Macropus rufus|Red kangaroo
+armadillo|Nine-banded armadillo|Dasypus novemcinctus|Mammals and relatives|living|Dasypus novemcinctus|Nine-banded armadillo
+african-elephant|African bush elephant|Loxodonta africana|Mammals and relatives|living|Loxodonta africana|African bush elephant
+woolly-mammoth|Woolly mammoth|Mammuthus primigenius|Mammals and relatives|extinct|Mammuthus primigenius|Woolly mammoth
+house-mouse|House mouse|Mus musculus|Mammals and relatives|living|Mus musculus|House mouse
+flying-fox|Large flying fox|Pteropus vampyrus|Mammals and relatives|living|-|Large flying fox
+dog|Dog|Canis lupus familiaris|Mammals and relatives|living|Canis lupus|Dog
+cat|Cat|Felis catus|Mammals and relatives|living|Felis|Cat
+horse|Horse|Equus caballus|Mammals and relatives|living|Equus caballus|Horse
+hippo|Hippopotamus|Hippopotamus amphibius|Mammals and relatives|living|Hippopotamus amphibius|Hippopotamus
+indohyus|Indohyus|Indohyus indirae|Mammals and relatives|extinct|Indohyus|Indohyus
+pakicetus|Pakicetus|Pakicetus inachus|Mammals and relatives|extinct|Pakicetus|Pakicetus
+ambulocetus|Ambulocetus|Ambulocetus natans|Mammals and relatives|extinct|Ambulocetus|Ambulocetus
+basilosaurus|Basilosaurus|Basilosaurus cetoides|Mammals and relatives|extinct|Basilosaurus|Basilosaurus
+blue-whale|Blue whale|Balaenoptera musculus|Mammals and relatives|living|Balaenoptera musculus|Blue whale
+australopithecus|Australopithecus|Australopithecus afarensis|Mammals and relatives|extinct|Australopithecus afarensis|Australopithecus afarensis
+neanderthal|Neanderthal|Homo neanderthalensis|Mammals and relatives|extinct|Homo neanderthalensis|Neanderthal
+chimpanzee|Chimpanzee|Pan troglodytes|Mammals and relatives|living|Pan troglodytes|Chimpanzee
+human|Human|Homo sapiens|Mammals and relatives|living|Homo sapiens|Human

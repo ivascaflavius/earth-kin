@@ -6,3 +6,7 @@ out/
 
 # macOS
 .DS_Store
+
+# Data scripts
+.cache/
+__pycache__/

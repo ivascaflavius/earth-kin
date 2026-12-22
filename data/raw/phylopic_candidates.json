@@ -1,0 +1,5298 @@
+{
+ "prochlorococcus": {
+  "match": "Cyanobacteria",
+  "images": [
+   {
+    "uuid": "9a7caf63-cd50-4841-a2bc-33ed6ec44856",
+    "title": "Arthrospira platensis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9a7caf63-cd50-4841-a2bc-33ed6ec44856/vector.svg",
+    "shows": [
+     "Arthrospira platensis",
+     "Arthrospira",
+     "Microcoleaceae",
+     "Oscillatoriales",
+     "Chroobacteria",
+     "Cyanobacteriota",
+     "Bacillati",
+     "Eubacteria",
+     "Biota"
+    ],
+    "page": "https://www.phylopic.org/images/9a7caf63-cd50-4841-a2bc-33ed6ec44856"
+   },
+   {
+    "uuid": "258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0",
+    "title": "Cyanobacteriota",
+    "attribution": "Ben Liebeskind",
+    "contributor": "Benjamin Liebeskind",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0/vector.svg",
+    "shows": [
+     "Cyanobacteriota"
+    ],
+    "page": "https://www.phylopic.org/images/258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0"
+   },
+   {
+    "uuid": "d534db8b-54bf-4ee2-994a-14df574a0b9f",
+    "title": "Vampirovibrionophyceae",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d534db8b-54bf-4ee2-994a-14df574a0b9f/vector.svg",
+    "shows": [
+     "Vampirovibrionophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/d534db8b-54bf-4ee2-994a-14df574a0b9f"
+   }
+  ]
+ },
+ "gloeomargarita": {
+  "match": "Cyanobacteria",
+  "images": [
+   {
+    "uuid": "9a7caf63-cd50-4841-a2bc-33ed6ec44856",
+    "title": "Arthrospira platensis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9a7caf63-cd50-4841-a2bc-33ed6ec44856/vector.svg",
+    "shows": [
+     "Arthrospira platensis",
+     "Arthrospira",
+     "Microcoleaceae",
+     "Oscillatoriales",
+     "Chroobacteria",
+     "Cyanobacteriota",
+     "Bacillati",
+     "Eubacteria",
+     "Biota"
+    ],
+    "page": "https://www.phylopic.org/images/9a7caf63-cd50-4841-a2bc-33ed6ec44856"
+   },
+   {
+    "uuid": "258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0",
+    "title": "Cyanobacteriota",
+    "attribution": "Ben Liebeskind",
+    "contributor": "Benjamin Liebeskind",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0/vector.svg",
+    "shows": [
+     "Cyanobacteriota"
+    ],
+    "page": "https://www.phylopic.org/images/258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0"
+   },
+   {
+    "uuid": "d534db8b-54bf-4ee2-994a-14df574a0b9f",
+    "title": "Vampirovibrionophyceae",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d534db8b-54bf-4ee2-994a-14df574a0b9f/vector.svg",
+    "shows": [
+     "Vampirovibrionophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/d534db8b-54bf-4ee2-994a-14df574a0b9f"
+   }
+  ]
+ },
+ "e-coli": {
+  "match": "Escherichia coli",
+  "images": [
+   {
+    "uuid": "27d35deb-98bb-4833-8121-8750f35cd09b",
+    "title": "Escherichia coli",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/27d35deb-98bb-4833-8121-8750f35cd09b/vector.svg",
+    "shows": [
+     "Escherichia coli",
+     "Escherichia",
+     "Escherichieae",
+     "Enterobacteriaceae",
+     "Enterobacteriales"
+    ],
+    "page": "https://www.phylopic.org/images/27d35deb-98bb-4833-8121-8750f35cd09b"
+   },
+   {
+    "uuid": "a905f3af-c8f9-470b-9496-7efb1e55e651",
+    "title": "Escherichia coli",
+    "attribution": "Matt Crook",
+    "contributor": "Matthew Crook",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/a905f3af-c8f9-470b-9496-7efb1e55e651/vector.svg",
+    "shows": [
+     "Escherichia coli",
+     "Escherichia",
+     "Escherichieae",
+     "Enterobacteriaceae",
+     "Enterobacteriales"
+    ],
+    "page": "https://www.phylopic.org/images/a905f3af-c8f9-470b-9496-7efb1e55e651"
+   }
+  ]
+ },
+ "rickettsia": {
+  "match": "Rickettsia",
+  "images": [
+   {
+    "uuid": "41feb63b-c31e-46c1-b811-598163a69125",
+    "title": "Rickettsia rickettsii",
+    "attribution": "Matt Crook",
+    "contributor": "Matthew Crook",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/41feb63b-c31e-46c1-b811-598163a69125/vector.svg",
+    "shows": [
+     "Rickettsia rickettsii",
+     "Rickettsia",
+     "Rickettsieae",
+     "Rickettsiaceae",
+     "Rickettsiineae",
+     "Rickettsiales",
+     "Rickettsiinae",
+     "Rickettsidae",
+     "Alphaproteobacteria",
+     "Pseudomonadota"
+    ],
+    "page": "https://www.phylopic.org/images/41feb63b-c31e-46c1-b811-598163a69125"
+   }
+  ]
+ },
+ "bacillus": {
+  "match": "Bacillus subtilis",
+  "images": [
+   {
+    "uuid": "db8dbb26-b62b-465e-981d-27dff7720bc9",
+    "title": "Bacillus subtilis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/db8dbb26-b62b-465e-981d-27dff7720bc9/vector.svg",
+    "shows": [
+     "Bacillus subtilis"
+    ],
+    "page": "https://www.phylopic.org/images/db8dbb26-b62b-465e-981d-27dff7720bc9"
+   },
+   {
+    "uuid": "eb59b995-7eab-40f8-b9db-d47b03121e91",
+    "title": "Bacillus subtilis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/eb59b995-7eab-40f8-b9db-d47b03121e91/vector.svg",
+    "shows": [
+     "Bacillus subtilis"
+    ],
+    "page": "https://www.phylopic.org/images/eb59b995-7eab-40f8-b9db-d47b03121e91"
+   },
+   {
+    "uuid": "ca695bd4-eb74-4e59-a056-4073173d0703",
+    "title": "Bacillus subtilis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ca695bd4-eb74-4e59-a056-4073173d0703/vector.svg",
+    "shows": [
+     "Bacillus subtilis"
+    ],
+    "page": "https://www.phylopic.org/images/ca695bd4-eb74-4e59-a056-4073173d0703"
+   }
+  ]
+ },
+ "streptomyces": {
+  "match": "Streptomyces",
+  "images": [
+   {
+    "uuid": "2b4e7574-3341-4837-a841-67bb24130eb5",
+    "title": "Streptomyces griseus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2b4e7574-3341-4837-a841-67bb24130eb5/vector.svg",
+    "shows": [
+     "Streptomyces griseus",
+     "Streptomyces",
+     "Streptomycetaceae",
+     "Streptomycetales",
+     "Actinomycetota",
+     "Bacillati",
+     "Eubacteria",
+     "Biota"
+    ],
+    "page": "https://www.phylopic.org/images/2b4e7574-3341-4837-a841-67bb24130eb5"
+   },
+   {
+    "uuid": "75804dac-2e88-4051-8f61-97490dd94cb5",
+    "title": "Streptomyces griseus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/75804dac-2e88-4051-8f61-97490dd94cb5/vector.svg",
+    "shows": [
+     "Streptomyces griseus",
+     "Streptomyces",
+     "Streptomycetaceae",
+     "Streptomycetales"
+    ],
+    "page": "https://www.phylopic.org/images/75804dac-2e88-4051-8f61-97490dd94cb5"
+   },
+   {
+    "uuid": "20ae3508-9821-47fe-9976-197c9f52d0e7",
+    "title": "Streptomyces",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/20ae3508-9821-47fe-9976-197c9f52d0e7/vector.svg",
+    "shows": [
+     "Streptomyces",
+     "Streptomycetaceae",
+     "Streptomycetales"
+    ],
+    "page": "https://www.phylopic.org/images/20ae3508-9821-47fe-9976-197c9f52d0e7"
+   }
+  ]
+ },
+ "deinococcus": {
+  "match": "Deinococcus radiodurans",
+  "images": [
+   {
+    "uuid": "40e8c1ed-c133-4930-9a9d-572d9ba8b0d5",
+    "title": "Deinococcus radiodurans",
+    "attribution": "Matt Crook",
+    "contributor": "Matthew Crook",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/40e8c1ed-c133-4930-9a9d-572d9ba8b0d5/vector.svg",
+    "shows": [
+     "Deinococcus radiodurans",
+     "Deinococcus",
+     "Deinococcaceae",
+     "Deinococcales",
+     "Deinococci"
+    ],
+    "page": "https://www.phylopic.org/images/40e8c1ed-c133-4930-9a9d-572d9ba8b0d5"
+   }
+  ]
+ },
+ "thermotoga": {
+  "match": "Thermotoga maritima",
+  "images": [
+   {
+    "uuid": "1d44161e-3dae-4288-8bfb-f600a4cc0ff9",
+    "title": "Thermotoga maritima",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1d44161e-3dae-4288-8bfb-f600a4cc0ff9/vector.svg",
+    "shows": [
+     "Thermotoga maritima",
+     "Thermotoga",
+     "Thermotogaceae",
+     "Thermotogales",
+     "Thermotogae"
+    ],
+    "page": "https://www.phylopic.org/images/1d44161e-3dae-4288-8bfb-f600a4cc0ff9"
+   }
+  ]
+ },
+ "asgard": {
+  "match": "Promethearchaeum syntrophicum",
+  "images": [
+   {
+    "uuid": "ecb72de4-17b5-4474-9f70-a9e7d9153fe7",
+    "title": "Promethearchaeum syntrophicum",
+    "attribution": null,
+    "contributor": "Daniel Tamarit",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ecb72de4-17b5-4474-9f70-a9e7d9153fe7/vector.svg",
+    "shows": [
+     "Promethearchaeum syntrophicum",
+     "Promethearchaeaceae",
+     "Eukaryomorpha"
+    ],
+    "page": "https://www.phylopic.org/images/ecb72de4-17b5-4474-9f70-a9e7d9153fe7"
+   }
+  ]
+ },
+ "methanocaldococcus": {
+  "match": "Methanocaldococcus",
+  "images": [
+   {
+    "uuid": "a333c62f-a421-4ae0-894c-cf4dd8e1b70c",
+    "title": "Methanocaldococcus villosus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/a333c62f-a421-4ae0-894c-cf4dd8e1b70c/vector.svg",
+    "shows": [
+     "Methanocaldococcus villosus",
+     "Methanocaldococcus",
+     "Methanocaldococcaceae"
+    ],
+    "page": "https://www.phylopic.org/images/a333c62f-a421-4ae0-894c-cf4dd8e1b70c"
+   },
+   {
+    "uuid": "6fd50522-d092-4b6b-8c1e-29c9315c139d",
+    "title": "Methanocaldococcus villosus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6fd50522-d092-4b6b-8c1e-29c9315c139d/vector.svg",
+    "shows": [
+     "Methanocaldococcus villosus",
+     "Methanocaldococcus",
+     "Methanocaldococcaceae",
+     "Methanococcales",
+     "Methanococci"
+    ],
+    "page": "https://www.phylopic.org/images/6fd50522-d092-4b6b-8c1e-29c9315c139d"
+   }
+  ]
+ },
+ "sulfolobus": {
+  "match": "Sulfolobus acidocaldarius",
+  "images": [
+   {
+    "uuid": "e0fc6004-a5cb-44a2-af72-f76cfdef01fb",
+    "title": "Sulfolobus acidocaldarius",
+    "attribution": "Matt Crook",
+    "contributor": "Matthew Crook",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/e0fc6004-a5cb-44a2-af72-f76cfdef01fb/vector.svg",
+    "shows": [
+     "Sulfolobus acidocaldarius",
+     "Sulfolobus",
+     "Sulfolobaceae",
+     "Sulfolobales"
+    ],
+    "page": "https://www.phylopic.org/images/e0fc6004-a5cb-44a2-af72-f76cfdef01fb"
+   }
+  ]
+ },
+ "halobacterium": {
+  "match": "Halobacterium salinarum",
+  "images": [
+   {
+    "uuid": "785c0c53-c669-44ab-b4e6-733379ef8d35",
+    "title": "Halobacterium salinarum",
+    "attribution": "Matt Crook",
+    "contributor": "Matthew Crook",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/785c0c53-c669-44ab-b4e6-733379ef8d35/vector.svg",
+    "shows": [
+     "Halobacterium salinarum",
+     "Halobacterium",
+     "Halobacteriaceae",
+     "Halobacteria"
+    ],
+    "page": "https://www.phylopic.org/images/785c0c53-c669-44ab-b4e6-733379ef8d35"
+   }
+  ]
+ },
+ "giardia": {
+  "match": "Giardia intestinalis",
+  "images": [
+   {
+    "uuid": "e8be6d29-2493-4679-b1e8-c95edc5880d6",
+    "title": "Giardia intestinalis",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e8be6d29-2493-4679-b1e8-c95edc5880d6/vector.svg",
+    "shows": [
+     "Giardia intestinalis",
+     "Giardia",
+     "Giardiinae",
+     "Hexamitidae",
+     "Diplomonadida"
+    ],
+    "page": "https://www.phylopic.org/images/e8be6d29-2493-4679-b1e8-c95edc5880d6"
+   },
+   {
+    "uuid": "697d4532-b551-4169-95de-bcc74bb35b9f",
+    "title": "Giardia lamblia",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/697d4532-b551-4169-95de-bcc74bb35b9f/vector.svg",
+    "shows": [
+     "Giardia lamblia",
+     "Giardia intestinalis",
+     "Giardia",
+     "Giardiinae",
+     "Hexamitidae",
+     "Diplomonadida"
+    ],
+    "page": "https://www.phylopic.org/images/697d4532-b551-4169-95de-bcc74bb35b9f"
+   }
+  ]
+ },
+ "euglena": {
+  "match": "Euglena gracilis",
+  "images": [
+   {
+    "uuid": "e5ad7dde-e8c9-44fc-94be-d07b67c17c1d",
+    "title": "Euglena gracilis",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e5ad7dde-e8c9-44fc-94be-d07b67c17c1d/vector.svg",
+    "shows": [
+     "Euglena gracilis",
+     "Euglena",
+     "Euglenaceae",
+     "Euglenea",
+     "Euglenophyceae",
+     "Euglenida"
+    ],
+    "page": "https://www.phylopic.org/images/e5ad7dde-e8c9-44fc-94be-d07b67c17c1d"
+   }
+  ]
+ },
+ "amoeba": {
+  "match": "Amoeba proteus",
+  "images": [
+   {
+    "uuid": "4227f7b5-b1e5-4af6-99cc-af68795f5855",
+    "title": "Amoeba proteus",
+    "attribution": null,
+    "contributor": "Carlo De Rito",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4227f7b5-b1e5-4af6-99cc-af68795f5855/vector.svg",
+    "shows": [
+     "Amoeba proteus",
+     "Amoeba",
+     "Amoebidae",
+     "Euamoebida",
+     "Eulobosia"
+    ],
+    "page": "https://www.phylopic.org/images/4227f7b5-b1e5-4af6-99cc-af68795f5855"
+   },
+   {
+    "uuid": "7c28ac46-45a4-4ba9-8a37-ad9959bf9491",
+    "title": "Amoeba proteus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7c28ac46-45a4-4ba9-8a37-ad9959bf9491/vector.svg",
+    "shows": [
+     "Amoeba proteus",
+     "Amoeba",
+     "Amoebidae",
+     "Euamoebida",
+     "Eulobosia"
+    ],
+    "page": "https://www.phylopic.org/images/7c28ac46-45a4-4ba9-8a37-ad9959bf9491"
+   },
+   {
+    "uuid": "e867cfcd-5344-4b4f-9845-80bfb554b394",
+    "title": "Amoeba proteus",
+    "attribution": "Gareth Monger",
+    "contributor": "Gareth Monger",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/e867cfcd-5344-4b4f-9845-80bfb554b394/vector.svg",
+    "shows": [
+     "Amoeba proteus",
+     "Amoeba",
+     "Amoebidae",
+     "Euamoebida",
+     "Eulobosia"
+    ],
+    "page": "https://www.phylopic.org/images/e867cfcd-5344-4b4f-9845-80bfb554b394"
+   }
+  ]
+ },
+ "dictyostelium": {
+  "match": "Dictyostelium discoideum",
+  "images": [
+   {
+    "uuid": "cc9f966b-dd88-40b6-986f-e4d328fc6855",
+    "title": "Dictyostelium discoideum",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/cc9f966b-dd88-40b6-986f-e4d328fc6855/vector.svg",
+    "shows": [
+     "Dictyostelium discoideum",
+     "Dictyostelium",
+     "Dictyosteliaceae",
+     "Dictyosteliales",
+     "Dictyostelia"
+    ],
+    "page": "https://www.phylopic.org/images/cc9f966b-dd88-40b6-986f-e4d328fc6855"
+   }
+  ]
+ },
+ "paramecium": {
+  "match": "Paramecium",
+  "images": [
+   {
+    "uuid": "4bc4ab1b-852e-413a-87b5-6c63fb059d40",
+    "title": "Paramecium tetraurelia",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4bc4ab1b-852e-413a-87b5-6c63fb059d40/vector.svg",
+    "shows": [
+     "Paramecium tetraurelia",
+     "Paramecium",
+     "Peniculia",
+     "Oligohymenophorea",
+     "Ventrata",
+     "Intramacronucleata",
+     "Ciliophora"
+    ],
+    "page": "https://www.phylopic.org/images/4bc4ab1b-852e-413a-87b5-6c63fb059d40"
+   },
+   {
+    "uuid": "595359bd-6638-4900-8536-82b2ed511a25",
+    "title": "Paramecium tetraurelia",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/595359bd-6638-4900-8536-82b2ed511a25/vector.svg",
+    "shows": [
+     "Paramecium tetraurelia",
+     "Paramecium",
+     "Peniculia",
+     "Oligohymenophorea",
+     "Ventrata",
+     "Intramacronucleata",
+     "Ciliophora"
+    ],
+    "page": "https://www.phylopic.org/images/595359bd-6638-4900-8536-82b2ed511a25"
+   }
+  ]
+ },
+ "plasmodium": {
+  "match": "Plasmodium falciparum",
+  "images": [
+   {
+    "uuid": "6e0d3147-3b13-4575-93d4-ee390bf01aad",
+    "title": "Plasmodium falciparum",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6e0d3147-3b13-4575-93d4-ee390bf01aad/vector.svg",
+    "shows": [
+     "Plasmodium falciparum",
+     "Plasmodium (Laverania)",
+     "Plasmodium",
+     "Plasmodiidae",
+     "Haemospororida",
+     "Aconoidasida",
+     "Sporozoa",
+     "Apicomplexa"
+    ],
+    "page": "https://www.phylopic.org/images/6e0d3147-3b13-4575-93d4-ee390bf01aad"
+   },
+   {
+    "uuid": "6236ff9f-c7d2-491d-8e05-a39829b1ce10",
+    "title": "Plasmodium falciparum",
+    "attribution": "Sarah Frail",
+    "contributor": "Sarah Frail",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6236ff9f-c7d2-491d-8e05-a39829b1ce10/vector.svg",
+    "shows": [
+     "Plasmodium falciparum",
+     "Plasmodium (Laverania)",
+     "Plasmodium",
+     "Plasmodiidae",
+     "Haemospororida",
+     "Aconoidasida",
+     "Sporozoa",
+     "Apicomplexa"
+    ],
+    "page": "https://www.phylopic.org/images/6236ff9f-c7d2-491d-8e05-a39829b1ce10"
+   },
+   {
+    "uuid": "1fbf2158-aab2-40be-9561-94ed6f7d1758",
+    "title": "Plasmodium falciparum",
+    "attribution": "Livio Ruzzante",
+    "contributor": "Livio Ruzzante",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1fbf2158-aab2-40be-9561-94ed6f7d1758/vector.svg",
+    "shows": [
+     "Plasmodium falciparum",
+     "Plasmodium (Laverania)",
+     "Plasmodium",
+     "Plasmodiidae",
+     "Haemospororida",
+     "Aconoidasida",
+     "Sporozoa",
+     "Apicomplexa",
+     "Myzozoa"
+    ],
+    "page": "https://www.phylopic.org/images/1fbf2158-aab2-40be-9561-94ed6f7d1758"
+   }
+  ]
+ },
+ "coccolithophore": {
+  "match": "Emiliania huxleyi",
+  "images": [
+   {
+    "uuid": "174c0ef7-60ab-44e5-96b5-1dbe58a347b1",
+    "title": "Emiliania huxleyi",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/174c0ef7-60ab-44e5-96b5-1dbe58a347b1/vector.svg",
+    "shows": [
+     "Emiliania huxleyi",
+     "Emiliania",
+     "Noelaerhabdaceae",
+     "Isochrysidales"
+    ],
+    "page": "https://www.phylopic.org/images/174c0ef7-60ab-44e5-96b5-1dbe58a347b1"
+   }
+  ]
+ },
+ "giant-kelp": {
+  "match": "Macrocystis pyrifera",
+  "images": [
+   {
+    "uuid": "9acf11fa-89dd-4a56-b3da-8665c406c6f5",
+    "title": "Macrocystis pyrifera",
+    "attribution": "Harold N Eyster",
+    "contributor": "Harold Eyster",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/9acf11fa-89dd-4a56-b3da-8665c406c6f5/vector.svg",
+    "shows": [
+     "Macrocystis pyrifera",
+     "Macrocystis",
+     "Laminariaceae",
+     "Laminariales"
+    ],
+    "page": "https://www.phylopic.org/images/9acf11fa-89dd-4a56-b3da-8665c406c6f5"
+   }
+  ]
+ },
+ "bangiomorpha": {
+  "match": "Bangiaceae",
+  "images": [
+   {
+    "uuid": "357cdb3f-0ba4-4050-908e-f8b8d50d9561",
+    "title": "Porphyra yezoensis",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/357cdb3f-0ba4-4050-908e-f8b8d50d9561/vector.svg",
+    "shows": [
+     "Porphyra yezoensis",
+     "Porphyra",
+     "Bangiaceae",
+     "Bangiales",
+     "Bangiophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/357cdb3f-0ba4-4050-908e-f8b8d50d9561"
+   },
+   {
+    "uuid": "fb1172ce-30b4-4be9-8fd8-ad50f32968c4",
+    "title": "Porphyra purpurea",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/fb1172ce-30b4-4be9-8fd8-ad50f32968c4/vector.svg",
+    "shows": [
+     "Porphyra purpurea",
+     "Porphyra",
+     "Bangiaceae",
+     "Bangiales",
+     "Bangiophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/fb1172ce-30b4-4be9-8fd8-ad50f32968c4"
+   },
+   {
+    "uuid": "bdb624c7-049d-45b6-ae41-b1b74186dc69",
+    "title": "Porphyra umbilicalis",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/bdb624c7-049d-45b6-ae41-b1b74186dc69/vector.svg",
+    "shows": [
+     "Porphyra umbilicalis",
+     "Porphyra",
+     "Bangiaceae",
+     "Bangiales",
+     "Bangiophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/bdb624c7-049d-45b6-ae41-b1b74186dc69"
+   }
+  ]
+ },
+ "choanoflagellate": {
+  "match": "Monosiga brevicollis",
+  "images": [
+   {
+    "uuid": "59d37097-e424-4d4f-8b8e-3d6a780457c8",
+    "title": "Monosiga brevicollis",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/59d37097-e424-4d4f-8b8e-3d6a780457c8/vector.svg",
+    "shows": [
+     "Monosiga brevicollis",
+     "Monosiga",
+     "Codonosigidae",
+     "Craspedida",
+     "Choanoflagellatea",
+     "Choanozoa"
+    ],
+    "page": "https://www.phylopic.org/images/59d37097-e424-4d4f-8b8e-3d6a780457c8"
+   },
+   {
+    "uuid": "eea4423e-13be-424c-9bdf-76b1f03fb9b8",
+    "title": "Monosiga brevicollis",
+    "attribution": "Ryan Cupo",
+    "contributor": "Ryan Cupo",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/eea4423e-13be-424c-9bdf-76b1f03fb9b8/vector.svg",
+    "shows": [
+     "Monosiga brevicollis",
+     "Monosiga",
+     "Codonosigidae",
+     "Craspedida",
+     "Choanoflagellatea",
+     "Choanozoa"
+    ],
+    "page": "https://www.phylopic.org/images/eea4423e-13be-424c-9bdf-76b1f03fb9b8"
+   },
+   {
+    "uuid": "6933d88f-db69-4f6c-94da-602acf028961",
+    "title": "Monosiga brevicollis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6933d88f-db69-4f6c-94da-602acf028961/vector.svg",
+    "shows": [
+     "Monosiga brevicollis",
+     "Monosiga",
+     "Codonosigidae",
+     "Craspedida",
+     "Choanoflagellatea",
+     "Choanozoa"
+    ],
+    "page": "https://www.phylopic.org/images/6933d88f-db69-4f6c-94da-602acf028961"
+   }
+  ]
+ },
+ "chlamydomonas": {
+  "match": "Chlamydomonas reinhardtii",
+  "images": [
+   {
+    "uuid": "56538f18-f0db-4323-b969-594357da11fe",
+    "title": "Chlamydomonas reinhardtii",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/56538f18-f0db-4323-b969-594357da11fe/vector.svg",
+    "shows": [
+     "Chlamydomonas reinhardtii",
+     "Chlamydomonas",
+     "Chlamydomonadaceae",
+     "Reinhardtinia",
+     "Volvocales",
+     "Chlorophyceae",
+     "UTC clade",
+     "Chlorophytina",
+     "Tetraphytae",
+     "Chlorophyta",
+     "Viridiplantae",
+     "Archaeplastida"
+    ],
+    "page": "https://www.phylopic.org/images/56538f18-f0db-4323-b969-594357da11fe"
+   }
+  ]
+ },
+ "stonewort": {
+  "match": "Chara",
+  "images": [
+   {
+    "uuid": "65414989-e801-4d0e-acc1-4309cd35ab7e",
+    "title": "Chara vulgaris",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/65414989-e801-4d0e-acc1-4309cd35ab7e/vector.svg",
+    "shows": [
+     "Chara vulgaris",
+     "Chara",
+     "Characeae",
+     "Charophyceae"
+    ],
+    "page": "https://www.phylopic.org/images/65414989-e801-4d0e-acc1-4309cd35ab7e"
+   }
+  ]
+ },
+ "liverwort": {
+  "match": "Marchantia polymorpha",
+  "images": [
+   {
+    "uuid": "4de6d5a6-bae9-432a-bb39-546791224857",
+    "title": "Marchantia polymorpha",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4de6d5a6-bae9-432a-bb39-546791224857/vector.svg",
+    "shows": [
+     "Marchantia polymorpha",
+     "Marchantia",
+     "Marchantiales",
+     "Marchantiidae",
+     "Marchantiopsida"
+    ],
+    "page": "https://www.phylopic.org/images/4de6d5a6-bae9-432a-bb39-546791224857"
+   },
+   {
+    "uuid": "18488552-5276-4249-875a-6ef9f5c40200",
+    "title": "Marchantia polymorpha",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/18488552-5276-4249-875a-6ef9f5c40200/vector.svg",
+    "shows": [
+     "Marchantia polymorpha",
+     "Marchantia",
+     "Marchantiales",
+     "Marchantiidae",
+     "Marchantiopsida"
+    ],
+    "page": "https://www.phylopic.org/images/18488552-5276-4249-875a-6ef9f5c40200"
+   }
+  ]
+ },
+ "cooksonia": {
+  "match": "Cooksonia pertoni",
+  "images": [
+   {
+    "uuid": "585f5a9d-b96d-4fdc-aec7-01b9540e057f",
+    "title": "Cooksonia pertoni",
+    "attribution": "Ville Koistinen (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/585f5a9d-b96d-4fdc-aec7-01b9540e057f/vector.svg",
+    "shows": [
+     "Cooksonia pertoni",
+     "Cooksonia",
+     "Paratracheophyta"
+    ],
+    "page": "https://www.phylopic.org/images/585f5a9d-b96d-4fdc-aec7-01b9540e057f"
+   }
+  ]
+ },
+ "rhynia": {
+  "match": "Rhynia gwynne-vaughanii",
+  "images": [
+   {
+    "uuid": "cbc7382f-cfee-40c5-af05-c528d8e94193",
+    "title": "Rhynia gwynne-vaughanii",
+    "attribution": "Griensteidl and T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/cbc7382f-cfee-40c5-af05-c528d8e94193/vector.svg",
+    "shows": [
+     "Rhynia gwynne-vaughanii",
+     "Rhynia",
+     "Rhyniopsida",
+     "Paratracheophyta"
+    ],
+    "page": "https://www.phylopic.org/images/cbc7382f-cfee-40c5-af05-c528d8e94193"
+   }
+  ]
+ },
+ "lepidodendron": {
+  "match": "Lepidodendron",
+  "images": [
+   {
+    "uuid": "b769d118-6fe8-4e52-b2d0-757f4b953f5f",
+    "title": "Lepidodendron",
+    "attribution": "Eliana P. Coturel",
+    "contributor": "Eliana Coturel",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/b769d118-6fe8-4e52-b2d0-757f4b953f5f/vector.svg",
+    "shows": [
+     "Lepidodendron",
+     "Lepidodendraceae"
+    ],
+    "page": "https://www.phylopic.org/images/b769d118-6fe8-4e52-b2d0-757f4b953f5f"
+   }
+  ]
+ },
+ "horsetail": {
+  "match": "Equisetum arvense",
+  "images": [
+   {
+    "uuid": "aca3357f-a8fc-4ab9-a9b3-ae456f54d0a7",
+    "title": "Equisetum arvense × fluviatile",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/aca3357f-a8fc-4ab9-a9b3-ae456f54d0a7/vector.svg",
+    "shows": [
+     "Equisetum arvense × fluviatile",
+     "Equisetum arvense",
+     "Equisetum subg. Equisetum",
+     "Equisetum",
+     "Equisetaceae"
+    ],
+    "page": "https://www.phylopic.org/images/aca3357f-a8fc-4ab9-a9b3-ae456f54d0a7"
+   }
+  ]
+ },
+ "bracken": {
+  "match": "Pteridium aquilinum",
+  "images": [
+   {
+    "uuid": "f2d82e69-89b2-4164-9dfe-e9e623cbd848",
+    "title": "Pteridium aquilinum",
+    "attribution": "Olegivvit",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/f2d82e69-89b2-4164-9dfe-e9e623cbd848/vector.svg",
+    "shows": [
+     "Pteridium aquilinum",
+     "Pteridium",
+     "Dennstaedtioideae",
+     "Dennstaedtiaceae",
+     "Cathetogyratae",
+     "Leptosporangiatae",
+     "Polypodiopsida"
+    ],
+    "page": "https://www.phylopic.org/images/f2d82e69-89b2-4164-9dfe-e9e623cbd848"
+   }
+  ]
+ },
+ "archaeopteris": {
+  "match": "Archaeopteris",
+  "images": [
+   {
+    "uuid": "9eba377e-5964-4554-a04c-43a115d31381",
+    "title": "Archaeopteris",
+    "attribution": "Falconaumanni and T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/9eba377e-5964-4554-a04c-43a115d31381/vector.svg",
+    "shows": [
+     "Archaeopteris",
+     "Archaeopteridaceae",
+     "Lignophyta"
+    ],
+    "page": "https://www.phylopic.org/images/9eba377e-5964-4554-a04c-43a115d31381"
+   }
+  ]
+ },
+ "glossopteris": {
+  "match": null,
+  "images": []
+ },
+ "ginkgo": {
+  "match": "Ginkgo biloba",
+  "images": [
+   {
+    "uuid": "798f147f-fe2a-4227-8805-228f5aea9bb6",
+    "title": "Ginkgo biloba",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/798f147f-fe2a-4227-8805-228f5aea9bb6/vector.svg",
+    "shows": [
+     "Ginkgo biloba",
+     "Ginkgo",
+     "Ginkgoaceae",
+     "pan-Ginkgo"
+    ],
+    "page": "https://www.phylopic.org/images/798f147f-fe2a-4227-8805-228f5aea9bb6"
+   },
+   {
+    "uuid": "57556718-e114-45ff-b091-af62aeea410c",
+    "title": "Ginkgo biloba",
+    "attribution": "Mason McNair",
+    "contributor": "Mason McNair",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/57556718-e114-45ff-b091-af62aeea410c/vector.svg",
+    "shows": [
+     "Ginkgo biloba",
+     "Ginkgo"
+    ],
+    "page": "https://www.phylopic.org/images/57556718-e114-45ff-b091-af62aeea410c"
+   },
+   {
+    "uuid": "86d6eed7-405c-4720-9155-c2219f092029",
+    "title": "Ginkgo biloba",
+    "attribution": "Joe Schneid (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/86d6eed7-405c-4720-9155-c2219f092029/vector.svg",
+    "shows": [
+     "Ginkgo biloba",
+     "Ginkgo",
+     "Ginkgoaceae"
+    ],
+    "page": "https://www.phylopic.org/images/86d6eed7-405c-4720-9155-c2219f092029"
+   }
+  ]
+ },
+ "sago-cycad": {
+  "match": "Cycas revoluta",
+  "images": [
+   {
+    "uuid": "9f386f46-c1f3-43ab-b15f-ef5fbd9701fd",
+    "title": "Cycas revoluta",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9f386f46-c1f3-43ab-b15f-ef5fbd9701fd/vector.svg",
+    "shows": [
+     "Cycas revoluta",
+     "Cycas",
+     "Cycadophyta"
+    ],
+    "page": "https://www.phylopic.org/images/9f386f46-c1f3-43ab-b15f-ef5fbd9701fd"
+   },
+   {
+    "uuid": "67971386-bf17-4c2e-89ef-a3f4ad4668a3",
+    "title": "Cycas revoluta",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/67971386-bf17-4c2e-89ef-a3f4ad4668a3/vector.svg",
+    "shows": [
+     "Cycas revoluta",
+     "Cycas",
+     "Cycadophyta"
+    ],
+    "page": "https://www.phylopic.org/images/67971386-bf17-4c2e-89ef-a3f4ad4668a3"
+   }
+  ]
+ },
+ "giant-sequoia": {
+  "match": "Sequoiadendron giganteum",
+  "images": [
+   {
+    "uuid": "fb9c2a60-4736-44c3-910b-f18ca98d42b4",
+    "title": "Sequoiadendron giganteum",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/fb9c2a60-4736-44c3-910b-f18ca98d42b4/vector.svg",
+    "shows": [
+     "Sequoiadendron giganteum",
+     "Sequoiadendron"
+    ],
+    "page": "https://www.phylopic.org/images/fb9c2a60-4736-44c3-910b-f18ca98d42b4"
+   },
+   {
+    "uuid": "f86235e3-f437-4630-9e77-73732b9bcf41",
+    "title": "Sequoiadendron giganteum",
+    "attribution": "Yan Wong (vectorization) from 1873 illustration",
+    "contributor": "Yan Wong",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f86235e3-f437-4630-9e77-73732b9bcf41/vector.svg",
+    "shows": [
+     "Sequoiadendron giganteum",
+     "Sequoiadendron",
+     "Sequoieae",
+     "Sequoioideae",
+     "Cupressaceae"
+    ],
+    "page": "https://www.phylopic.org/images/f86235e3-f437-4630-9e77-73732b9bcf41"
+   }
+  ]
+ },
+ "archaefructus": {
+  "match": "Archaefructus liaoningensis",
+  "images": [
+   {
+    "uuid": "c4c072af-b02a-4074-a867-6c00675650e8",
+    "title": "Archaefructus liaoningensis",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c4c072af-b02a-4074-a867-6c00675650e8/vector.svg",
+    "shows": [
+     "Archaefructus liaoningensis",
+     "Archaefructus",
+     "Apo-Angiospermae"
+    ],
+    "page": "https://www.phylopic.org/images/c4c072af-b02a-4074-a867-6c00675650e8"
+   }
+  ]
+ },
+ "amborella": {
+  "match": "Amborella trichopoda",
+  "images": [
+   {
+    "uuid": "30049b3c-eb09-4459-a34e-1963e13e2711",
+    "title": "Amborella trichopoda",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/30049b3c-eb09-4459-a34e-1963e13e2711/vector.svg",
+    "shows": [
+     "Amborella trichopoda",
+     "Angiospermae"
+    ],
+    "page": "https://www.phylopic.org/images/30049b3c-eb09-4459-a34e-1963e13e2711"
+   }
+  ]
+ },
+ "oak": {
+  "match": "Quercus robur",
+  "images": [
+   {
+    "uuid": "36b044cf-4958-4c84-9fae-4634444af874",
+    "title": "Quercus robur",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/36b044cf-4958-4c84-9fae-4634444af874/vector.svg",
+    "shows": [
+     "Quercus robur",
+     "Quercus sect. Quercus",
+     "Quercus subg. Quercus",
+     "Quercus"
+    ],
+    "page": "https://www.phylopic.org/images/36b044cf-4958-4c84-9fae-4634444af874"
+   },
+   {
+    "uuid": "32072712-0b24-4847-a552-ef8057ec05ec",
+    "title": "Quercus robur",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/32072712-0b24-4847-a552-ef8057ec05ec/vector.svg",
+    "shows": [
+     "Quercus robur",
+     "Quercus sect. Quercus",
+     "Quercus subg. Quercus",
+     "Quercus"
+    ],
+    "page": "https://www.phylopic.org/images/32072712-0b24-4847-a552-ef8057ec05ec"
+   },
+   {
+    "uuid": "43afe2df-ab6c-47e6-a105-c0a82b8af1c5",
+    "title": "Quercus robur",
+    "attribution": null,
+    "contributor": "Carlo De Rito",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/43afe2df-ab6c-47e6-a105-c0a82b8af1c5/vector.svg",
+    "shows": [
+     "Quercus robur",
+     "Quercus sect. Quercus",
+     "Quercus subg. Quercus",
+     "Quercus",
+     "Quercoideae"
+    ],
+    "page": "https://www.phylopic.org/images/43afe2df-ab6c-47e6-a105-c0a82b8af1c5"
+   }
+  ]
+ },
+ "wheat": {
+  "match": "Triticum",
+  "images": [
+   {
+    "uuid": "97dba9dc-2e33-4a8c-a961-52e8e7f5e6f7",
+    "title": "Triticum aestivum aestivum",
+    "attribution": "Mason McNair",
+    "contributor": "Mason McNair",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/97dba9dc-2e33-4a8c-a961-52e8e7f5e6f7/vector.svg",
+    "shows": [
+     "Triticum aestivum aestivum",
+     "Triticum",
+     "Triticeae",
+     "Triticodae"
+    ],
+    "page": "https://www.phylopic.org/images/97dba9dc-2e33-4a8c-a961-52e8e7f5e6f7"
+   },
+   {
+    "uuid": "8123c870-703c-4977-95ad-bd3e600d7c91",
+    "title": "Triticum turgidum subsp. durum",
+    "attribution": "Forest and Kim Starr",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/8123c870-703c-4977-95ad-bd3e600d7c91/vector.svg",
+    "shows": [
+     "Triticum turgidum subsp. durum",
+     "Triticum turgidum",
+     "Triticum",
+     "Triticeae",
+     "Triticodae"
+    ],
+    "page": "https://www.phylopic.org/images/8123c870-703c-4977-95ad-bd3e600d7c91"
+   }
+  ]
+ },
+ "sunflower": {
+  "match": "Helianthus annuus",
+  "images": [
+   {
+    "uuid": "40b91c6c-4ef8-4a5a-9b90-85fb50d74c5b",
+    "title": "Helianthus annuus",
+    "attribution": "Mason McNair",
+    "contributor": "Mason McNair",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/40b91c6c-4ef8-4a5a-9b90-85fb50d74c5b/vector.svg",
+    "shows": [
+     "Helianthus annuus",
+     "Helianthus"
+    ],
+    "page": "https://www.phylopic.org/images/40b91c6c-4ef8-4a5a-9b90-85fb50d74c5b"
+   },
+   {
+    "uuid": "61e2ec5c-a57b-453e-8c48-47de4a4164ca",
+    "title": "Helianthus annuus",
+    "attribution": "Metalhead64 (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/61e2ec5c-a57b-453e-8c48-47de4a4164ca/vector.svg",
+    "shows": [
+     "Helianthus annuus",
+     "Helianthus"
+    ],
+    "page": "https://www.phylopic.org/images/61e2ec5c-a57b-453e-8c48-47de4a4164ca"
+   }
+  ]
+ },
+ "bakers-yeast": {
+  "match": "Saccharomyces cerevisiae",
+  "images": [
+   {
+    "uuid": "bfe69629-5eaf-4260-a021-176ed3f23eeb",
+    "title": "Saccharomyces cerevisiae",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/bfe69629-5eaf-4260-a021-176ed3f23eeb/vector.svg",
+    "shows": [
+     "Saccharomyces cerevisiae",
+     "Saccharomyces",
+     "Saccharomycetaceae",
+     "Saccharomycetes"
+    ],
+    "page": "https://www.phylopic.org/images/bfe69629-5eaf-4260-a021-176ed3f23eeb"
+   },
+   {
+    "uuid": "35db2572-a27d-4f83-9b45-11195d6fd5af",
+    "title": "Saccharomyces cerevisiae",
+    "attribution": "Jon M Laurent",
+    "contributor": "Jon Laurent",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/35db2572-a27d-4f83-9b45-11195d6fd5af/vector.svg",
+    "shows": [
+     "Saccharomyces cerevisiae",
+     "Saccharomyces",
+     "Saccharomycetaceae",
+     "Saccharomycetes"
+    ],
+    "page": "https://www.phylopic.org/images/35db2572-a27d-4f83-9b45-11195d6fd5af"
+   },
+   {
+    "uuid": "347bc4ab-c1e0-4313-9ea1-939c2ad71232",
+    "title": "Saccharomyces cerevisiae",
+    "attribution": "Wayne Decatur",
+    "contributor": "Wayne Decatur",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/347bc4ab-c1e0-4313-9ea1-939c2ad71232/vector.svg",
+    "shows": [
+     "Saccharomyces cerevisiae",
+     "Saccharomyces",
+     "Saccharomycetaceae",
+     "Saccharomycetes"
+    ],
+    "page": "https://www.phylopic.org/images/347bc4ab-c1e0-4313-9ea1-939c2ad71232"
+   }
+  ]
+ },
+ "fly-agaric": {
+  "match": "Amanita muscaria",
+  "images": [
+   {
+    "uuid": "237a0fb1-7b73-43ec-b0a5-eff95e7237df",
+    "title": "Amanita muscaria",
+    "attribution": "Mason McNair",
+    "contributor": "Mason McNair",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/237a0fb1-7b73-43ec-b0a5-eff95e7237df/vector.svg",
+    "shows": [
+     "Amanita muscaria",
+     "Amanita",
+     "Amanitaceae"
+    ],
+    "page": "https://www.phylopic.org/images/237a0fb1-7b73-43ec-b0a5-eff95e7237df"
+   },
+   {
+    "uuid": "f722ba34-03d4-4b90-8409-e02829a3c5d4",
+    "title": "Amanita muscaria",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f722ba34-03d4-4b90-8409-e02829a3c5d4/vector.svg",
+    "shows": [
+     "Amanita muscaria",
+     "Amanita",
+     "Amanitaceae",
+     "pluteoid clade",
+     "Agaricales"
+    ],
+    "page": "https://www.phylopic.org/images/f722ba34-03d4-4b90-8409-e02829a3c5d4"
+   },
+   {
+    "uuid": "c511abe7-208f-4d69-b18b-9f7aa521abed",
+    "title": "Amanita muscaria",
+    "attribution": "Wouter Koch",
+    "contributor": "Wouter Koch",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c511abe7-208f-4d69-b18b-9f7aa521abed/vector.svg",
+    "shows": [
+     "Amanita muscaria",
+     "Amanita",
+     "Amanitaceae",
+     "pluteoid clade",
+     "Agaricales"
+    ],
+    "page": "https://www.phylopic.org/images/c511abe7-208f-4d69-b18b-9f7aa521abed"
+   }
+  ]
+ },
+ "paleopyrenomycites": {
+  "match": "Pezizomycotina",
+  "images": [
+   {
+    "uuid": "f96b5420-8b52-4b2e-aa79-9bb16d25adca",
+    "title": "Eurotiomycetes",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f96b5420-8b52-4b2e-aa79-9bb16d25adca/vector.svg",
+    "shows": [
+     "Eurotiomycetes",
+     "Pezizomycotina"
+    ],
+    "page": "https://www.phylopic.org/images/f96b5420-8b52-4b2e-aa79-9bb16d25adca"
+   },
+   {
+    "uuid": "44f455da-febf-4b68-b62d-3ec79318481a",
+    "title": "Gyromitra esculenta",
+    "attribution": null,
+    "contributor": "Alden Dirks",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/44f455da-febf-4b68-b62d-3ec79318481a/vector.svg",
+    "shows": [
+     "Gyromitra esculenta",
+     "Gyromitra",
+     "Discinaceae",
+     "Pezizales"
+    ],
+    "page": "https://www.phylopic.org/images/44f455da-febf-4b68-b62d-3ec79318481a"
+   },
+   {
+    "uuid": "84bafe7b-2fa5-4b73-83c2-ec22ac30d673",
+    "title": "Lecanoromycetes",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/84bafe7b-2fa5-4b73-83c2-ec22ac30d673/vector.svg",
+    "shows": [
+     "Lecanoromycetes"
+    ],
+    "page": "https://www.phylopic.org/images/84bafe7b-2fa5-4b73-83c2-ec22ac30d673"
+   }
+  ]
+ },
+ "penicillium": {
+  "match": "Penicillium",
+  "images": [
+   {
+    "uuid": "410b4773-dfe7-4c7c-a4d8-75dbb8ec555f",
+    "title": "Penicillium chrysogenum",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/410b4773-dfe7-4c7c-a4d8-75dbb8ec555f/vector.svg",
+    "shows": [
+     "Penicillium chrysogenum",
+     "Penicillium",
+     "Aspergillaceae",
+     "Eurotiales",
+     "Eurotiomycetidae"
+    ],
+    "page": "https://www.phylopic.org/images/410b4773-dfe7-4c7c-a4d8-75dbb8ec555f"
+   }
+  ]
+ },
+ "root-fungus": {
+  "match": "Glomeraceae",
+  "images": [
+   {
+    "uuid": "31aa0781-ca28-4362-8955-520f1c45f232",
+    "title": "Glomus diaphanum",
+    "attribution": "Yan Wong",
+    "contributor": "Yan Wong",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/31aa0781-ca28-4362-8955-520f1c45f232/vector.svg",
+    "shows": [
+     "Glomus diaphanum",
+     "Glomus",
+     "Glomeraceae",
+     "Glomerales",
+     "Glomeromycetes",
+     "Glomeromycota",
+     "Symbiomycota"
+    ],
+    "page": "https://www.phylopic.org/images/31aa0781-ca28-4362-8955-520f1c45f232"
+   }
+  ]
+ },
+ "chytrid": {
+  "match": "Chytridiomycetes",
+  "images": [
+   {
+    "uuid": "37b4e994-a2bf-42e6-bc22-db0d6f73dd2d",
+    "title": "Cladochytrium tenue",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/37b4e994-a2bf-42e6-bc22-db0d6f73dd2d/vector.svg",
+    "shows": [
+     "Cladochytrium tenue",
+     "Cladochytrium",
+     "Cladochytriaceae",
+     "Cladochytriales",
+     "Chytridiomycetes",
+     "Chytridiomycotina",
+     "Chytridiomycota",
+     "Chytridiomyceta",
+     "Eumycota"
+    ],
+    "page": "https://www.phylopic.org/images/37b4e994-a2bf-42e6-bc22-db0d6f73dd2d"
+   },
+   {
+    "uuid": "abb669df-1335-4072-a69f-95824bf98f3c",
+    "title": "Siphonaria petersenii",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/abb669df-1335-4072-a69f-95824bf98f3c/vector.svg",
+    "shows": [
+     "Siphonaria petersenii",
+     "Siphonaria",
+     "Chytridiaceae",
+     "Chytridiales",
+     "Chytridiomycetes",
+     "Chytridiomycotina",
+     "Chytridiomycota",
+     "Chytridiomyceta"
+    ],
+    "page": "https://www.phylopic.org/images/abb669df-1335-4072-a69f-95824bf98f3c"
+   },
+   {
+    "uuid": "8d07d74b-eafc-42bd-bd0a-120139d3cf36",
+    "title": "Olpidiomycota",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/8d07d74b-eafc-42bd-bd0a-120139d3cf36/vector.svg",
+    "shows": [
+     "Olpidiomycota",
+     "Chytridiomycetes",
+     "Chytridiomycotina",
+     "Chytridiomycota"
+    ],
+    "page": "https://www.phylopic.org/images/8d07d74b-eafc-42bd-bd0a-120139d3cf36"
+   }
+  ]
+ },
+ "bread-mould": {
+  "match": "Rhizopus",
+  "images": [
+   {
+    "uuid": "8cff2d66-6549-44d2-8304-d2dfecf53d78",
+    "title": "Rhizopus oryzae",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/8cff2d66-6549-44d2-8304-d2dfecf53d78/vector.svg",
+    "shows": [
+     "Rhizopus oryzae",
+     "Rhizopus",
+     "Mucoraceae",
+     "Mucorales",
+     "Mucoromycetes",
+     "Mucoromycotina",
+     "Mucoromycota",
+     "Mucoromyceta"
+    ],
+    "page": "https://www.phylopic.org/images/8cff2d66-6549-44d2-8304-d2dfecf53d78"
+   }
+  ]
+ },
+ "sponge": {
+  "match": "Amphimedon queenslandica",
+  "images": [
+   {
+    "uuid": "8b28733a-9eab-4510-9dcf-9235aaf44d14",
+    "title": "Amphimedon queenslandica",
+    "attribution": null,
+    "contributor": "seung9park",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/8b28733a-9eab-4510-9dcf-9235aaf44d14/vector.svg",
+    "shows": [
+     "Amphimedon queenslandica",
+     "Amphimedon",
+     "Niphatidae",
+     "Haplosclerina",
+     "Haplosclerida",
+     "Heteroscleromorpha",
+     "pan-Heteroscleromorpha",
+     "Demospongiae"
+    ],
+    "page": "https://www.phylopic.org/images/8b28733a-9eab-4510-9dcf-9235aaf44d14"
+   }
+  ]
+ },
+ "comb-jelly": {
+  "match": "Mnemiopsis leidyi",
+  "images": [
+   {
+    "uuid": "4a519268-72ce-4421-ab9e-4804fff8df74",
+    "title": "Mnemiopsis leidyi",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4a519268-72ce-4421-ab9e-4804fff8df74/vector.svg",
+    "shows": [
+     "Mnemiopsis leidyi",
+     "Mnemiopsis",
+     "Bolinopsidae",
+     "Lobata"
+    ],
+    "page": "https://www.phylopic.org/images/4a519268-72ce-4421-ab9e-4804fff8df74"
+   },
+   {
+    "uuid": "d9e3b9e5-0a70-44e1-be73-cf51cc3812d1",
+    "title": "Mnemiopsis leidyi",
+    "attribution": "J.R. Winnikoff",
+    "contributor": "Steven Haddock",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d9e3b9e5-0a70-44e1-be73-cf51cc3812d1/vector.svg",
+    "shows": [
+     "Mnemiopsis leidyi",
+     "Mnemiopsis",
+     "Bolinopsidae",
+     "Lobata"
+    ],
+    "page": "https://www.phylopic.org/images/d9e3b9e5-0a70-44e1-be73-cf51cc3812d1"
+   },
+   {
+    "uuid": "dbb97289-bd98-4e62-9301-3bd58cd2d43a",
+    "title": "Mnemiopsis leidyi",
+    "attribution": "Christoph Schomburg",
+    "contributor": "Christoph Schomburg",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/dbb97289-bd98-4e62-9301-3bd58cd2d43a/vector.svg",
+    "shows": [
+     "Mnemiopsis leidyi",
+     "Mnemiopsis",
+     "Bolinopsidae",
+     "Lobata"
+    ],
+    "page": "https://www.phylopic.org/images/dbb97289-bd98-4e62-9301-3bd58cd2d43a"
+   }
+  ]
+ },
+ "trichoplax": {
+  "match": "Trichoplax adhaerens",
+  "images": [
+   {
+    "uuid": "7db8a203-8b70-496e-9f04-5f65441ebf2c",
+    "title": "Trichoplax adhaerens",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7db8a203-8b70-496e-9f04-5f65441ebf2c/vector.svg",
+    "shows": [
+     "Trichoplax adhaerens",
+     "Trichoplax",
+     "Uniplacotomia",
+     "Placozoa"
+    ],
+    "page": "https://www.phylopic.org/images/7db8a203-8b70-496e-9f04-5f65441ebf2c"
+   },
+   {
+    "uuid": "1a899b40-ddac-4cd5-b470-ee6fbc9fc2fc",
+    "title": "Trichoplax adhaerens",
+    "attribution": "S. Haddock and D.T. Schultz",
+    "contributor": "Steven Haddock",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1a899b40-ddac-4cd5-b470-ee6fbc9fc2fc/vector.svg",
+    "shows": [
+     "Trichoplax adhaerens",
+     "Trichoplax",
+     "Uniplacotomia",
+     "Placozoa"
+    ],
+    "page": "https://www.phylopic.org/images/1a899b40-ddac-4cd5-b470-ee6fbc9fc2fc"
+   },
+   {
+    "uuid": "5dce0205-ec4a-4705-bb1c-63835410cf12",
+    "title": "Trichoplax adhaerens",
+    "attribution": null,
+    "contributor": "Levi Simons",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5dce0205-ec4a-4705-bb1c-63835410cf12/vector.svg",
+    "shows": [
+     "Trichoplax adhaerens",
+     "Trichoplax",
+     "Uniplacotomia",
+     "Placozoa"
+    ],
+    "page": "https://www.phylopic.org/images/5dce0205-ec4a-4705-bb1c-63835410cf12"
+   }
+  ]
+ },
+ "moon-jelly": {
+  "match": "Aurelia aurita",
+  "images": [
+   {
+    "uuid": "f0494167-77f6-46eb-841d-c4cefb683bbd",
+    "title": "Aurelia aurita",
+    "attribution": null,
+    "contributor": "Lodewijk van Walraven",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f0494167-77f6-46eb-841d-c4cefb683bbd/vector.svg",
+    "shows": [
+     "Aurelia aurita"
+    ],
+    "page": "https://www.phylopic.org/images/f0494167-77f6-46eb-841d-c4cefb683bbd"
+   }
+  ]
+ },
+ "staghorn-coral": {
+  "match": "Acropora",
+  "images": [
+   {
+    "uuid": "f6a243aa-5cb1-41a2-a52c-c8d4c4300104",
+    "title": "Acropora florida",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f6a243aa-5cb1-41a2-a52c-c8d4c4300104/vector.svg",
+    "shows": [
+     "Acropora florida",
+     "Acropora",
+     "Acroporidae"
+    ],
+    "page": "https://www.phylopic.org/images/f6a243aa-5cb1-41a2-a52c-c8d4c4300104"
+   }
+  ]
+ },
+ "charnia": {
+  "match": "Charnia",
+  "images": [
+   {
+    "uuid": "c704a8f7-b8d6-47ee-a2ed-e47f76754a2c",
+    "title": "Charnia",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/c704a8f7-b8d6-47ee-a2ed-e47f76754a2c/vector.svg",
+    "shows": [
+     "Charnia",
+     "Charniidae",
+     "Arboreomorpha",
+     "Petalonamae"
+    ],
+    "page": "https://www.phylopic.org/images/c704a8f7-b8d6-47ee-a2ed-e47f76754a2c"
+   },
+   {
+    "uuid": "5711f5d3-b783-42a0-b217-56f3c4ef92d7",
+    "title": "Charnia",
+    "attribution": "Caleb M. Gordon",
+    "contributor": "Caleb M. Gordon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5711f5d3-b783-42a0-b217-56f3c4ef92d7/vector.svg",
+    "shows": [
+     "Charnia",
+     "Charniidae",
+     "Arboreomorpha",
+     "Petalonamae"
+    ],
+    "page": "https://www.phylopic.org/images/5711f5d3-b783-42a0-b217-56f3c4ef92d7"
+   }
+  ]
+ },
+ "dickinsonia": {
+  "match": "Dickinsonia costata",
+  "images": [
+   {
+    "uuid": "ef567315-dad0-4a6d-89b9-2b243f9f25a7",
+    "title": "Dickinsonia costata",
+    "attribution": "Aleksey Nagovitsyn",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/ef567315-dad0-4a6d-89b9-2b243f9f25a7/vector.svg",
+    "shows": [
+     "Dickinsonia costata",
+     "Dickinsonia",
+     "Dipleurozoa",
+     "Proarticulata",
+     "pan-Bilateria"
+    ],
+    "page": "https://www.phylopic.org/images/ef567315-dad0-4a6d-89b9-2b243f9f25a7"
+   }
+  ]
+ },
+ "kimberella": {
+  "match": "Kimberella quadrata",
+  "images": [
+   {
+    "uuid": "ec172f9a-4058-40a8-9461-c73d9b6ec7ac",
+    "title": "Kimberella quadrata",
+    "attribution": "T. Michael Keesey (after A. Y. Ivantsov)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ec172f9a-4058-40a8-9461-c73d9b6ec7ac/vector.svg",
+    "shows": [
+     "Kimberella quadrata",
+     "Nephrozoa"
+    ],
+    "page": "https://www.phylopic.org/images/ec172f9a-4058-40a8-9461-c73d9b6ec7ac"
+   },
+   {
+    "uuid": "37b60559-4522-4c29-a2ee-5e5a32af4970",
+    "title": "Kimberella quadrata",
+    "attribution": "Nobu Tamura (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/37b60559-4522-4c29-a2ee-5e5a32af4970/vector.svg",
+    "shows": [
+     "Kimberella quadrata",
+     "Nephrozoa"
+    ],
+    "page": "https://www.phylopic.org/images/37b60559-4522-4c29-a2ee-5e5a32af4970"
+   }
+  ]
+ },
+ "archaeocyathus": {
+  "match": "Archaeocyathus",
+  "images": [
+   {
+    "uuid": "0e5f8582-237b-4985-b8b9-243ed830ce35",
+    "title": "Archaeocyathus",
+    "attribution": null,
+    "contributor": "Tree of Life App",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg",
+    "shows": [
+     "Archaeocyathus",
+     "Archaeocyathidae",
+     "Archaeocyathina",
+     "Archaeocyathida",
+     "Archaeocyatha",
+     "pan-Demospongiae",
+     "Silicea"
+    ],
+    "page": "https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35"
+   }
+  ]
+ },
+ "anomalocaris": {
+  "match": "Anomalocaris canadensis",
+  "images": [
+   {
+    "uuid": "c3b75f48-d943-422b-9234-dc56b39ae01a",
+    "title": "Anomalocaris canadensis",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c3b75f48-d943-422b-9234-dc56b39ae01a/vector.svg",
+    "shows": [
+     "Anomalocaris canadensis",
+     "Anomalocaris"
+    ],
+    "page": "https://www.phylopic.org/images/c3b75f48-d943-422b-9234-dc56b39ae01a"
+   },
+   {
+    "uuid": "6a83b364-5678-4b39-811c-d468f3248dcf",
+    "title": "Anomalocaris canadensis",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6a83b364-5678-4b39-811c-d468f3248dcf/vector.svg",
+    "shows": [
+     "Anomalocaris canadensis",
+     "Anomalocaris"
+    ],
+    "page": "https://www.phylopic.org/images/6a83b364-5678-4b39-811c-d468f3248dcf"
+   },
+   {
+    "uuid": "7b35380d-cad0-4e6b-a3bd-20fc3a65da36",
+    "title": "Anomalocaris canadensis",
+    "attribution": "Xodroont",
+    "contributor": "Giacinto De Vivo",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7b35380d-cad0-4e6b-a3bd-20fc3a65da36/vector.svg",
+    "shows": [
+     "Anomalocaris canadensis",
+     "Anomalocaris"
+    ],
+    "page": "https://www.phylopic.org/images/7b35380d-cad0-4e6b-a3bd-20fc3a65da36"
+   }
+  ]
+ },
+ "hallucigenia": {
+  "match": "Hallucigenia sparsa",
+  "images": [
+   {
+    "uuid": "d22339f4-2d2e-42ca-9bec-4c9dfdac2a23",
+    "title": "Hallucigenia sparsa",
+    "attribution": "Caleb M. Brown",
+    "contributor": "Caleb Brown",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/d22339f4-2d2e-42ca-9bec-4c9dfdac2a23/vector.svg",
+    "shows": [
+     "Hallucigenia sparsa",
+     "Hallucigenia",
+     "Hallucigeniidae"
+    ],
+    "page": "https://www.phylopic.org/images/d22339f4-2d2e-42ca-9bec-4c9dfdac2a23"
+   }
+  ]
+ },
+ "opabinia": {
+  "match": "Opabinia regalis",
+  "images": [
+   {
+    "uuid": "dfb89878-9fc7-4c76-9783-252f984bb5ad",
+    "title": "Opabinia regalis",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/dfb89878-9fc7-4c76-9783-252f984bb5ad/vector.svg",
+    "shows": [
+     "Opabinia regalis",
+     "Opabiniidae"
+    ],
+    "page": "https://www.phylopic.org/images/dfb89878-9fc7-4c76-9783-252f984bb5ad"
+   },
+   {
+    "uuid": "0cc80527-002b-4714-8549-5cc4591e0800",
+    "title": "Opabinia regalis",
+    "attribution": "Junnn11",
+    "contributor": "Diego Alexander Canque Sosa",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/0cc80527-002b-4714-8549-5cc4591e0800/vector.svg",
+    "shows": [
+     "Opabinia regalis"
+    ],
+    "page": "https://www.phylopic.org/images/0cc80527-002b-4714-8549-5cc4591e0800"
+   },
+   {
+    "uuid": "7ca46dd4-8263-4362-a0ad-761f420ebd64",
+    "title": "Opabinia regalis",
+    "attribution": "Nobu Tamura (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/7ca46dd4-8263-4362-a0ad-761f420ebd64/vector.svg",
+    "shows": [
+     "Opabinia regalis",
+     "Opabiniidae"
+    ],
+    "page": "https://www.phylopic.org/images/7ca46dd4-8263-4362-a0ad-761f420ebd64"
+   }
+  ]
+ },
+ "tardigrade": {
+  "match": "Hypsibioidea",
+  "images": [
+   {
+    "uuid": "c314c714-54e3-4f66-8079-e6248115b53e",
+    "title": "Hypsibius dujardini",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c314c714-54e3-4f66-8079-e6248115b53e/vector.svg",
+    "shows": [
+     "Hypsibius dujardini",
+     "Hypsibius",
+     "Hypsibiinae",
+     "Hypsibiidae",
+     "Hypsibioidea",
+     "Parachela"
+    ],
+    "page": "https://www.phylopic.org/images/c314c714-54e3-4f66-8079-e6248115b53e"
+   },
+   {
+    "uuid": "a9d22f46-16fd-47c4-85b4-96611a3a4660",
+    "title": "Beorn leggi",
+    "attribution": "Kenneth W. Cooper",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/a9d22f46-16fd-47c4-85b4-96611a3a4660/vector.svg",
+    "shows": [
+     "Beorn leggi",
+     "Hypsibiinae",
+     "Hypsibiidae",
+     "Hypsibioidea",
+     "Parachela",
+     "Eutardigrada",
+     "Tardigrada"
+    ],
+    "page": "https://www.phylopic.org/images/a9d22f46-16fd-47c4-85b4-96611a3a4660"
+   }
+  ]
+ },
+ "trilobite": {
+  "match": "Trilobita",
+  "images": [
+   {
+    "uuid": "02020aea-5c46-4f8f-8405-eb0cabe86596",
+    "title": "Holmia kjerulfi",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/02020aea-5c46-4f8f-8405-eb0cabe86596/vector.svg",
+    "shows": [
+     "Holmia kjerulfi",
+     "Holmia",
+     "Holmiidae",
+     "Judomioidea",
+     "Olenellina",
+     "Redlichiida"
+    ],
+    "page": "https://www.phylopic.org/images/02020aea-5c46-4f8f-8405-eb0cabe86596"
+   },
+   {
+    "uuid": "411847f0-d585-42ce-b4c9-682a3b57088f",
+    "title": "Olenellus thompsoni",
+    "attribution": "Charles Doolittle Walcott (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/411847f0-d585-42ce-b4c9-682a3b57088f/vector.svg",
+    "shows": [
+     "Olenellus thompsoni",
+     "Olenellus",
+     "Olenellinae",
+     "Olenellidae",
+     "Olenelloidea",
+     "Olenellina",
+     "Redlichiida"
+    ],
+    "page": "https://www.phylopic.org/images/411847f0-d585-42ce-b4c9-682a3b57088f"
+   },
+   {
+    "uuid": "3c497a41-4a2c-4165-a1f2-e1d4d898d77c",
+    "title": "Oryctocephalus",
+    "attribution": "Qohelet12",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/3c497a41-4a2c-4165-a1f2-e1d4d898d77c/vector.svg",
+    "shows": [
+     "Oryctocephalus",
+     "Oryctocephalinae",
+     "Oryctocephalidae"
+    ],
+    "page": "https://www.phylopic.org/images/3c497a41-4a2c-4165-a1f2-e1d4d898d77c"
+   }
+  ]
+ },
+ "eurypterus": {
+  "match": "Eurypterus remipes",
+  "images": [
+   {
+    "uuid": "f12f8da4-d704-4b3b-8bfe-1b706d62a26d",
+    "title": "Eurypterus remipes",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f12f8da4-d704-4b3b-8bfe-1b706d62a26d/vector.svg",
+    "shows": [
+     "Eurypterus remipes",
+     "Eurypterus",
+     "Eurypteroidea"
+    ],
+    "page": "https://www.phylopic.org/images/f12f8da4-d704-4b3b-8bfe-1b706d62a26d"
+   },
+   {
+    "uuid": "39609e8b-65bf-4379-8602-a0007cbceb46",
+    "title": "Eurypterus remipes",
+    "attribution": "Gareth Monger",
+    "contributor": "Gareth Monger",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/39609e8b-65bf-4379-8602-a0007cbceb46/vector.svg",
+    "shows": [
+     "Eurypterus remipes",
+     "Eurypterus",
+     "Eurypteroidea"
+    ],
+    "page": "https://www.phylopic.org/images/39609e8b-65bf-4379-8602-a0007cbceb46"
+   },
+   {
+    "uuid": "f021071a-bfff-4c7d-afb5-0fad9a8394a7",
+    "title": "Eurypterus remipes",
+    "attribution": "Gareth Monger",
+    "contributor": "Gareth Monger",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/f021071a-bfff-4c7d-afb5-0fad9a8394a7/vector.svg",
+    "shows": [
+     "Eurypterus remipes",
+     "Eurypterus",
+     "Eurypteroidea"
+    ],
+    "page": "https://www.phylopic.org/images/f021071a-bfff-4c7d-afb5-0fad9a8394a7"
+   }
+  ]
+ },
+ "horseshoe-crab": {
+  "match": "Limulus polyphemus",
+  "images": [
+   {
+    "uuid": "9a9a0cd0-2fb0-4ab7-b0bc-5984d11e5c13",
+    "title": "Limulus polyphemus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9a9a0cd0-2fb0-4ab7-b0bc-5984d11e5c13/vector.svg",
+    "shows": [
+     "Limulus polyphemus",
+     "Limulus",
+     "Limulinae",
+     "Limulidae"
+    ],
+    "page": "https://www.phylopic.org/images/9a9a0cd0-2fb0-4ab7-b0bc-5984d11e5c13"
+   },
+   {
+    "uuid": "b06eb62d-a964-40f6-903b-73debfe100d1",
+    "title": "Limulus polyphemus",
+    "attribution": "Noah Schlottman",
+    "contributor": "Noah Schlottman",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/b06eb62d-a964-40f6-903b-73debfe100d1/vector.svg",
+    "shows": [
+     "Limulus polyphemus",
+     "Limulus",
+     "Limulinae",
+     "Limulidae"
+    ],
+    "page": "https://www.phylopic.org/images/b06eb62d-a964-40f6-903b-73debfe100d1"
+   },
+   {
+    "uuid": "38c82deb-b187-4e85-a9f8-dba2794b42d0",
+    "title": "Limulus polyphemus",
+    "attribution": "Noah Schlottman",
+    "contributor": "Noah Schlottman",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0/vector.svg",
+    "shows": [
+     "Limulus polyphemus",
+     "Limulus",
+     "Limulinae",
+     "Limulidae"
+    ],
+    "page": "https://www.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0"
+   }
+  ]
+ },
+ "garden-spider": {
+  "match": "Araneus diadematus",
+  "images": [
+   {
+    "uuid": "2f7145fc-002c-40e8-9b35-16f95b05f0e3",
+    "title": "Araneus diadematus",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2f7145fc-002c-40e8-9b35-16f95b05f0e3/vector.svg",
+    "shows": [
+     "Araneus diadematus",
+     "Araneus",
+     "Araneidae",
+     "Araneoidea"
+    ],
+    "page": "https://www.phylopic.org/images/2f7145fc-002c-40e8-9b35-16f95b05f0e3"
+   },
+   {
+    "uuid": "f9039aa6-7bd5-41e1-a484-18975f720e31",
+    "title": "Araneus diadematus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f9039aa6-7bd5-41e1-a484-18975f720e31/vector.svg",
+    "shows": [
+     "Araneus diadematus",
+     "Araneus",
+     "Araneidae",
+     "Araneoidea"
+    ],
+    "page": "https://www.phylopic.org/images/f9039aa6-7bd5-41e1-a484-18975f720e31"
+   },
+   {
+    "uuid": "c8ca5adb-0b7d-4966-a5ca-efcca71b1542",
+    "title": "Araneus diadematus",
+    "attribution": "Birgit Lang",
+    "contributor": "Birgit Lang",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/c8ca5adb-0b7d-4966-a5ca-efcca71b1542/vector.svg",
+    "shows": [
+     "Araneus diadematus",
+     "Araneus",
+     "Araneidae",
+     "Araneoidea"
+    ],
+    "page": "https://www.phylopic.org/images/c8ca5adb-0b7d-4966-a5ca-efcca71b1542"
+   }
+  ]
+ },
+ "arthropleura": {
+  "match": "Arthropleura armata",
+  "images": [
+   {
+    "uuid": "7fd55470-802d-4a0a-9bdd-73e2f828c5a6",
+    "title": "Arthropleura armata",
+    "attribution": "Jun",
+    "contributor": "Jun",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/7fd55470-802d-4a0a-9bdd-73e2f828c5a6/vector.svg",
+    "shows": [
+     "Arthropleura armata",
+     "Arthropleura",
+     "Arthropleuridae"
+    ],
+    "page": "https://www.phylopic.org/images/7fd55470-802d-4a0a-9bdd-73e2f828c5a6"
+   }
+  ]
+ },
+ "lobster": {
+  "match": "Homarus americanus",
+  "images": [
+   {
+    "uuid": "5adf8508-fd49-42f6-b76b-48c1ab84d7a4",
+    "title": "Homarus americanus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5adf8508-fd49-42f6-b76b-48c1ab84d7a4/vector.svg",
+    "shows": [
+     "Homarus americanus",
+     "Homarus",
+     "Nephropinae"
+    ],
+    "page": "https://www.phylopic.org/images/5adf8508-fd49-42f6-b76b-48c1ab84d7a4"
+   },
+   {
+    "uuid": "4256e839-f525-47a2-8bb8-fd56f2623cc3",
+    "title": "Homarus americanus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4256e839-f525-47a2-8bb8-fd56f2623cc3/vector.svg",
+    "shows": [
+     "Homarus americanus"
+    ],
+    "page": "https://www.phylopic.org/images/4256e839-f525-47a2-8bb8-fd56f2623cc3"
+   },
+   {
+    "uuid": "46f3f90b-48ee-4d25-b751-e5070e37532e",
+    "title": "Homarus americanus",
+    "attribution": null,
+    "contributor": "Michaël Rabiller",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/46f3f90b-48ee-4d25-b751-e5070e37532e/vector.svg",
+    "shows": [
+     "Homarus americanus"
+    ],
+    "page": "https://www.phylopic.org/images/46f3f90b-48ee-4d25-b751-e5070e37532e"
+   }
+  ]
+ },
+ "meganeura": {
+  "match": "Meganeura",
+  "images": [
+   {
+    "uuid": "b7b2895c-f9c3-436a-8efa-d80b14fe0918",
+    "title": "Meganeura",
+    "attribution": null,
+    "contributor": "Joseba Iza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/vector.svg",
+    "shows": [
+     "Meganeura",
+     "Meganeurinae",
+     "Meganeuridae",
+     "Meganisoptera"
+    ],
+    "page": "https://www.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918"
+   }
+  ]
+ },
+ "honeybee": {
+  "match": "Apis mellifera",
+  "images": [
+   {
+    "uuid": "f551f54e-1e17-4b0e-985c-74d34a53cb63",
+    "title": "Apis mellifera",
+    "attribution": "Lubna Maherally",
+    "contributor": "Lubna Maherally",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f551f54e-1e17-4b0e-985c-74d34a53cb63/vector.svg",
+    "shows": [
+     "Apis mellifera",
+     "Apis",
+     "pan-Apis",
+     "corbiculate bees"
+    ],
+    "page": "https://www.phylopic.org/images/f551f54e-1e17-4b0e-985c-74d34a53cb63"
+   },
+   {
+    "uuid": "5fdc4327-2881-4664-9e42-f176d95568c9",
+    "title": "Apis mellifera",
+    "attribution": "Kamil S. Jaron",
+    "contributor": "Kamil S. Jaron",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5fdc4327-2881-4664-9e42-f176d95568c9/vector.svg",
+    "shows": [
+     "Apis mellifera",
+     "Apis",
+     "pan-Apis",
+     "corbiculate bees"
+    ],
+    "page": "https://www.phylopic.org/images/5fdc4327-2881-4664-9e42-f176d95568c9"
+   },
+   {
+    "uuid": "d98ca79d-443e-466b-b78e-c8a6f8ecfa40",
+    "title": "Apis mellifera",
+    "attribution": "Kamil S. Jaron",
+    "contributor": "Kamil S. Jaron",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d98ca79d-443e-466b-b78e-c8a6f8ecfa40/vector.svg",
+    "shows": [
+     "Apis mellifera",
+     "Apis",
+     "pan-Apis",
+     "corbiculate bees"
+    ],
+    "page": "https://www.phylopic.org/images/d98ca79d-443e-466b-b78e-c8a6f8ecfa40"
+   }
+  ]
+ },
+ "fruit-fly": {
+  "match": "Drosophila melanogaster",
+  "images": [
+   {
+    "uuid": "b5160ba3-ad86-4123-92a7-1c55122f4a6c",
+    "title": "Sophophora melanogaster",
+    "attribution": "Kamil S. Jaron",
+    "contributor": "Kamil S. Jaron",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b5160ba3-ad86-4123-92a7-1c55122f4a6c/vector.svg",
+    "shows": [
+     "Sophophora melanogaster",
+     "Sophophora melanogaster subgroup",
+     "Sophophora (melanogaster)",
+     "Old World Sophophora",
+     "Sophophora",
+     "Drosophiliti",
+     "Drosophilina",
+     "Drosophilini",
+     "Drosophilinae",
+     "Drosophilidae"
+    ],
+    "page": "https://www.phylopic.org/images/b5160ba3-ad86-4123-92a7-1c55122f4a6c"
+   },
+   {
+    "uuid": "ad12a5fb-11ef-41e8-abeb-32f5a933bf0f",
+    "title": "Sophophora melanogaster",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ad12a5fb-11ef-41e8-abeb-32f5a933bf0f/vector.svg",
+    "shows": [
+     "Sophophora melanogaster",
+     "Sophophora melanogaster subgroup",
+     "Sophophora (melanogaster)",
+     "Old World Sophophora",
+     "Sophophora",
+     "Drosophiliti",
+     "Drosophilina",
+     "Drosophilini",
+     "Drosophilinae",
+     "Drosophilidae"
+    ],
+    "page": "https://www.phylopic.org/images/ad12a5fb-11ef-41e8-abeb-32f5a933bf0f"
+   },
+   {
+    "uuid": "58eda733-f5dd-4a4d-8008-c85a333570b0",
+    "title": "Sophophora melanogaster",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/58eda733-f5dd-4a4d-8008-c85a333570b0/vector.svg",
+    "shows": [
+     "Sophophora melanogaster",
+     "Sophophora melanogaster subgroup",
+     "Sophophora (melanogaster)",
+     "Old World Sophophora",
+     "Sophophora",
+     "Drosophiliti",
+     "Drosophilina",
+     "Drosophilini",
+     "Drosophilinae",
+     "Drosophilidae"
+    ],
+    "page": "https://www.phylopic.org/images/58eda733-f5dd-4a4d-8008-c85a333570b0"
+   }
+  ]
+ },
+ "monarch": {
+  "match": "Danaus plexippus",
+  "images": [
+   {
+    "uuid": "e2cdafc4-2e97-45e3-8799-1a965fc24d85",
+    "title": "Danaus plexippus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e2cdafc4-2e97-45e3-8799-1a965fc24d85/vector.svg",
+    "shows": [
+     "Danaus plexippus"
+    ],
+    "page": "https://www.phylopic.org/images/e2cdafc4-2e97-45e3-8799-1a965fc24d85"
+   },
+   {
+    "uuid": "19d4f22f-3dd9-4d6e-a739-cb81cbea197c",
+    "title": "Danaus plexippus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/19d4f22f-3dd9-4d6e-a739-cb81cbea197c/vector.svg",
+    "shows": [
+     "Danaus plexippus",
+     "Danaus",
+     "Danaina",
+     "Danaini",
+     "Danainae"
+    ],
+    "page": "https://www.phylopic.org/images/19d4f22f-3dd9-4d6e-a739-cb81cbea197c"
+   },
+   {
+    "uuid": "68d37f0c-5a39-44bc-8163-a5fa75c95945",
+    "title": "Danaus plexippus",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/68d37f0c-5a39-44bc-8163-a5fa75c95945/vector.svg",
+    "shows": [
+     "Danaus plexippus"
+    ],
+    "page": "https://www.phylopic.org/images/68d37f0c-5a39-44bc-8163-a5fa75c95945"
+   }
+  ]
+ },
+ "ladybird": {
+  "match": "Coccinella",
+  "images": [
+   {
+    "uuid": "87b5e182-6fcf-40c7-af75-af41a04ca5fd",
+    "title": "Coccinella",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/87b5e182-6fcf-40c7-af75-af41a04ca5fd/vector.svg",
+    "shows": [
+     "Coccinella",
+     "Coccinellini",
+     "Coccinellinae",
+     "Coccinellidae"
+    ],
+    "page": "https://www.phylopic.org/images/87b5e182-6fcf-40c7-af75-af41a04ca5fd"
+   },
+   {
+    "uuid": "c44522ad-12c1-4830-94e7-1d7803563f0a",
+    "title": "Coccinella",
+    "attribution": null,
+    "contributor": "Jan V",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c44522ad-12c1-4830-94e7-1d7803563f0a/vector.svg",
+    "shows": [
+     "Coccinella",
+     "Coccinellini",
+     "Coccinellinae",
+     "Coccinellidae"
+    ],
+    "page": "https://www.phylopic.org/images/c44522ad-12c1-4830-94e7-1d7803563f0a"
+   },
+   {
+    "uuid": "984448b7-2ada-4e49-aaf1-3dcb7b056532",
+    "title": "Coccinella undecimpunctata",
+    "attribution": "Melissa Broussard",
+    "contributor": "Melissa Broussard",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/984448b7-2ada-4e49-aaf1-3dcb7b056532/vector.svg",
+    "shows": [
+     "Coccinella undecimpunctata",
+     "Coccinella (Coccinella)",
+     "Coccinella",
+     "Coccinellini",
+     "Coccinellinae",
+     "Coccinellidae"
+    ],
+    "page": "https://www.phylopic.org/images/984448b7-2ada-4e49-aaf1-3dcb7b056532"
+   }
+  ]
+ },
+ "ammonite": {
+  "match": "Ammonitida",
+  "images": [
+   {
+    "uuid": "74354cbf-4323-4135-ad94-3064a4b40a69",
+    "title": "Orionoides",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/74354cbf-4323-4135-ad94-3064a4b40a69/vector.svg",
+    "shows": [
+     "Orionoides",
+     "Perisphinctidae",
+     "Perisphinctoidea",
+     "Ammonitina"
+    ],
+    "page": "https://www.phylopic.org/images/74354cbf-4323-4135-ad94-3064a4b40a69"
+   },
+   {
+    "uuid": "ded95120-5357-4349-81ba-3b43b4298217",
+    "title": "Ammonitina",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ded95120-5357-4349-81ba-3b43b4298217/vector.svg",
+    "shows": [
+     "Ammonitina"
+    ],
+    "page": "https://www.phylopic.org/images/ded95120-5357-4349-81ba-3b43b4298217"
+   },
+   {
+    "uuid": "ec569d1e-e4bf-4285-a9dc-7877f587da41",
+    "title": "Ammonitina",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ec569d1e-e4bf-4285-a9dc-7877f587da41/vector.svg",
+    "shows": [
+     "Ammonitina"
+    ],
+    "page": "https://www.phylopic.org/images/ec569d1e-e4bf-4285-a9dc-7877f587da41"
+   }
+  ]
+ },
+ "belemnite": {
+  "match": "Coleoidea",
+  "images": [
+   {
+    "uuid": "d261e4fa-9b44-4aec-9a13-b3c93a421504",
+    "title": "Trachyteuthis hastiformis",
+    "attribution": "Dean Schnabel",
+    "contributor": "Dean Schnabel",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d261e4fa-9b44-4aec-9a13-b3c93a421504/vector.svg",
+    "shows": [
+     "Trachyteuthis hastiformis",
+     "Trachyteuthis",
+     "Octobrachia",
+     "Coleoidea"
+    ],
+    "page": "https://www.phylopic.org/images/d261e4fa-9b44-4aec-9a13-b3c93a421504"
+   },
+   {
+    "uuid": "200c9bb5-e028-4455-a5fd-bf9a0a585886",
+    "title": "Leptoteuthis gigas",
+    "attribution": "Dean Schnabel",
+    "contributor": "Dean Schnabel",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/200c9bb5-e028-4455-a5fd-bf9a0a585886/vector.svg",
+    "shows": [
+     "Leptoteuthis gigas",
+     "Loligosepiina",
+     "pan-Vampyroteuthis",
+     "Octobrachia"
+    ],
+    "page": "https://www.phylopic.org/images/200c9bb5-e028-4455-a5fd-bf9a0a585886"
+   },
+   {
+    "uuid": "2e11cbff-6287-4df5-8118-6a3ea055f936",
+    "title": "Euprymna scolopes",
+    "attribution": "Darrin Schultz",
+    "contributor": "Darrin Schultz",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2e11cbff-6287-4df5-8118-6a3ea055f936/vector.svg",
+    "shows": [
+     "Euprymna scolopes",
+     "Euprymna",
+     "Sepiolinae",
+     "Sepiolidae",
+     "Sepiolida",
+     "Decapodiformes"
+    ],
+    "page": "https://www.phylopic.org/images/2e11cbff-6287-4df5-8118-6a3ea055f936"
+   }
+  ]
+ },
+ "octopus": {
+  "match": "Octopus vulgaris",
+  "images": [
+   {
+    "uuid": "f400b519-3564-4183-b4bd-c3b922cc7c5e",
+    "title": "Octopus vulgaris",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f400b519-3564-4183-b4bd-c3b922cc7c5e/vector.svg",
+    "shows": [
+     "Octopus vulgaris",
+     "Octopus",
+     "Octopodinae"
+    ],
+    "page": "https://www.phylopic.org/images/f400b519-3564-4183-b4bd-c3b922cc7c5e"
+   }
+  ]
+ },
+ "nautilus": {
+  "match": "Nautilus pompilius",
+  "images": [
+   {
+    "uuid": "a5d0c0e8-c737-40c3-8f5d-dbca473e1c33",
+    "title": "Nautilus pompilius",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/a5d0c0e8-c737-40c3-8f5d-dbca473e1c33/vector.svg",
+    "shows": [
+     "Nautilus pompilius",
+     "Nautilus",
+     "Nautilidae"
+    ],
+    "page": "https://www.phylopic.org/images/a5d0c0e8-c737-40c3-8f5d-dbca473e1c33"
+   }
+  ]
+ },
+ "garden-snail": {
+  "match": "Helicidae",
+  "images": [
+   {
+    "uuid": "4ce5601f-cf94-4d21-b3a1-07bd58a811c2",
+    "title": "Helix pomatia",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4ce5601f-cf94-4d21-b3a1-07bd58a811c2/vector.svg",
+    "shows": [
+     "Helix pomatia",
+     "Helix",
+     "Helicinae",
+     "Helicidae",
+     "Helicoidea",
+     "Helicoidei",
+     "Helicina",
+     "Stylommatophora"
+    ],
+    "page": "https://www.phylopic.org/images/4ce5601f-cf94-4d21-b3a1-07bd58a811c2"
+   },
+   {
+    "uuid": "d8f236a7-e36b-4313-9162-8f2dead31a8a",
+    "title": "Helix pomatia",
+    "attribution": "Martin R. Smith, from photo by Jürgen Schoner",
+    "contributor": "Martin R Smith",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d8f236a7-e36b-4313-9162-8f2dead31a8a/vector.svg",
+    "shows": [
+     "Helix pomatia",
+     "Helix",
+     "Helicinae",
+     "Helicidae",
+     "Helicoidea",
+     "Helicoidei",
+     "Helicina",
+     "Stylommatophora"
+    ],
+    "page": "https://www.phylopic.org/images/d8f236a7-e36b-4313-9162-8f2dead31a8a"
+   },
+   {
+    "uuid": "6ee19bb9-2f22-4c45-89dc-48e82818da7f",
+    "title": "Helix aspersa",
+    "attribution": "Yan Wong from photo by Denes Emoke",
+    "contributor": "Yan Wong",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6ee19bb9-2f22-4c45-89dc-48e82818da7f/vector.svg",
+    "shows": [
+     "Helix aspersa",
+     "Helix",
+     "Helicinae",
+     "Helicidae",
+     "Helicoidea",
+     "Helicoidei",
+     "Helicina",
+     "Stylommatophora"
+    ],
+    "page": "https://www.phylopic.org/images/6ee19bb9-2f22-4c45-89dc-48e82818da7f"
+   }
+  ]
+ },
+ "oyster": {
+  "match": "Magallana gigas",
+  "images": [
+   {
+    "uuid": "d8877f55-4429-47f4-8163-064f98199815",
+    "title": "Magallana gigas",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d8877f55-4429-47f4-8163-064f98199815/vector.svg",
+    "shows": [
+     "Magallana gigas",
+     "Magallana",
+     "Crassostreinae",
+     "Ostreidae"
+    ],
+    "page": "https://www.phylopic.org/images/d8877f55-4429-47f4-8163-064f98199815"
+   }
+  ]
+ },
+ "earthworm": {
+  "match": "Lumbricus terrestris",
+  "images": [
+   {
+    "uuid": "f0d839a1-5a3e-42b2-828a-c5e536f0f7b7",
+    "title": "Lumbricus terrestris",
+    "attribution": null,
+    "contributor": "Carlo De Rito",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f0d839a1-5a3e-42b2-828a-c5e536f0f7b7/vector.svg",
+    "shows": [
+     "Lumbricus terrestris",
+     "Lumbricus (terrestris)",
+     "Lumbricus",
+     "Lumbricinae",
+     "Lumbricidae",
+     "Crassiclitellata",
+     "Lumbricina"
+    ],
+    "page": "https://www.phylopic.org/images/f0d839a1-5a3e-42b2-828a-c5e536f0f7b7"
+   }
+  ]
+ },
+ "lingula": {
+  "match": "Lingula anatina",
+  "images": [
+   {
+    "uuid": "d10b5c70-a467-4fec-a7cc-2b6a4eb05fd3",
+    "title": "Lingula anatina",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d10b5c70-a467-4fec-a7cc-2b6a4eb05fd3/vector.svg",
+    "shows": [
+     "Lingula anatina",
+     "Lingula",
+     "Lingulidae",
+     "Linguloidea",
+     "Lingulida",
+     "Lingulata",
+     "pan-Lingulida",
+     "Brachiopoda"
+    ],
+    "page": "https://www.phylopic.org/images/d10b5c70-a467-4fec-a7cc-2b6a4eb05fd3"
+   },
+   {
+    "uuid": "9df626b5-5d9f-4603-a378-779ffbfe45b6",
+    "title": "Lingula anatina",
+    "attribution": "Riccardo Percudani",
+    "contributor": "riccardo percudani",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9df626b5-5d9f-4603-a378-779ffbfe45b6/vector.svg",
+    "shows": [
+     "Lingula anatina",
+     "Lingula",
+     "Lingulidae",
+     "Linguloidea",
+     "Lingulida",
+     "Lingulata",
+     "pan-Lingulida",
+     "Brachiopoda"
+    ],
+    "page": "https://www.phylopic.org/images/9df626b5-5d9f-4603-a378-779ffbfe45b6"
+   }
+  ]
+ },
+ "mucrospirifer": {
+  "match": "Mucrospiriferidae",
+  "images": [
+   {
+    "uuid": "c5991eab-ed69-4874-80df-1547b15f6a79",
+    "title": "Mucrospiriferidae",
+    "attribution": "Matthew E. Clapham",
+    "contributor": "mclapham",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c5991eab-ed69-4874-80df-1547b15f6a79/vector.svg",
+    "shows": [
+     "Mucrospiriferidae",
+     "Delthyridoidea",
+     "Delthyridina",
+     "Spiriferida"
+    ],
+    "page": "https://www.phylopic.org/images/c5991eab-ed69-4874-80df-1547b15f6a79"
+   }
+  ]
+ },
+ "wiwaxia": {
+  "match": "Wiwaxia corrugata",
+  "images": [
+   {
+    "uuid": "69c07373-35d4-4592-8c65-d6b5f997f92e",
+    "title": "Wiwaxia corrugata",
+    "attribution": "Martin R. Smith",
+    "contributor": "Martin R Smith",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/69c07373-35d4-4592-8c65-d6b5f997f92e/vector.svg",
+    "shows": [
+     "Wiwaxia corrugata",
+     "Wiwaxia"
+    ],
+    "page": "https://www.phylopic.org/images/69c07373-35d4-4592-8c65-d6b5f997f92e"
+   }
+  ]
+ },
+ "sea-urchin": {
+  "match": "Strongylocentrotus purpuratus",
+  "images": [
+   {
+    "uuid": "a6125e0d-c627-40e3-9966-5ad288277545",
+    "title": "Strongylocentrotus purpuratus",
+    "attribution": "Christoph Schomburg and Kurtis Wothe",
+    "contributor": "MBARI and FathomVerse",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/a6125e0d-c627-40e3-9966-5ad288277545/vector.svg",
+    "shows": [
+     "Strongylocentrotus purpuratus",
+     "Strongylocentrotus",
+     "Strongylocentrotidae",
+     "Echinoida",
+     "Echinacea",
+     "Carinacea",
+     "Euechinoidea"
+    ],
+    "page": "https://www.phylopic.org/images/a6125e0d-c627-40e3-9966-5ad288277545"
+   },
+   {
+    "uuid": "de3e0cb3-8271-45c1-8bd5-77c6e74e438c",
+    "title": "Strongylocentrotus purpuratus",
+    "attribution": "Frank Förster (based on a picture by Jerry Kirkhart; modified by T. Michael Keesey)",
+    "contributor": "Frank Förster",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/de3e0cb3-8271-45c1-8bd5-77c6e74e438c/vector.svg",
+    "shows": [
+     "Strongylocentrotus purpuratus",
+     "Strongylocentrotus",
+     "Strongylocentrotidae",
+     "Echinoida",
+     "Echinacea",
+     "Carinacea",
+     "Euechinoidea"
+    ],
+    "page": "https://www.phylopic.org/images/de3e0cb3-8271-45c1-8bd5-77c6e74e438c"
+   }
+  ]
+ },
+ "starfish": {
+  "match": "Asterias rubens",
+  "images": [
+   {
+    "uuid": "a3dd3044-648c-4e45-93f0-21a156247132",
+    "title": "Asterias rubens",
+    "attribution": "Hans Hillewaert (photo) and T. Michael Keesey (vectorization)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/a3dd3044-648c-4e45-93f0-21a156247132/vector.svg",
+    "shows": [
+     "Asterias rubens",
+     "Asterias",
+     "Asteriidae",
+     "Asteriadina",
+     "Forcipulatida"
+    ],
+    "page": "https://www.phylopic.org/images/a3dd3044-648c-4e45-93f0-21a156247132"
+   }
+  ]
+ },
+ "graptolite": {
+  "match": "Graptoloidea",
+  "images": [
+   {
+    "uuid": "142da253-0fa5-4c9b-ad6b-5b00188364ec",
+    "title": "Rhabdinopora flabelliformis parabola",
+    "attribution": "DW Bapst (modified from Cooper et al., 1998)",
+    "contributor": "David Bapst",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/142da253-0fa5-4c9b-ad6b-5b00188364ec/vector.svg",
+    "shows": [
+     "Rhabdinopora flabelliformis parabola",
+     "Rhabdinopora flabelliformis",
+     "Rhabdinopora",
+     "Graptoloidea"
+    ],
+    "page": "https://www.phylopic.org/images/142da253-0fa5-4c9b-ad6b-5b00188364ec"
+   },
+   {
+    "uuid": "7bdce746-ffbe-480c-b7b2-fbc5372e3848",
+    "title": "Loganograptus logani",
+    "attribution": "DW Bapst (modified from Fortey and Bell, 1987)",
+    "contributor": "David Bapst",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/7bdce746-ffbe-480c-b7b2-fbc5372e3848/vector.svg",
+    "shows": [
+     "Loganograptus logani",
+     "Loganograptus",
+     "Dichograptidae"
+    ],
+    "page": "https://www.phylopic.org/images/7bdce746-ffbe-480c-b7b2-fbc5372e3848"
+   },
+   {
+    "uuid": "aaa32677-c77f-4443-82dc-2c43c01c6fe1",
+    "title": "Diplograptus pristis",
+    "attribution": "DW Bapst (Holotype, modified from Mitchell et al., 2009)",
+    "contributor": "David Bapst",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/aaa32677-c77f-4443-82dc-2c43c01c6fe1/vector.svg",
+    "shows": [
+     "Diplograptus pristis",
+     "Diplograptus",
+     "Diplograptidae",
+     "Diplograptoidea",
+     "Diplograptina",
+     "Axonophora"
+    ],
+    "page": "https://www.phylopic.org/images/aaa32677-c77f-4443-82dc-2c43c01c6fe1"
+   }
+  ]
+ },
+ "pikaia": {
+  "match": "Pikaia gracilens",
+  "images": [
+   {
+    "uuid": "9760035c-ad45-4eda-976c-ed34e4f592a0",
+    "title": "Pikaia gracilens",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9760035c-ad45-4eda-976c-ed34e4f592a0/vector.svg",
+    "shows": [
+     "Pikaia gracilens",
+     "Pikaioidea"
+    ],
+    "page": "https://www.phylopic.org/images/9760035c-ad45-4eda-976c-ed34e4f592a0"
+   },
+   {
+    "uuid": "7ac9ebfa-59bf-4d68-ada7-651ef6da38f0",
+    "title": "Pikaia gracilens",
+    "attribution": "Giovanni Mussini",
+    "contributor": "Diego Alexander Canque Sosa",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/7ac9ebfa-59bf-4d68-ada7-651ef6da38f0/vector.svg",
+    "shows": [
+     "Pikaia gracilens",
+     "Pikaioidea"
+    ],
+    "page": "https://www.phylopic.org/images/7ac9ebfa-59bf-4d68-ada7-651ef6da38f0"
+   },
+   {
+    "uuid": "01c15435-fd1a-44a8-9306-4bc2645c1f1b",
+    "title": "Pikaia gracilens",
+    "attribution": "Giovanni Mussini",
+    "contributor": "Diego Alexander Canque Sosa",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/01c15435-fd1a-44a8-9306-4bc2645c1f1b/vector.svg",
+    "shows": [
+     "Pikaia gracilens",
+     "Pikaioidea"
+    ],
+    "page": "https://www.phylopic.org/images/01c15435-fd1a-44a8-9306-4bc2645c1f1b"
+   }
+  ]
+ },
+ "sea-squirt": {
+  "match": "Ciona intestinalis",
+  "images": [
+   {
+    "uuid": "4693ff49-dc1f-4254-a036-e14623a953f3",
+    "title": "Ciona intestinalis",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/4693ff49-dc1f-4254-a036-e14623a953f3/vector.svg",
+    "shows": [
+     "Ciona intestinalis",
+     "Ciona",
+     "Cionidae",
+     "Phlebobranchia",
+     "Ascidiacea"
+    ],
+    "page": "https://www.phylopic.org/images/4693ff49-dc1f-4254-a036-e14623a953f3"
+   },
+   {
+    "uuid": "bf213a64-f487-46e6-92e4-f7f18b8e8e0b",
+    "title": "Ciona intestinalis",
+    "attribution": "Christoph Schomburg and Kurtis Wothe",
+    "contributor": "MBARI and FathomVerse",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/bf213a64-f487-46e6-92e4-f7f18b8e8e0b/vector.svg",
+    "shows": [
+     "Ciona intestinalis",
+     "Ciona",
+     "Cionidae",
+     "Phlebobranchia",
+     "Ascidiacea"
+    ],
+    "page": "https://www.phylopic.org/images/bf213a64-f487-46e6-92e4-f7f18b8e8e0b"
+   },
+   {
+    "uuid": "e48ba6be-fea3-46f7-a923-143afa4ff09f",
+    "title": "Ciona intestinalis",
+    "attribution": "Christoph Schomburg",
+    "contributor": "Christoph Schomburg",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e48ba6be-fea3-46f7-a923-143afa4ff09f/vector.svg",
+    "shows": [
+     "Ciona intestinalis",
+     "Ciona",
+     "Cionidae",
+     "Phlebobranchia",
+     "Ascidiacea"
+    ],
+    "page": "https://www.phylopic.org/images/e48ba6be-fea3-46f7-a923-143afa4ff09f"
+   }
+  ]
+ },
+ "lancelet": {
+  "match": "Branchiostoma lanceolatum",
+  "images": [
+   {
+    "uuid": "3f1f72fd-56d5-44bf-a098-58b83c21d50e",
+    "title": "Branchiostoma lanceolatum",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/3f1f72fd-56d5-44bf-a098-58b83c21d50e/vector.svg",
+    "shows": [
+     "Branchiostoma lanceolatum",
+     "Branchiostoma (Branchiostoma)"
+    ],
+    "page": "https://www.phylopic.org/images/3f1f72fd-56d5-44bf-a098-58b83c21d50e"
+   },
+   {
+    "uuid": "2e265034-1a52-4a5d-8b3c-2435079fa38b",
+    "title": "Branchiostoma lanceolatum",
+    "attribution": "Yan Wong from illustration by Jules Richard (1907)",
+    "contributor": "Yan Wong",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2e265034-1a52-4a5d-8b3c-2435079fa38b/vector.svg",
+    "shows": [
+     "Branchiostoma lanceolatum",
+     "Branchiostoma (Branchiostoma)"
+    ],
+    "page": "https://www.phylopic.org/images/2e265034-1a52-4a5d-8b3c-2435079fa38b"
+   },
+   {
+    "uuid": "719d7b41-cedc-4c97-9ffe-dd8809f85553",
+    "title": "Branchiostoma lanceolatum",
+    "attribution": "Mali'o Kodis, photograph by Hans Hillewaert",
+    "contributor": "Malio Kodis",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/719d7b41-cedc-4c97-9ffe-dd8809f85553/vector.svg",
+    "shows": [
+     "Branchiostoma lanceolatum",
+     "Branchiostoma (Branchiostoma)"
+    ],
+    "page": "https://www.phylopic.org/images/719d7b41-cedc-4c97-9ffe-dd8809f85553"
+   }
+  ]
+ },
+ "haikouichthys": {
+  "match": "Haikouichthys ercaicunensis",
+  "images": [
+   {
+    "uuid": "2cf72aa7-f948-48db-a1f7-514b6695053b",
+    "title": "Haikouichthys ercaicunensis",
+    "attribution": "Nobu Tamura",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/2cf72aa7-f948-48db-a1f7-514b6695053b/vector.svg",
+    "shows": [
+     "Haikouichthys ercaicunensis",
+     "Myllokunmingiidae",
+     "pan-Vertebrata"
+    ],
+    "page": "https://www.phylopic.org/images/2cf72aa7-f948-48db-a1f7-514b6695053b"
+   }
+  ]
+ },
+ "sea-lamprey": {
+  "match": "Petromyzon marinus",
+  "images": [
+   {
+    "uuid": "1e04eace-cee7-4fd1-ac33-bb34c5f24fb6",
+    "title": "Petromyzon marinus",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1e04eace-cee7-4fd1-ac33-bb34c5f24fb6/vector.svg",
+    "shows": [
+     "Petromyzon marinus",
+     "Petromyzon",
+     "Petromyzontinae",
+     "Petromyzontidae"
+    ],
+    "page": "https://www.phylopic.org/images/1e04eace-cee7-4fd1-ac33-bb34c5f24fb6"
+   },
+   {
+    "uuid": "7edafddd-1454-474c-a2ba-3c80046d640b",
+    "title": "Petromyzon marinus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7edafddd-1454-474c-a2ba-3c80046d640b/vector.svg",
+    "shows": [
+     "Petromyzon marinus",
+     "Petromyzon",
+     "Petromyzontinae",
+     "Petromyzontidae"
+    ],
+    "page": "https://www.phylopic.org/images/7edafddd-1454-474c-a2ba-3c80046d640b"
+   },
+   {
+    "uuid": "63953094-ac64-42c3-920e-53ee87ab188f",
+    "title": "Petromyzon marinus",
+    "attribution": "Christoph Schomburg",
+    "contributor": "Christoph Schomburg",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/63953094-ac64-42c3-920e-53ee87ab188f/vector.svg",
+    "shows": [
+     "Petromyzon marinus",
+     "Petromyzon",
+     "Petromyzontinae",
+     "Petromyzontidae"
+    ],
+    "page": "https://www.phylopic.org/images/63953094-ac64-42c3-920e-53ee87ab188f"
+   }
+  ]
+ },
+ "cephalaspis": {
+  "match": "Cephalaspis",
+  "images": [
+   {
+    "uuid": "1bdef5cc-59bf-4c6a-b4a4-49082f0a002b",
+    "title": "Cephalaspis",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1bdef5cc-59bf-4c6a-b4a4-49082f0a002b/vector.svg",
+    "shows": [
+     "Cephalaspis",
+     "Cornuata"
+    ],
+    "page": "https://www.phylopic.org/images/1bdef5cc-59bf-4c6a-b4a4-49082f0a002b"
+   },
+   {
+    "uuid": "43f75cdc-7e10-49d5-b98c-87a04972b814",
+    "title": "Cephalaspis",
+    "attribution": "Satoshi Kawasaki",
+    "contributor": "Tree of Life App",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/43f75cdc-7e10-49d5-b98c-87a04972b814/vector.svg",
+    "shows": [
+     "Cephalaspis",
+     "Cornuata"
+    ],
+    "page": "https://www.phylopic.org/images/43f75cdc-7e10-49d5-b98c-87a04972b814"
+   }
+  ]
+ },
+ "dunkleosteus": {
+  "match": "Dunkleosteus terrelli",
+  "images": [
+   {
+    "uuid": "8f6d98d3-5b72-4d82-bc27-dd9a39361a94",
+    "title": "Dunkleosteus terrelli",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/8f6d98d3-5b72-4d82-bc27-dd9a39361a94/vector.svg",
+    "shows": [
+     "Dunkleosteus terrelli"
+    ],
+    "page": "https://www.phylopic.org/images/8f6d98d3-5b72-4d82-bc27-dd9a39361a94"
+   },
+   {
+    "uuid": "eff1f7f6-78d4-4f30-aeb7-d83c2260dc17",
+    "title": "Dunkleosteus terrelli",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/eff1f7f6-78d4-4f30-aeb7-d83c2260dc17/vector.svg",
+    "shows": [
+     "Dunkleosteus terrelli"
+    ],
+    "page": "https://www.phylopic.org/images/eff1f7f6-78d4-4f30-aeb7-d83c2260dc17"
+   },
+   {
+    "uuid": "ac582db2-b8b7-45c1-a266-e33f0480addc",
+    "title": "Dunkleosteus terrelli",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ac582db2-b8b7-45c1-a266-e33f0480addc/vector.svg",
+    "shows": [
+     "Dunkleosteus terrelli"
+    ],
+    "page": "https://www.phylopic.org/images/ac582db2-b8b7-45c1-a266-e33f0480addc"
+   }
+  ]
+ },
+ "great-white": {
+  "match": "Carcharodon carcharias",
+  "images": [
+   {
+    "uuid": "00f208a3-887d-4ae8-838c-2124f53b9fc1",
+    "title": "Carcharodon carcharias",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/00f208a3-887d-4ae8-838c-2124f53b9fc1/vector.svg",
+    "shows": [
+     "Carcharodon carcharias",
+     "Carcharodon"
+    ],
+    "page": "https://www.phylopic.org/images/00f208a3-887d-4ae8-838c-2124f53b9fc1"
+   },
+   {
+    "uuid": "36d54b94-35a6-4a66-a41e-b8f28534e70c",
+    "title": "Carcharodon carcharias",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/36d54b94-35a6-4a66-a41e-b8f28534e70c/vector.svg",
+    "shows": [
+     "Carcharodon carcharias",
+     "Carcharodon"
+    ],
+    "page": "https://www.phylopic.org/images/36d54b94-35a6-4a66-a41e-b8f28534e70c"
+   },
+   {
+    "uuid": "545d45f0-0dd1-4cfd-aad6-2b835223ea0d",
+    "title": "Carcharodon carcharias",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/545d45f0-0dd1-4cfd-aad6-2b835223ea0d/vector.svg",
+    "shows": [
+     "Carcharodon carcharias",
+     "Carcharodon"
+    ],
+    "page": "https://www.phylopic.org/images/545d45f0-0dd1-4cfd-aad6-2b835223ea0d"
+   }
+  ]
+ },
+ "megalodon": {
+  "match": "Otodus megalodon",
+  "images": [
+   {
+    "uuid": "ce4f235f-7a3a-4f7b-b424-2a8792a82c76",
+    "title": "Otodus megalodon",
+    "attribution": null,
+    "contributor": "Vincent BACHA",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/ce4f235f-7a3a-4f7b-b424-2a8792a82c76/vector.svg",
+    "shows": [
+     "Otodus megalodon",
+     "Otodus (Megaselachus)"
+    ],
+    "page": "https://www.phylopic.org/images/ce4f235f-7a3a-4f7b-b424-2a8792a82c76"
+   },
+   {
+    "uuid": "b2f17b89-0733-4068-8e0b-e20f46a85acf",
+    "title": "Otodus megalodon",
+    "attribution": "Aaron O'Dea",
+    "contributor": "Aaron O'Dea",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/b2f17b89-0733-4068-8e0b-e20f46a85acf/vector.svg",
+    "shows": [
+     "Otodus megalodon"
+    ],
+    "page": "https://www.phylopic.org/images/b2f17b89-0733-4068-8e0b-e20f46a85acf"
+   },
+   {
+    "uuid": "1dec101e-6fee-486b-abde-2a1556c18eb9",
+    "title": "Otodus megalodon",
+    "attribution": "Aaron O'Dea",
+    "contributor": "Aaron O'Dea",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/1dec101e-6fee-486b-abde-2a1556c18eb9/vector.svg",
+    "shows": [
+     "Otodus megalodon"
+    ],
+    "page": "https://www.phylopic.org/images/1dec101e-6fee-486b-abde-2a1556c18eb9"
+   }
+  ]
+ },
+ "zebrafish": {
+  "match": "Danio rerio",
+  "images": [
+   {
+    "uuid": "b0f8ea05-2d6b-4f48-a96b-c7501284265c",
+    "title": "Danio rerio",
+    "attribution": "Caleb M. Gordon",
+    "contributor": "Caleb M. Gordon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b0f8ea05-2d6b-4f48-a96b-c7501284265c/vector.svg",
+    "shows": [
+     "Danio rerio"
+    ],
+    "page": "https://www.phylopic.org/images/b0f8ea05-2d6b-4f48-a96b-c7501284265c"
+   },
+   {
+    "uuid": "d9b83d22-38a5-4af2-8a28-ddabbc42e0ef",
+    "title": "Danio rerio",
+    "attribution": "Caleb M. Gordon",
+    "contributor": "Caleb M. Gordon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/d9b83d22-38a5-4af2-8a28-ddabbc42e0ef/vector.svg",
+    "shows": [
+     "Danio rerio"
+    ],
+    "page": "https://www.phylopic.org/images/d9b83d22-38a5-4af2-8a28-ddabbc42e0ef"
+   },
+   {
+    "uuid": "ea0fa24d-fe7e-499b-8f0f-bebc85ca10d0",
+    "title": "Danio rerio",
+    "attribution": "Caleb M. Gordon",
+    "contributor": "Caleb M. Gordon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ea0fa24d-fe7e-499b-8f0f-bebc85ca10d0/vector.svg",
+    "shows": [
+     "Danio rerio"
+    ],
+    "page": "https://www.phylopic.org/images/ea0fa24d-fe7e-499b-8f0f-bebc85ca10d0"
+   }
+  ]
+ },
+ "seahorse": {
+  "match": "Hippocampus hippocampus",
+  "images": [
+   {
+    "uuid": "47badac3-c4be-407c-93f7-e7218f81321a",
+    "title": "Hippocampus hippocampus",
+    "attribution": "Matthew Speight",
+    "contributor": "Matthew Speight",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/47badac3-c4be-407c-93f7-e7218f81321a/vector.svg",
+    "shows": [
+     "Hippocampus hippocampus",
+     "Hippocampus"
+    ],
+    "page": "https://www.phylopic.org/images/47badac3-c4be-407c-93f7-e7218f81321a"
+   }
+  ]
+ },
+ "coelacanth": {
+  "match": "Latimeria chalumnae",
+  "images": [
+   {
+    "uuid": "9785c4ca-e881-4e42-b359-212dd9c38aee",
+    "title": "Latimeria chalumnae",
+    "attribution": null,
+    "contributor": "Danny Anduza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9785c4ca-e881-4e42-b359-212dd9c38aee/vector.svg",
+    "shows": [
+     "Latimeria chalumnae",
+     "Latimeria"
+    ],
+    "page": "https://www.phylopic.org/images/9785c4ca-e881-4e42-b359-212dd9c38aee"
+   },
+   {
+    "uuid": "c90bfded-c367-4dde-af82-cc285cbcb426",
+    "title": "Latimeria chalumnae",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c90bfded-c367-4dde-af82-cc285cbcb426/vector.svg",
+    "shows": [
+     "Latimeria chalumnae",
+     "Latimeria"
+    ],
+    "page": "https://www.phylopic.org/images/c90bfded-c367-4dde-af82-cc285cbcb426"
+   },
+   {
+    "uuid": "12c38a8a-6d68-4af3-ada3-05cafdfc25c2",
+    "title": "Latimeria chalumnae",
+    "attribution": "Chuanixn Yu",
+    "contributor": "Chuanxin Yu",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/12c38a8a-6d68-4af3-ada3-05cafdfc25c2/vector.svg",
+    "shows": [
+     "Latimeria chalumnae",
+     "Latimeria"
+    ],
+    "page": "https://www.phylopic.org/images/12c38a8a-6d68-4af3-ada3-05cafdfc25c2"
+   }
+  ]
+ },
+ "lungfish": {
+  "match": "Neoceratodus forsteri",
+  "images": [
+   {
+    "uuid": "3bfadee3-c4c5-408e-a1b8-e09bec80bc7f",
+    "title": "Neoceratodus forsteri",
+    "attribution": "Roberto Díaz Sibaja",
+    "contributor": "Roberto Diaz Sibaja",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/3bfadee3-c4c5-408e-a1b8-e09bec80bc7f/vector.svg",
+    "shows": [
+     "Neoceratodus forsteri",
+     "Neoceratodus",
+     "Neoceratodontidae",
+     "Dipnoi"
+    ],
+    "page": "https://www.phylopic.org/images/3bfadee3-c4c5-408e-a1b8-e09bec80bc7f"
+   }
+  ]
+ },
+ "eusthenopteron": {
+  "match": "Eusthenopteron foordi",
+  "images": [
+   {
+    "uuid": "c81d7d12-7b4f-4ddd-bbb9-11dc0d856792",
+    "title": "Eusthenopteron foordi",
+    "attribution": "Steven Coombs (vectorized by T. Michael Keesey)",
+    "contributor": "Steven Coombs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/c81d7d12-7b4f-4ddd-bbb9-11dc0d856792/vector.svg",
+    "shows": [
+     "Eusthenopteron foordi",
+     "Eusthenopteron",
+     "Tristichopteriformes"
+    ],
+    "page": "https://www.phylopic.org/images/c81d7d12-7b4f-4ddd-bbb9-11dc0d856792"
+   }
+  ]
+ },
+ "tiktaalik": {
+  "match": "Tiktaalik roseae",
+  "images": [
+   {
+    "uuid": "10a9bdee-2c86-4f13-a8ae-5ff92dbed2a9",
+    "title": "Tiktaalik roseae",
+    "attribution": null,
+    "contributor": "Tetsuo Kon, MD, PhD",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/10a9bdee-2c86-4f13-a8ae-5ff92dbed2a9/vector.svg",
+    "shows": [
+     "Tiktaalik roseae",
+     "Elpistostegalia"
+    ],
+    "page": "https://www.phylopic.org/images/10a9bdee-2c86-4f13-a8ae-5ff92dbed2a9"
+   },
+   {
+    "uuid": "69a2c852-0bd4-4086-b8c8-8d5d0bcdb916",
+    "title": "Tiktaalik roseae",
+    "attribution": "Dave Souza (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/69a2c852-0bd4-4086-b8c8-8d5d0bcdb916/vector.svg",
+    "shows": [
+     "Tiktaalik roseae",
+     "Elpistostegalia"
+    ],
+    "page": "https://www.phylopic.org/images/69a2c852-0bd4-4086-b8c8-8d5d0bcdb916"
+   },
+   {
+    "uuid": "62224fa6-df99-40bd-834e-6f84106bece0",
+    "title": "Tiktaalik roseae",
+    "attribution": "Obsidian Soul (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/62224fa6-df99-40bd-834e-6f84106bece0/vector.svg",
+    "shows": [
+     "Tiktaalik roseae",
+     "Elpistostegalia"
+    ],
+    "page": "https://www.phylopic.org/images/62224fa6-df99-40bd-834e-6f84106bece0"
+   }
+  ]
+ },
+ "acanthostega": {
+  "match": "Acanthostega gunnari",
+  "images": [
+   {
+    "uuid": "0a49db72-0896-4c5a-8c90-5ae6b434ff44",
+    "title": "Acanthostega gunnari",
+    "attribution": null,
+    "contributor": "Tetsuo Kon, MD, PhD",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0a49db72-0896-4c5a-8c90-5ae6b434ff44/vector.svg",
+    "shows": [
+     "Acanthostega gunnari",
+     "Labyrinthodontia"
+    ],
+    "page": "https://www.phylopic.org/images/0a49db72-0896-4c5a-8c90-5ae6b434ff44"
+   },
+   {
+    "uuid": "1385fa01-2360-4643-901c-cf29ec9ed884",
+    "title": "Acanthostega gunnari",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1385fa01-2360-4643-901c-cf29ec9ed884/vector.svg",
+    "shows": [
+     "Acanthostega gunnari",
+     "Labyrinthodontia"
+    ],
+    "page": "https://www.phylopic.org/images/1385fa01-2360-4643-901c-cf29ec9ed884"
+   },
+   {
+    "uuid": "2f0ae366-02ca-4cf9-b697-c504699e69e1",
+    "title": "Acanthostega gunnari",
+    "attribution": "SeismicShrimp",
+    "contributor": "Ben Otoo",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/2f0ae366-02ca-4cf9-b697-c504699e69e1/vector.svg",
+    "shows": [
+     "Acanthostega gunnari",
+     "Labyrinthodontia"
+    ],
+    "page": "https://www.phylopic.org/images/2f0ae366-02ca-4cf9-b697-c504699e69e1"
+   }
+  ]
+ },
+ "ichthyostega": {
+  "match": "Ichthyostega stensioei",
+  "images": [
+   {
+    "uuid": "d04365f2-a520-462f-a3c5-b5a210aba23f",
+    "title": "Ichthyostega stensioei",
+    "attribution": "SeismicShrimp",
+    "contributor": "Ben Otoo",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/d04365f2-a520-462f-a3c5-b5a210aba23f/vector.svg",
+    "shows": [
+     "Ichthyostega stensioei",
+     "Ichthyostega"
+    ],
+    "page": "https://www.phylopic.org/images/d04365f2-a520-462f-a3c5-b5a210aba23f"
+   }
+  ]
+ },
+ "eryops": {
+  "match": "Eryops megacephalus",
+  "images": [
+   {
+    "uuid": "cc47c5a8-70ae-4b65-93ab-24a29e72805e",
+    "title": "Eryops megacephalus",
+    "attribution": "Dmitry Bogdanov",
+    "contributor": "Ben Otoo",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/cc47c5a8-70ae-4b65-93ab-24a29e72805e/vector.svg",
+    "shows": [
+     "Eryops megacephalus",
+     "Eryops"
+    ],
+    "page": "https://www.phylopic.org/images/cc47c5a8-70ae-4b65-93ab-24a29e72805e"
+   },
+   {
+    "uuid": "6c49ad2e-8d4d-4afa-8392-67074ea0a57c",
+    "title": "Eryops megacephalus",
+    "attribution": "Dmitry Bogdanov (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/6c49ad2e-8d4d-4afa-8392-67074ea0a57c/vector.svg",
+    "shows": [
+     "Eryops megacephalus",
+     "Eryops"
+    ],
+    "page": "https://www.phylopic.org/images/6c49ad2e-8d4d-4afa-8392-67074ea0a57c"
+   }
+  ]
+ },
+ "axolotl": {
+  "match": "Ambystoma mexicanum",
+  "images": [
+   {
+    "uuid": "99c89d19-488d-496a-9fb9-cf4f76da7297",
+    "title": "Ambystoma mexicanum",
+    "attribution": "Chuanixn Yu",
+    "contributor": "Chuanxin Yu",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/99c89d19-488d-496a-9fb9-cf4f76da7297/vector.svg",
+    "shows": [
+     "Ambystoma mexicanum"
+    ],
+    "page": "https://www.phylopic.org/images/99c89d19-488d-496a-9fb9-cf4f76da7297"
+   },
+   {
+    "uuid": "575eaa51-6c9b-4d36-9881-b8463c68ebbc",
+    "title": "Ambystoma mexicanum",
+    "attribution": "Jake Warner",
+    "contributor": "Jake Warner",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/575eaa51-6c9b-4d36-9881-b8463c68ebbc/vector.svg",
+    "shows": [
+     "Ambystoma mexicanum"
+    ],
+    "page": "https://www.phylopic.org/images/575eaa51-6c9b-4d36-9881-b8463c68ebbc"
+   }
+  ]
+ },
+ "common-frog": {
+  "match": "Rana temporaria",
+  "images": [
+   {
+    "uuid": "e73c5c1c-7727-4687-bf0b-3957343edfc3",
+    "title": "Rana temporaria",
+    "attribution": "Beth Reinke",
+    "contributor": "Beth Reinke",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e73c5c1c-7727-4687-bf0b-3957343edfc3/vector.svg",
+    "shows": [
+     "Rana temporaria",
+     "Rana",
+     "Ranina",
+     "Ranini",
+     "Raninae",
+     "Ranidae"
+    ],
+    "page": "https://www.phylopic.org/images/e73c5c1c-7727-4687-bf0b-3957343edfc3"
+   },
+   {
+    "uuid": "b14f5941-85a7-4d9a-bd6b-81e4f40402bf",
+    "title": "Rana temporaria",
+    "attribution": "Luca Leicht",
+    "contributor": "Luca Leicht",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/b14f5941-85a7-4d9a-bd6b-81e4f40402bf/vector.svg",
+    "shows": [
+     "Rana temporaria",
+     "Rana"
+    ],
+    "page": "https://www.phylopic.org/images/b14f5941-85a7-4d9a-bd6b-81e4f40402bf"
+   },
+   {
+    "uuid": "97b84671-8359-465b-8f15-a8877528dcf7",
+    "title": "Rana temporaria",
+    "attribution": "Luca Leicht",
+    "contributor": "Luca Leicht",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/97b84671-8359-465b-8f15-a8877528dcf7/vector.svg",
+    "shows": [
+     "Rana temporaria",
+     "Rana"
+    ],
+    "page": "https://www.phylopic.org/images/97b84671-8359-465b-8f15-a8877528dcf7"
+   }
+  ]
+ },
+ "ichthyosaurus": {
+  "match": "Ichthyosaurus communis",
+  "images": [
+   {
+    "uuid": "dd45c347-d7ff-4860-80a3-a4e00d4a8dc4",
+    "title": "Ichthyosaurus communis",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/dd45c347-d7ff-4860-80a3-a4e00d4a8dc4/vector.svg",
+    "shows": [
+     "Ichthyosaurus communis",
+     "Ichthyosaurus",
+     "Thunnosauria"
+    ],
+    "page": "https://www.phylopic.org/images/dd45c347-d7ff-4860-80a3-a4e00d4a8dc4"
+   },
+   {
+    "uuid": "447bec69-acdf-473c-8df7-4f2f79040bd0",
+    "title": "Ichthyosaurus communis",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/447bec69-acdf-473c-8df7-4f2f79040bd0/vector.svg",
+    "shows": [
+     "Ichthyosaurus communis",
+     "Ichthyosaurus",
+     "Thunnosauria"
+    ],
+    "page": "https://www.phylopic.org/images/447bec69-acdf-473c-8df7-4f2f79040bd0"
+   },
+   {
+    "uuid": "b213d888-6a54-4518-a5d5-1d6f07261e91",
+    "title": "Ichthyosaurus communis",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b213d888-6a54-4518-a5d5-1d6f07261e91/vector.svg",
+    "shows": [
+     "Ichthyosaurus communis",
+     "Ichthyosaurus",
+     "Thunnosauria"
+    ],
+    "page": "https://www.phylopic.org/images/b213d888-6a54-4518-a5d5-1d6f07261e91"
+   }
+  ]
+ },
+ "plesiosaurus": {
+  "match": "Plesiosaurus dolichodeirus",
+  "images": [
+   {
+    "uuid": "455695a6-3d47-46e6-88e1-70b36eef7859",
+    "title": "Plesiosaurus dolichodeirus",
+    "attribution": "Adam Stuart Smith (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/455695a6-3d47-46e6-88e1-70b36eef7859/vector.svg",
+    "shows": [
+     "Plesiosaurus dolichodeirus",
+     "Plesiosaurus",
+     "Plesiosauroidea"
+    ],
+    "page": "https://www.phylopic.org/images/455695a6-3d47-46e6-88e1-70b36eef7859"
+   }
+  ]
+ },
+ "mosasaurus": {
+  "match": "Mosasauridae",
+  "images": [
+   {
+    "uuid": "7cebc9af-3379-4c7a-9276-d23c67b50984",
+    "title": "Mosasauridae",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7cebc9af-3379-4c7a-9276-d23c67b50984/vector.svg",
+    "shows": [
+     "Mosasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/7cebc9af-3379-4c7a-9276-d23c67b50984"
+   },
+   {
+    "uuid": "5d6d9f55-3d55-4f9b-ad95-e07bad213d1e",
+    "title": "Halisaurus arambourgi",
+    "attribution": "Dmitry Bogdanov (original drawing)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/5d6d9f55-3d55-4f9b-ad95-e07bad213d1e/vector.svg",
+    "shows": [
+     "Halisaurus arambourgi",
+     "Halisaurus",
+     "Halisaurini",
+     "Halisaurinae",
+     "Mosasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/5d6d9f55-3d55-4f9b-ad95-e07bad213d1e"
+   },
+   {
+    "uuid": "3e73bbac-998a-4fbc-b00c-41f3e1c0f705",
+    "title": "Pannoniasaurus inexpectatus",
+    "attribution": "László Makádi, Michael W. Caldwell, and Attila Ősi",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/3e73bbac-998a-4fbc-b00c-41f3e1c0f705/vector.svg",
+    "shows": [
+     "Pannoniasaurus inexpectatus",
+     "Pannoniasaurus",
+     "Tethysaurinae",
+     "Mosasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/3e73bbac-998a-4fbc-b00c-41f3e1c0f705"
+   }
+  ]
+ },
+ "pteranodon": {
+  "match": "Pteranodon longiceps",
+  "images": [
+   {
+    "uuid": "0b4b95c2-615a-45df-adaa-a63fbd039eb2",
+    "title": "Pteranodon longiceps",
+    "attribution": null,
+    "contributor": "Dan Niel",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0b4b95c2-615a-45df-adaa-a63fbd039eb2/vector.svg",
+    "shows": [
+     "Pteranodon longiceps"
+    ],
+    "page": "https://www.phylopic.org/images/0b4b95c2-615a-45df-adaa-a63fbd039eb2"
+   },
+   {
+    "uuid": "0433aae5-9d7b-4a19-9de3-767c38ed9412",
+    "title": "Pteranodon longiceps",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0433aae5-9d7b-4a19-9de3-767c38ed9412/vector.svg",
+    "shows": [
+     "Pteranodon longiceps",
+     "Pteranodon"
+    ],
+    "page": "https://www.phylopic.org/images/0433aae5-9d7b-4a19-9de3-767c38ed9412"
+   },
+   {
+    "uuid": "5660912b-e734-45ba-be0d-4b196026bd87",
+    "title": "Pteranodon longiceps",
+    "attribution": "Matt Dempsey",
+    "contributor": "Matthew Dempsey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/5660912b-e734-45ba-be0d-4b196026bd87/vector.svg",
+    "shows": [
+     "Pteranodon longiceps"
+    ],
+    "page": "https://www.phylopic.org/images/5660912b-e734-45ba-be0d-4b196026bd87"
+   }
+  ]
+ },
+ "tuatara": {
+  "match": "Sphenodon punctatus",
+  "images": [
+   {
+    "uuid": "9f520fca-0497-40f6-9bc3-6fc03cd47e57",
+    "title": "Sphenodon punctatus",
+    "attribution": "Beth Reinke",
+    "contributor": "Beth Reinke",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9f520fca-0497-40f6-9bc3-6fc03cd47e57/vector.svg",
+    "shows": [
+     "Sphenodon punctatus",
+     "Sphenodon",
+     "Sphenodontinae"
+    ],
+    "page": "https://www.phylopic.org/images/9f520fca-0497-40f6-9bc3-6fc03cd47e57"
+   },
+   {
+    "uuid": "f2a5ae73-c899-4e47-b0ad-b6eac3a99350",
+    "title": "Sphenodon punctatus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f2a5ae73-c899-4e47-b0ad-b6eac3a99350/vector.svg",
+    "shows": [
+     "Sphenodon punctatus",
+     "Sphenodon",
+     "Sphenodontinae"
+    ],
+    "page": "https://www.phylopic.org/images/f2a5ae73-c899-4e47-b0ad-b6eac3a99350"
+   },
+   {
+    "uuid": "bb16d7af-7d0b-43db-b44e-22a1a564bf49",
+    "title": "Sphenodon punctatus",
+    "attribution": "Benchill",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/bb16d7af-7d0b-43db-b44e-22a1a564bf49/vector.svg",
+    "shows": [
+     "Sphenodon punctatus",
+     "Sphenodon",
+     "Sphenodontinae"
+    ],
+    "page": "https://www.phylopic.org/images/bb16d7af-7d0b-43db-b44e-22a1a564bf49"
+   }
+  ]
+ },
+ "komodo-dragon": {
+  "match": "Varanus komodoensis",
+  "images": [
+   {
+    "uuid": "ce6a78bc-3ef1-4d60-ab40-113eb84c7802",
+    "title": "Varanus komodoensis",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ce6a78bc-3ef1-4d60-ab40-113eb84c7802/vector.svg",
+    "shows": [
+     "Varanus komodoensis",
+     "Varanus (varius)",
+     "Varanus (Varanus)",
+     "Indo-Australian monitor lizards",
+     "Asian/Oceanian monitor lizards",
+     "Varanus"
+    ],
+    "page": "https://www.phylopic.org/images/ce6a78bc-3ef1-4d60-ab40-113eb84c7802"
+   }
+  ]
+ },
+ "green-turtle": {
+  "match": "Chelonia mydas",
+  "images": [
+   {
+    "uuid": "6cebfd77-1ad5-449f-8440-c6f9f18f41d8",
+    "title": "Chelonia mydas",
+    "attribution": null,
+    "contributor": "Danny Anduza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6cebfd77-1ad5-449f-8440-c6f9f18f41d8/vector.svg",
+    "shows": [
+     "Chelonia mydas",
+     "Chelonia",
+     "Cheloniinae",
+     "Cheloniidae"
+    ],
+    "page": "https://www.phylopic.org/images/6cebfd77-1ad5-449f-8440-c6f9f18f41d8"
+   },
+   {
+    "uuid": "b76ae98d-894d-4490-a587-edf66650bc25",
+    "title": "Chelonia mydas",
+    "attribution": null,
+    "contributor": "Danny Anduza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b76ae98d-894d-4490-a587-edf66650bc25/vector.svg",
+    "shows": [
+     "Chelonia mydas",
+     "Chelonia",
+     "Cheloniinae",
+     "Cheloniidae"
+    ],
+    "page": "https://www.phylopic.org/images/b76ae98d-894d-4490-a587-edf66650bc25"
+   },
+   {
+    "uuid": "09e1c81c-459f-4b44-b475-546380fa1998",
+    "title": "Chelonia mydas",
+    "attribution": "Edwin Price",
+    "contributor": "Edwin Price",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/09e1c81c-459f-4b44-b475-546380fa1998/vector.svg",
+    "shows": [
+     "Chelonia mydas",
+     "Chelonia",
+     "Cheloniinae",
+     "Cheloniidae"
+    ],
+    "page": "https://www.phylopic.org/images/09e1c81c-459f-4b44-b475-546380fa1998"
+   }
+  ]
+ },
+ "nile-crocodile": {
+  "match": "Crocodylus niloticus",
+  "images": [
+   {
+    "uuid": "b43ea475-18b3-44d5-8ab9-7a08266e6d62",
+    "title": "Crocodylus niloticus",
+    "attribution": "Ananth Srinivas",
+    "contributor": "Ananth Srinivas",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b43ea475-18b3-44d5-8ab9-7a08266e6d62/vector.svg",
+    "shows": [
+     "Crocodylus niloticus"
+    ],
+    "page": "https://www.phylopic.org/images/b43ea475-18b3-44d5-8ab9-7a08266e6d62"
+   },
+   {
+    "uuid": "2fa0c118-f96c-407e-91eb-522065829f14",
+    "title": "Crocodylus niloticus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2fa0c118-f96c-407e-91eb-522065829f14/vector.svg",
+    "shows": [
+     "Crocodylus niloticus"
+    ],
+    "page": "https://www.phylopic.org/images/2fa0c118-f96c-407e-91eb-522065829f14"
+   },
+   {
+    "uuid": "1746c09a-b19d-4c86-bd05-184868caacbe",
+    "title": "Crocodylus niloticus",
+    "attribution": "Photograph by Caleb M. Gordon of YPM.HERR.008198, a fluid-preserved C. niloticus juvenile specimen at the Yale Peabody Museum.",
+    "contributor": "Caleb M. Gordon",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/1746c09a-b19d-4c86-bd05-184868caacbe/vector.svg",
+    "shows": [
+     "Crocodylus niloticus"
+    ],
+    "page": "https://www.phylopic.org/images/1746c09a-b19d-4c86-bd05-184868caacbe"
+   }
+  ]
+ },
+ "herrerasaurus": {
+  "match": "Herrerasaurus ischigualastensis",
+  "images": [
+   {
+    "uuid": "3d1b4e68-f523-47c2-8945-c701a5e5d40f",
+    "title": "Herrerasaurus ischigualastensis",
+    "attribution": "Tasman Dixon",
+    "contributor": "Rhiannon Dixon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/3d1b4e68-f523-47c2-8945-c701a5e5d40f/vector.svg",
+    "shows": [
+     "Herrerasaurus ischigualastensis",
+     "Herrerasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/3d1b4e68-f523-47c2-8945-c701a5e5d40f"
+   },
+   {
+    "uuid": "02991935-372f-47ee-9236-53b5aa300418",
+    "title": "Herrerasaurus ischigualastensis",
+    "attribution": "Ivan Iofrida",
+    "contributor": "Ivan Iofrida",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/02991935-372f-47ee-9236-53b5aa300418/vector.svg",
+    "shows": [
+     "Herrerasaurus ischigualastensis",
+     "Herrerasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/02991935-372f-47ee-9236-53b5aa300418"
+   },
+   {
+    "uuid": "3f609fbb-2cae-4e32-aa59-43d2cf6a8446",
+    "title": "Herrerasaurus ischigualastensis",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/3f609fbb-2cae-4e32-aa59-43d2cf6a8446/vector.svg",
+    "shows": [
+     "Herrerasaurus ischigualastensis",
+     "Herrerasauridae"
+    ],
+    "page": "https://www.phylopic.org/images/3f609fbb-2cae-4e32-aa59-43d2cf6a8446"
+   }
+  ]
+ },
+ "diplodocus": {
+  "match": "Diplodocus carnegii",
+  "images": [
+   {
+    "uuid": "72f60e5d-9337-4252-a536-8c37f1739541",
+    "title": "Diplodocus carnegii",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/72f60e5d-9337-4252-a536-8c37f1739541/vector.svg",
+    "shows": [
+     "Diplodocus carnegii",
+     "Diplodocus",
+     "Diplodocini",
+     "Diplodocinae"
+    ],
+    "page": "https://www.phylopic.org/images/72f60e5d-9337-4252-a536-8c37f1739541"
+   },
+   {
+    "uuid": "aae9fef6-0845-4842-8537-1dc418f27c94",
+    "title": "Diplodocus carnegii",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/aae9fef6-0845-4842-8537-1dc418f27c94/vector.svg",
+    "shows": [
+     "Diplodocus carnegii",
+     "Diplodocus",
+     "Diplodocini",
+     "Diplodocinae"
+    ],
+    "page": "https://www.phylopic.org/images/aae9fef6-0845-4842-8537-1dc418f27c94"
+   },
+   {
+    "uuid": "e3c44862-20f0-407c-9776-bcbbadf87229",
+    "title": "Diplodocus carnegii",
+    "attribution": "Jagged Fang Designs",
+    "contributor": "Jagged Fang Designs",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e3c44862-20f0-407c-9776-bcbbadf87229/vector.svg",
+    "shows": [
+     "Diplodocus carnegii",
+     "Diplodocus",
+     "Diplodocini",
+     "Diplodocinae"
+    ],
+    "page": "https://www.phylopic.org/images/e3c44862-20f0-407c-9776-bcbbadf87229"
+   }
+  ]
+ },
+ "stegosaurus": {
+  "match": "Stegosaurus stenops",
+  "images": [
+   {
+    "uuid": "429d71d8-2940-449b-838b-a5b7f1733eba",
+    "title": "Stegosaurus stenops",
+    "attribution": null,
+    "contributor": "Olivia Binfield",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/429d71d8-2940-449b-838b-a5b7f1733eba/vector.svg",
+    "shows": [
+     "Stegosaurus stenops",
+     "Stegosaurus (Stegosaurus)"
+    ],
+    "page": "https://www.phylopic.org/images/429d71d8-2940-449b-838b-a5b7f1733eba"
+   },
+   {
+    "uuid": "caba4158-01c7-4dfe-a02c-b136852a4b68",
+    "title": "Stegosaurus stenops",
+    "attribution": "artrociraptor",
+    "contributor": "JFstudios",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/caba4158-01c7-4dfe-a02c-b136852a4b68/vector.svg",
+    "shows": [
+     "Stegosaurus stenops"
+    ],
+    "page": "https://www.phylopic.org/images/caba4158-01c7-4dfe-a02c-b136852a4b68"
+   },
+   {
+    "uuid": "e221380d-7c24-4012-8e2f-8d8d39162024",
+    "title": "Stegosaurus stenops",
+    "attribution": "Connor Ashbridge",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/e221380d-7c24-4012-8e2f-8d8d39162024/vector.svg",
+    "shows": [
+     "Stegosaurus stenops"
+    ],
+    "page": "https://www.phylopic.org/images/e221380d-7c24-4012-8e2f-8d8d39162024"
+   }
+  ]
+ },
+ "triceratops": {
+  "match": "Triceratops horridus",
+  "images": [
+   {
+    "uuid": "075de9e2-1b71-49d3-8d22-9eb2a78248e4",
+    "title": "Triceratops horridus",
+    "attribution": null,
+    "contributor": "Danny Anduza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/075de9e2-1b71-49d3-8d22-9eb2a78248e4/vector.svg",
+    "shows": [
+     "Triceratops horridus",
+     "Triceratops"
+    ],
+    "page": "https://www.phylopic.org/images/075de9e2-1b71-49d3-8d22-9eb2a78248e4"
+   },
+   {
+    "uuid": "740d02b9-d790-4931-ab2b-b3bc13a88a1b",
+    "title": "Triceratops horridus",
+    "attribution": "Marie Aimée ALLARD",
+    "contributor": "Marie Aimée ALLARD",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/740d02b9-d790-4931-ab2b-b3bc13a88a1b/vector.svg",
+    "shows": [
+     "Triceratops horridus"
+    ],
+    "page": "https://www.phylopic.org/images/740d02b9-d790-4931-ab2b-b3bc13a88a1b"
+   },
+   {
+    "uuid": "0bb6e6b8-a60b-404d-8285-f29c67086fb0",
+    "title": "Triceratops horridus",
+    "attribution": null,
+    "contributor": "Itai Fein",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0bb6e6b8-a60b-404d-8285-f29c67086fb0/vector.svg",
+    "shows": [
+     "Triceratops horridus"
+    ],
+    "page": "https://www.phylopic.org/images/0bb6e6b8-a60b-404d-8285-f29c67086fb0"
+   }
+  ]
+ },
+ "parasaurolophus": {
+  "match": "Parasaurolophus walkeri",
+  "images": [
+   {
+    "uuid": "80afe0b5-630f-4599-b5bb-167211d25cb1",
+    "title": "Parasaurolophus walkeri",
+    "attribution": null,
+    "contributor": "Danny Anduza",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/80afe0b5-630f-4599-b5bb-167211d25cb1/vector.svg",
+    "shows": [
+     "Parasaurolophus walkeri"
+    ],
+    "page": "https://www.phylopic.org/images/80afe0b5-630f-4599-b5bb-167211d25cb1"
+   },
+   {
+    "uuid": "7d36a10c-43ff-41c5-a939-f3fd203d419c",
+    "title": "Parasaurolophus walkeri",
+    "attribution": "Jack Mayer Wood",
+    "contributor": "Jack Mayer Wood",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7d36a10c-43ff-41c5-a939-f3fd203d419c/vector.svg",
+    "shows": [
+     "Parasaurolophus walkeri"
+    ],
+    "page": "https://www.phylopic.org/images/7d36a10c-43ff-41c5-a939-f3fd203d419c"
+   }
+  ]
+ },
+ "spinosaurus": {
+  "match": "Spinosaurus aegyptiacus",
+  "images": [
+   {
+    "uuid": "0dd7eaf6-1caf-4579-9f42-340fa9f34c48",
+    "title": "Spinosaurus aegyptiacus",
+    "attribution": "Tasman Dixon",
+    "contributor": "Rhiannon Dixon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0dd7eaf6-1caf-4579-9f42-340fa9f34c48/vector.svg",
+    "shows": [
+     "Spinosaurus aegyptiacus",
+     "Spinosaurus"
+    ],
+    "page": "https://www.phylopic.org/images/0dd7eaf6-1caf-4579-9f42-340fa9f34c48"
+   },
+   {
+    "uuid": "a6bedf44-cf1c-4a92-b90c-2a16bd7ca6b2",
+    "title": "Spinosaurus aegyptiacus",
+    "attribution": "Tasman Dixon",
+    "contributor": "Rhiannon Dixon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/a6bedf44-cf1c-4a92-b90c-2a16bd7ca6b2/vector.svg",
+    "shows": [
+     "Spinosaurus aegyptiacus",
+     "Spinosaurus"
+    ],
+    "page": "https://www.phylopic.org/images/a6bedf44-cf1c-4a92-b90c-2a16bd7ca6b2"
+   },
+   {
+    "uuid": "b8db44e0-1c99-4256-8c35-61e914af848b",
+    "title": "Spinosaurus aegyptiacus",
+    "attribution": "Connor Ashbridge",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/b8db44e0-1c99-4256-8c35-61e914af848b/vector.svg",
+    "shows": [
+     "Spinosaurus aegyptiacus",
+     "Spinosaurus"
+    ],
+    "page": "https://www.phylopic.org/images/b8db44e0-1c99-4256-8c35-61e914af848b"
+   }
+  ]
+ },
+ "tyrannosaurus": {
+  "match": "Tyrannosaurus rex",
+  "images": [
+   {
+    "uuid": "ccb9b896-20b5-4e0b-8979-001742a884c5",
+    "title": "Tyrannosaurus rex",
+    "attribution": "Richard Rich",
+    "contributor": "Richard Rich",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/ccb9b896-20b5-4e0b-8979-001742a884c5/vector.svg",
+    "shows": [
+     "Tyrannosaurus rex"
+    ],
+    "page": "https://www.phylopic.org/images/ccb9b896-20b5-4e0b-8979-001742a884c5"
+   },
+   {
+    "uuid": "6a38b924-85c4-46b6-a04a-0e53f2f4d77f",
+    "title": "Tyrannosaurus rex",
+    "attribution": "Manuel Brea Lueiro",
+    "contributor": "Manuel Brea Lueiro",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6a38b924-85c4-46b6-a04a-0e53f2f4d77f/vector.svg",
+    "shows": [
+     "Tyrannosaurus rex"
+    ],
+    "page": "https://www.phylopic.org/images/6a38b924-85c4-46b6-a04a-0e53f2f4d77f"
+   },
+   {
+    "uuid": "0c393043-8916-49b7-95df-5216285e7d17",
+    "title": "Tyrannosaurus rex",
+    "attribution": "artrociraptor",
+    "contributor": "JFstudios",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0c393043-8916-49b7-95df-5216285e7d17/vector.svg",
+    "shows": [
+     "Tyrannosaurus rex"
+    ],
+    "page": "https://www.phylopic.org/images/0c393043-8916-49b7-95df-5216285e7d17"
+   }
+  ]
+ },
+ "velociraptor": {
+  "match": "Velociraptor mongoliensis",
+  "images": [
+   {
+    "uuid": "8d1c194f-3bf7-4114-a32e-5b895167a017",
+    "title": "Velociraptor mongoliensis",
+    "attribution": "Richard Rich",
+    "contributor": "Richard Rich",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/8d1c194f-3bf7-4114-a32e-5b895167a017/vector.svg",
+    "shows": [
+     "Velociraptor mongoliensis",
+     "Velociraptorinae"
+    ],
+    "page": "https://www.phylopic.org/images/8d1c194f-3bf7-4114-a32e-5b895167a017"
+   },
+   {
+    "uuid": "fc9271c1-c59d-41bf-941e-9c5a084169c7",
+    "title": "Velociraptor mongoliensis",
+    "attribution": null,
+    "contributor": "Itai Fein",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/fc9271c1-c59d-41bf-941e-9c5a084169c7/vector.svg",
+    "shows": [
+     "Velociraptor mongoliensis"
+    ],
+    "page": "https://www.phylopic.org/images/fc9271c1-c59d-41bf-941e-9c5a084169c7"
+   },
+   {
+    "uuid": "9c50dadb-146e-472b-afe3-6224c80d4afa",
+    "title": "Velociraptor mongoliensis",
+    "attribution": "Tasman Dixon",
+    "contributor": "Rhiannon Dixon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9c50dadb-146e-472b-afe3-6224c80d4afa/vector.svg",
+    "shows": [
+     "Velociraptor mongoliensis",
+     "Velociraptorinae"
+    ],
+    "page": "https://www.phylopic.org/images/9c50dadb-146e-472b-afe3-6224c80d4afa"
+   }
+  ]
+ },
+ "archaeopteryx": {
+  "match": "Archaeopteryx lithographica",
+  "images": [
+   {
+    "uuid": "0df51444-e988-4b71-851e-d48d0b177f9c",
+    "title": "Archaeopteryx lithographica",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/0df51444-e988-4b71-851e-d48d0b177f9c/vector.svg",
+    "shows": [
+     "Archaeopteryx lithographica"
+    ],
+    "page": "https://www.phylopic.org/images/0df51444-e988-4b71-851e-d48d0b177f9c"
+   },
+   {
+    "uuid": "5b18bbbd-516e-40ba-8f2a-3e77aad72230",
+    "title": "Archaeopteryx lithographica",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5b18bbbd-516e-40ba-8f2a-3e77aad72230/vector.svg",
+    "shows": [
+     "Archaeopteryx lithographica",
+     "Archaeopterygidae",
+     "Avialae"
+    ],
+    "page": "https://www.phylopic.org/images/5b18bbbd-516e-40ba-8f2a-3e77aad72230"
+   },
+   {
+    "uuid": "74fce2bf-3fc0-497b-9083-b6f600a697fe",
+    "title": "Archaeopteryx lithographica",
+    "attribution": "Dann Pigdon",
+    "contributor": "dannj",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/74fce2bf-3fc0-497b-9083-b6f600a697fe/vector.svg",
+    "shows": [
+     "Archaeopteryx lithographica"
+    ],
+    "page": "https://www.phylopic.org/images/74fce2bf-3fc0-497b-9083-b6f600a697fe"
+   }
+  ]
+ },
+ "ostrich": {
+  "match": "Struthio camelus",
+  "images": [
+   {
+    "uuid": "31789d9c-30e0-4f40-8c21-6f76cd5d339b",
+    "title": "Struthio camelus",
+    "attribution": "Marie Attard",
+    "contributor": "Marie Attard",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/31789d9c-30e0-4f40-8c21-6f76cd5d339b/vector.svg",
+    "shows": [
+     "Struthio camelus",
+     "Struthio",
+     "Struthionidae"
+    ],
+    "page": "https://www.phylopic.org/images/31789d9c-30e0-4f40-8c21-6f76cd5d339b"
+   },
+   {
+    "uuid": "df5979fc-7cdd-41c7-ac47-7107ba3f7e1a",
+    "title": "Struthio camelus",
+    "attribution": "Ferran Sayol",
+    "contributor": "Ferran Sayol",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/df5979fc-7cdd-41c7-ac47-7107ba3f7e1a/vector.svg",
+    "shows": [
+     "Struthio camelus",
+     "Struthio",
+     "Struthionidae"
+    ],
+    "page": "https://www.phylopic.org/images/df5979fc-7cdd-41c7-ac47-7107ba3f7e1a"
+   },
+   {
+    "uuid": "90ffa1db-414f-4f7e-8beb-9c54d1eb4cb9",
+    "title": "Struthio camelus",
+    "attribution": "Darren Naish (vectorize by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/90ffa1db-414f-4f7e-8beb-9c54d1eb4cb9/vector.svg",
+    "shows": [
+     "Struthio camelus",
+     "Struthio",
+     "Struthionidae"
+    ],
+    "page": "https://www.phylopic.org/images/90ffa1db-414f-4f7e-8beb-9c54d1eb4cb9"
+   }
+  ]
+ },
+ "chicken": {
+  "match": "Gallus gallus",
+  "images": [
+   {
+    "uuid": "aa7030d7-9e7b-4216-98d8-1d5dbe9a51be",
+    "title": "Gallus gallus",
+    "attribution": "Edwin Price",
+    "contributor": "Edwin Price",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/aa7030d7-9e7b-4216-98d8-1d5dbe9a51be/vector.svg",
+    "shows": [
+     "Gallus gallus",
+     "Gallus"
+    ],
+    "page": "https://www.phylopic.org/images/aa7030d7-9e7b-4216-98d8-1d5dbe9a51be"
+   },
+   {
+    "uuid": "2de1c95c-7e1f-429b-9c08-17f0a27d176f",
+    "title": "Gallus gallus domesticus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2de1c95c-7e1f-429b-9c08-17f0a27d176f/vector.svg",
+    "shows": [
+     "Gallus gallus domesticus",
+     "Gallus gallus"
+    ],
+    "page": "https://www.phylopic.org/images/2de1c95c-7e1f-429b-9c08-17f0a27d176f"
+   },
+   {
+    "uuid": "aff847b0-ecbd-4d41-98ce-665921a6d96e",
+    "title": "Gallus gallus domesticus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/aff847b0-ecbd-4d41-98ce-665921a6d96e/vector.svg",
+    "shows": [
+     "Gallus gallus domesticus",
+     "Gallus gallus"
+    ],
+    "page": "https://www.phylopic.org/images/aff847b0-ecbd-4d41-98ce-665921a6d96e"
+   }
+  ]
+ },
+ "dodo": {
+  "match": "Raphus cucullatus",
+  "images": [
+   {
+    "uuid": "1ad4b1d5-029c-4b63-9f79-b26b6b7c7a14",
+    "title": "Raphus cucullatus",
+    "attribution": "Ferran Sayol",
+    "contributor": "Ferran Sayol",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/1ad4b1d5-029c-4b63-9f79-b26b6b7c7a14/vector.svg",
+    "shows": [
+     "Raphus cucullatus"
+    ],
+    "page": "https://www.phylopic.org/images/1ad4b1d5-029c-4b63-9f79-b26b6b7c7a14"
+   },
+   {
+    "uuid": "01bbffec-312c-493a-bcd3-e9361ed3435d",
+    "title": "Raphus cucullatus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/01bbffec-312c-493a-bcd3-e9361ed3435d/vector.svg",
+    "shows": [
+     "Raphus cucullatus"
+    ],
+    "page": "https://www.phylopic.org/images/01bbffec-312c-493a-bcd3-e9361ed3435d"
+   }
+  ]
+ },
+ "emperor-penguin": {
+  "match": "Aptenodytes forsteri",
+  "images": [
+   {
+    "uuid": "f2e02022-2700-484d-a66d-b2a900030371",
+    "title": "Aptenodytes forsteri",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f2e02022-2700-484d-a66d-b2a900030371/vector.svg",
+    "shows": [
+     "Aptenodytes forsteri",
+     "Aptenodytes",
+     "Spheniscidae"
+    ],
+    "page": "https://www.phylopic.org/images/f2e02022-2700-484d-a66d-b2a900030371"
+   },
+   {
+    "uuid": "9e11df09-bd24-463a-9020-bdce4111537f",
+    "title": "Aptenodytes forsteri",
+    "attribution": "Edwin Price",
+    "contributor": "Edwin Price",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/9e11df09-bd24-463a-9020-bdce4111537f/vector.svg",
+    "shows": [
+     "Aptenodytes forsteri"
+    ],
+    "page": "https://www.phylopic.org/images/9e11df09-bd24-463a-9020-bdce4111537f"
+   }
+  ]
+ },
+ "raven": {
+  "match": "Corvus corax",
+  "images": [
+   {
+    "uuid": "b6585013-ed25-4c6a-8ed9-82c4786951fc",
+    "title": "Corvus corax",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b6585013-ed25-4c6a-8ed9-82c4786951fc/vector.svg",
+    "shows": [
+     "Corvus corax",
+     "ravens",
+     "Corvus (corax)",
+     "Corvus (Corvus)",
+     "Corvus"
+    ],
+    "page": "https://www.phylopic.org/images/b6585013-ed25-4c6a-8ed9-82c4786951fc"
+   },
+   {
+    "uuid": "fd28a064-7ccc-41b6-8e51-8a29ff636fb9",
+    "title": "Corvus frugilegus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/fd28a064-7ccc-41b6-8e51-8a29ff636fb9/vector.svg",
+    "shows": [
+     "Corvus frugilegus",
+     "Corvus clade IV",
+     "Corvus (corax)"
+    ],
+    "page": "https://www.phylopic.org/images/fd28a064-7ccc-41b6-8e51-8a29ff636fb9"
+   }
+  ]
+ },
+ "dimetrodon": {
+  "match": "Dimetrodon",
+  "images": [
+   {
+    "uuid": "c5dbbce1-9b2b-4236-a6e3-0d9cd9ab0ff6",
+    "title": "Dimetrodon giganhomogenes",
+    "attribution": "Will Toosey",
+    "contributor": "Will Toosey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/c5dbbce1-9b2b-4236-a6e3-0d9cd9ab0ff6/vector.svg",
+    "shows": [
+     "Dimetrodon giganhomogenes",
+     "Dimetrodon"
+    ],
+    "page": "https://www.phylopic.org/images/c5dbbce1-9b2b-4236-a6e3-0d9cd9ab0ff6"
+   },
+   {
+    "uuid": "b9b73c89-7609-4524-b068-7c7c7f566979",
+    "title": "Dimetrodon",
+    "attribution": "Alessio Ciaffi",
+    "contributor": "Alessio Ciaffi",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/b9b73c89-7609-4524-b068-7c7c7f566979/vector.svg",
+    "shows": [
+     "Dimetrodon"
+    ],
+    "page": "https://www.phylopic.org/images/b9b73c89-7609-4524-b068-7c7c7f566979"
+   },
+   {
+    "uuid": "7abd53b3-d3de-46c7-81a0-79c45ddf585b",
+    "title": "Dimetrodon angelensis",
+    "attribution": "Dmitry Bogdanov",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/7abd53b3-d3de-46c7-81a0-79c45ddf585b/vector.svg",
+    "shows": [
+     "Dimetrodon angelensis",
+     "Dimetrodon"
+    ],
+    "page": "https://www.phylopic.org/images/7abd53b3-d3de-46c7-81a0-79c45ddf585b"
+   }
+  ]
+ },
+ "lystrosaurus": {
+  "match": "Lystrosaurus murrayi",
+  "images": [
+   {
+    "uuid": "03efb48d-b735-4812-bf65-39279d9f7067",
+    "title": "Lystrosaurus murrayi",
+    "attribution": "Matt Celeskey",
+    "contributor": "Matt Celeskey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/03efb48d-b735-4812-bf65-39279d9f7067/vector.svg",
+    "shows": [
+     "Lystrosaurus murrayi",
+     "Lystrosaurus",
+     "Lystrosauridae",
+     "Dicynodontoidea"
+    ],
+    "page": "https://www.phylopic.org/images/03efb48d-b735-4812-bf65-39279d9f7067"
+   },
+   {
+    "uuid": "b4b49b73-e13a-4f5b-8fda-2bf6d6dcb1eb",
+    "title": "Lystrosaurus murrayi",
+    "attribution": "Will Toosey",
+    "contributor": "Will Toosey",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/b4b49b73-e13a-4f5b-8fda-2bf6d6dcb1eb/vector.svg",
+    "shows": [
+     "Lystrosaurus murrayi",
+     "Lystrosaurus",
+     "Lystrosauridae",
+     "Dicynodontoidea"
+    ],
+    "page": "https://www.phylopic.org/images/b4b49b73-e13a-4f5b-8fda-2bf6d6dcb1eb"
+   }
+  ]
+ },
+ "thrinaxodon": {
+  "match": "Thrinaxodon liorhinus",
+  "images": [
+   {
+    "uuid": "94fda119-5435-4246-ad23-20b15f3bcb8d",
+    "title": "Thrinaxodon liorhinus",
+    "attribution": "Christine Axon",
+    "contributor": "Christine Axon",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/94fda119-5435-4246-ad23-20b15f3bcb8d/vector.svg",
+    "shows": [
+     "Thrinaxodon liorhinus",
+     "Thrinaxodon",
+     "Thrinaxodontidae",
+     "Epicynodontia"
+    ],
+    "page": "https://www.phylopic.org/images/94fda119-5435-4246-ad23-20b15f3bcb8d"
+   }
+  ]
+ },
+ "morganucodon": {
+  "match": "Morganucodon watsoni",
+  "images": [
+   {
+    "uuid": "be4fd4ac-7dfb-4dbc-bdb8-6be298aa9015",
+    "title": "Morganucodon watsoni",
+    "attribution": null,
+    "contributor": "Elis Newham",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/be4fd4ac-7dfb-4dbc-bdb8-6be298aa9015/vector.svg",
+    "shows": [
+     "Morganucodon watsoni",
+     "Morganucodon",
+     "Morganucodontidae",
+     "Mammaliaformes"
+    ],
+    "page": "https://www.phylopic.org/images/be4fd4ac-7dfb-4dbc-bdb8-6be298aa9015"
+   },
+   {
+    "uuid": "f59e026a-be3a-43f1-8394-f0381c93acfb",
+    "title": "Morganucodon watsoni",
+    "attribution": "FunkMonk (Michael B. H.)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/f59e026a-be3a-43f1-8394-f0381c93acfb/vector.svg",
+    "shows": [
+     "Morganucodon watsoni",
+     "Morganucodon",
+     "Morganucodontidae",
+     "Mammaliaformes"
+    ],
+    "page": "https://www.phylopic.org/images/f59e026a-be3a-43f1-8394-f0381c93acfb"
+   }
+  ]
+ },
+ "platypus": {
+  "match": "Ornithorhynchus anatinus",
+  "images": [
+   {
+    "uuid": "3ca524e8-74c5-45ad-a267-9f599ab7d751",
+    "title": "Ornithorhynchus anatinus",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/3ca524e8-74c5-45ad-a267-9f599ab7d751/vector.svg",
+    "shows": [
+     "Ornithorhynchus anatinus"
+    ],
+    "page": "https://www.phylopic.org/images/3ca524e8-74c5-45ad-a267-9f599ab7d751"
+   },
+   {
+    "uuid": "162021b6-349b-4a64-906f-33d4a191b30e",
+    "title": "Ornithorhynchus anatinus",
+    "attribution": "Rachel T Mason",
+    "contributor": "Rachel T Mason",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/162021b6-349b-4a64-906f-33d4a191b30e/vector.svg",
+    "shows": [
+     "Ornithorhynchus anatinus"
+    ],
+    "page": "https://www.phylopic.org/images/162021b6-349b-4a64-906f-33d4a191b30e"
+   },
+   {
+    "uuid": "f11ede6b-240d-487c-bdea-f2eb082c479f",
+    "title": "Ornithorhynchus anatinus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f11ede6b-240d-487c-bdea-f2eb082c479f/vector.svg",
+    "shows": [
+     "Ornithorhynchus anatinus"
+    ],
+    "page": "https://www.phylopic.org/images/f11ede6b-240d-487c-bdea-f2eb082c479f"
+   }
+  ]
+ },
+ "red-kangaroo": {
+  "match": "Osphranter rufus",
+  "images": [
+   {
+    "uuid": "b1619eda-7265-4c5a-9af5-527875ab2677",
+    "title": "Osphranter rufus",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b1619eda-7265-4c5a-9af5-527875ab2677/vector.svg",
+    "shows": [
+     "Osphranter rufus"
+    ],
+    "page": "https://www.phylopic.org/images/b1619eda-7265-4c5a-9af5-527875ab2677"
+   }
+  ]
+ },
+ "armadillo": {
+  "match": "Dasypus novemcinctus",
+  "images": [
+   {
+    "uuid": "780109d6-9c70-4b1e-880e-d70e545d35ec",
+    "title": "Dasypus novemcinctus",
+    "attribution": "Celeste Luna",
+    "contributor": "Fabio Machado",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/780109d6-9c70-4b1e-880e-d70e545d35ec/vector.svg",
+    "shows": [
+     "Dasypus novemcinctus",
+     "Dasypus"
+    ],
+    "page": "https://www.phylopic.org/images/780109d6-9c70-4b1e-880e-d70e545d35ec"
+   },
+   {
+    "uuid": "5d59b5ce-c1dd-40f6-b295-8d2629b9775e",
+    "title": "Dasypus novemcinctus",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/5d59b5ce-c1dd-40f6-b295-8d2629b9775e/vector.svg",
+    "shows": [
+     "Dasypus novemcinctus",
+     "Dasypus"
+    ],
+    "page": "https://www.phylopic.org/images/5d59b5ce-c1dd-40f6-b295-8d2629b9775e"
+   }
+  ]
+ },
+ "african-elephant": {
+  "match": "Loxodonta africana",
+  "images": [
+   {
+    "uuid": "51c89c19-6ef1-4d8e-8de6-2a4b6e8f66c8",
+    "title": "Loxodonta africana",
+    "attribution": null,
+    "contributor": "Guillaume Dera",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/51c89c19-6ef1-4d8e-8de6-2a4b6e8f66c8/vector.svg",
+    "shows": [
+     "Loxodonta africana"
+    ],
+    "page": "https://www.phylopic.org/images/51c89c19-6ef1-4d8e-8de6-2a4b6e8f66c8"
+   },
+   {
+    "uuid": "910d853a-1a15-4953-a1d3-b81208994d35",
+    "title": "Loxodonta africana",
+    "attribution": "Chuanixn Yu",
+    "contributor": "Chuanxin Yu",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/910d853a-1a15-4953-a1d3-b81208994d35/vector.svg",
+    "shows": [
+     "Loxodonta africana",
+     "Loxodonta"
+    ],
+    "page": "https://www.phylopic.org/images/910d853a-1a15-4953-a1d3-b81208994d35"
+   },
+   {
+    "uuid": "2a070808-0874-409d-81c0-d0c1995e54bb",
+    "title": "Loxodonta africana",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2a070808-0874-409d-81c0-d0c1995e54bb/vector.svg",
+    "shows": [
+     "Loxodonta africana",
+     "Loxodonta"
+    ],
+    "page": "https://www.phylopic.org/images/2a070808-0874-409d-81c0-d0c1995e54bb"
+   }
+  ]
+ },
+ "woolly-mammoth": {
+  "match": "Mammuthus primigenius",
+  "images": [
+   {
+    "uuid": "6f0acd79-1f7d-402f-8679-dc3036b1a504",
+    "title": "Mammuthus primigenius",
+    "attribution": "Amy Beauvois",
+    "contributor": "Amy Beauvois",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6f0acd79-1f7d-402f-8679-dc3036b1a504/vector.svg",
+    "shows": [
+     "Mammuthus primigenius"
+    ],
+    "page": "https://www.phylopic.org/images/6f0acd79-1f7d-402f-8679-dc3036b1a504"
+   },
+   {
+    "uuid": "f39f0aa9-97f1-4982-976c-07ffb78a4682",
+    "title": "Mammuthus primigenius",
+    "attribution": "Kamil S. Jaron",
+    "contributor": "Kamil S. Jaron",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/f39f0aa9-97f1-4982-976c-07ffb78a4682/vector.svg",
+    "shows": [
+     "Mammuthus primigenius"
+    ],
+    "page": "https://www.phylopic.org/images/f39f0aa9-97f1-4982-976c-07ffb78a4682"
+   },
+   {
+    "uuid": "e9ea8595-730d-47cc-b0d0-78d186d91bcd",
+    "title": "Mammuthus primigenius",
+    "attribution": "artrociraptor",
+    "contributor": "JFstudios",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e9ea8595-730d-47cc-b0d0-78d186d91bcd/vector.svg",
+    "shows": [
+     "Mammuthus primigenius"
+    ],
+    "page": "https://www.phylopic.org/images/e9ea8595-730d-47cc-b0d0-78d186d91bcd"
+   }
+  ]
+ },
+ "house-mouse": {
+  "match": "Mus musculus",
+  "images": [
+   {
+    "uuid": "11ccace5-9ad4-409b-97fe-9320058280c7",
+    "title": "Mus musculus",
+    "attribution": "Matthew Schmitz",
+    "contributor": "Matthew Schmitz",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/11ccace5-9ad4-409b-97fe-9320058280c7/vector.svg",
+    "shows": [
+     "Mus musculus"
+    ],
+    "page": "https://www.phylopic.org/images/11ccace5-9ad4-409b-97fe-9320058280c7"
+   },
+   {
+    "uuid": "b1e0d893-a8e2-48e9-9850-4045d29ec2be",
+    "title": "Mus musculus",
+    "attribution": "Arcadia Science",
+    "contributor": "Arcadia Science",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/b1e0d893-a8e2-48e9-9850-4045d29ec2be/vector.svg",
+    "shows": [
+     "Mus musculus",
+     "Mus (Mus)",
+     "Mus",
+     "Murini"
+    ],
+    "page": "https://www.phylopic.org/images/b1e0d893-a8e2-48e9-9850-4045d29ec2be"
+   },
+   {
+    "uuid": "36dc0476-ae7d-49ed-85c4-220139930bfc",
+    "title": "Mus musculus",
+    "attribution": "Cagri CEVRIM",
+    "contributor": "Cagri CEVRIM",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/36dc0476-ae7d-49ed-85c4-220139930bfc/vector.svg",
+    "shows": [
+     "Mus musculus",
+     "Mus (Mus)",
+     "Mus",
+     "Murini"
+    ],
+    "page": "https://www.phylopic.org/images/36dc0476-ae7d-49ed-85c4-220139930bfc"
+   }
+  ]
+ },
+ "flying-fox": {
+  "match": "Pteropus",
+  "images": [
+   {
+    "uuid": "940f9ad9-9993-4981-8590-d601595a0a12",
+    "title": "Pteropus rodricensis",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/940f9ad9-9993-4981-8590-d601595a0a12/vector.svg",
+    "shows": [
+     "Pteropus rodricensis",
+     "Pteropus",
+     "Pteropodinae",
+     "Pteropodidae"
+    ],
+    "page": "https://www.phylopic.org/images/940f9ad9-9993-4981-8590-d601595a0a12"
+   },
+   {
+    "uuid": "60d01694-35b2-43a2-88b3-9640d28043b9",
+    "title": "Pteropus medius",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/60d01694-35b2-43a2-88b3-9640d28043b9/vector.svg",
+    "shows": [
+     "Pteropus medius",
+     "Pteropus"
+    ],
+    "page": "https://www.phylopic.org/images/60d01694-35b2-43a2-88b3-9640d28043b9"
+   },
+   {
+    "uuid": "9999598f-e938-4467-8088-57ef85bffe05",
+    "title": "Pteropus medius",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9999598f-e938-4467-8088-57ef85bffe05/vector.svg",
+    "shows": [
+     "Pteropus medius",
+     "Pteropus",
+     "Pteropodinae",
+     "Pteropodidae"
+    ],
+    "page": "https://www.phylopic.org/images/9999598f-e938-4467-8088-57ef85bffe05"
+   }
+  ]
+ },
+ "dog": {
+  "match": "Canis lupus familiaris",
+  "images": [
+   {
+    "uuid": "92321113-b648-4609-85a0-75722cea4eec",
+    "title": "Canis familiaris familiaris",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/92321113-b648-4609-85a0-75722cea4eec/vector.svg",
+    "shows": [
+     "Canis familiaris familiaris"
+    ],
+    "page": "https://www.phylopic.org/images/92321113-b648-4609-85a0-75722cea4eec"
+   },
+   {
+    "uuid": "6f873bee-8703-46b7-b2b2-1333960549ee",
+    "title": "Canis familiaris familiaris",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6f873bee-8703-46b7-b2b2-1333960549ee/vector.svg",
+    "shows": [
+     "Canis familiaris familiaris"
+    ],
+    "page": "https://www.phylopic.org/images/6f873bee-8703-46b7-b2b2-1333960549ee"
+   },
+   {
+    "uuid": "e31efda4-a7cd-4845-8958-a69f212a0c03",
+    "title": "Canis familiaris familiaris",
+    "attribution": null,
+    "contributor": "Ando",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/e31efda4-a7cd-4845-8958-a69f212a0c03/vector.svg",
+    "shows": [
+     "Canis familiaris familiaris"
+    ],
+    "page": "https://www.phylopic.org/images/e31efda4-a7cd-4845-8958-a69f212a0c03"
+   }
+  ]
+ },
+ "cat": {
+  "match": "Felis catus",
+  "images": [
+   {
+    "uuid": "08db8ea0-95b9-4729-8bdb-ee03f86f8464",
+    "title": "Felis lybica",
+    "attribution": "Margot Michaud",
+    "contributor": "Margot Michaud",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/08db8ea0-95b9-4729-8bdb-ee03f86f8464/vector.svg",
+    "shows": [
+     "Felis lybica",
+     "Felis (lybica)"
+    ],
+    "page": "https://www.phylopic.org/images/08db8ea0-95b9-4729-8bdb-ee03f86f8464"
+   }
+  ]
+ },
+ "horse": {
+  "match": "Equus caballus",
+  "images": [
+   {
+    "uuid": "9f550f9e-b8df-43c4-9f00-396548507424",
+    "title": "Equus ferus przewalskii",
+    "attribution": "Andy Wilson",
+    "contributor": "Andy Wilson",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/9f550f9e-b8df-43c4-9f00-396548507424/vector.svg",
+    "shows": [
+     "Equus ferus przewalskii",
+     "Equus ferus",
+     "Equus (Equus)",
+     "Equus"
+    ],
+    "page": "https://www.phylopic.org/images/9f550f9e-b8df-43c4-9f00-396548507424"
+   },
+   {
+    "uuid": "85d95128-912c-427a-9542-138e1dbf5651",
+    "title": "Equus ferus przewalskii",
+    "attribution": "Mercedes Yrayzoz (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/85d95128-912c-427a-9542-138e1dbf5651/vector.svg",
+    "shows": [
+     "Equus ferus przewalskii",
+     "Equus ferus",
+     "Equus (Equus)",
+     "Equus"
+    ],
+    "page": "https://www.phylopic.org/images/85d95128-912c-427a-9542-138e1dbf5651"
+   }
+  ]
+ },
+ "hippo": {
+  "match": "Hippopotamus amphibius",
+  "images": [
+   {
+    "uuid": "e130f877-a96c-48d8-9f26-bb131021397f",
+    "title": "Hippopotamus amphibius",
+    "attribution": "An Ignorant Atheist",
+    "contributor": "Jody Taylor",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e130f877-a96c-48d8-9f26-bb131021397f/vector.svg",
+    "shows": [
+     "Hippopotamus amphibius",
+     "Hippopotamus"
+    ],
+    "page": "https://www.phylopic.org/images/e130f877-a96c-48d8-9f26-bb131021397f"
+   },
+   {
+    "uuid": "bab03f09-73ba-45ea-8534-ea176c82a1a0",
+    "title": "Hippopotamus amphibius",
+    "attribution": "Steven Traver",
+    "contributor": "Steven Traver",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/bab03f09-73ba-45ea-8534-ea176c82a1a0/vector.svg",
+    "shows": [
+     "Hippopotamus amphibius",
+     "Hippopotamus"
+    ],
+    "page": "https://www.phylopic.org/images/bab03f09-73ba-45ea-8534-ea176c82a1a0"
+   },
+   {
+    "uuid": "3769e205-b10c-4aab-affc-b4f0302f4eaa",
+    "title": "Hippopotamus amphibius",
+    "attribution": "Evan Boucher",
+    "contributor": "Evan Boucher",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/3769e205-b10c-4aab-affc-b4f0302f4eaa/vector.svg",
+    "shows": [
+     "Hippopotamus amphibius",
+     "Hippopotamus"
+    ],
+    "page": "https://www.phylopic.org/images/3769e205-b10c-4aab-affc-b4f0302f4eaa"
+   }
+  ]
+ },
+ "indohyus": {
+  "match": "Indohyus indirae",
+  "images": [
+   {
+    "uuid": "9cb72ea3-82df-45fe-8046-4f2ef9301c0d",
+    "title": "Indohyus indirae",
+    "attribution": "Michael Tripoli",
+    "contributor": "Michael Tripoli",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/9cb72ea3-82df-45fe-8046-4f2ef9301c0d/vector.svg",
+    "shows": [
+     "Indohyus indirae",
+     "Indohyus",
+     "Raoellidae",
+     "Pan-Cetacea"
+    ],
+    "page": "https://www.phylopic.org/images/9cb72ea3-82df-45fe-8046-4f2ef9301c0d"
+   }
+  ]
+ },
+ "pakicetus": {
+  "match": "Pakicetus",
+  "images": [
+   {
+    "uuid": "2a24db93-00dc-4dfb-b338-35c66154b6bf",
+    "title": "Pakicetus attocki",
+    "attribution": "Michael Tripoli",
+    "contributor": "Michael Tripoli",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "svg": "https://images.phylopic.org/images/2a24db93-00dc-4dfb-b338-35c66154b6bf/vector.svg",
+    "shows": [
+     "Pakicetus attocki",
+     "Pakicetus",
+     "Pakicetidae",
+     "Archaeoceti"
+    ],
+    "page": "https://www.phylopic.org/images/2a24db93-00dc-4dfb-b338-35c66154b6bf"
+   },
+   {
+    "uuid": "c1cbc4b7-1d87-4461-a818-6d3a23feb7d6",
+    "title": "Pakicetus",
+    "attribution": "Conty",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/c1cbc4b7-1d87-4461-a818-6d3a23feb7d6/vector.svg",
+    "shows": [
+     "Pakicetus",
+     "Pakicetidae",
+     "Archaeoceti"
+    ],
+    "page": "https://www.phylopic.org/images/c1cbc4b7-1d87-4461-a818-6d3a23feb7d6"
+   }
+  ]
+ },
+ "ambulocetus": {
+  "match": "Ambulocetus natans",
+  "images": [
+   {
+    "uuid": "efa0966c-65ca-433e-9e95-e4e18c15c790",
+    "title": "Ambulocetus natans",
+    "attribution": "Conty (vectorized by T. Michael Keesey)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/efa0966c-65ca-433e-9e95-e4e18c15c790/vector.svg",
+    "shows": [
+     "Ambulocetus natans",
+     "Ambulocetidae",
+     "Ambulocetoidea"
+    ],
+    "page": "https://www.phylopic.org/images/efa0966c-65ca-433e-9e95-e4e18c15c790"
+   },
+   {
+    "uuid": "70382e3e-de05-49da-a542-ba9c13ff4bfd",
+    "title": "Ambulocetus natans",
+    "attribution": "Nobu Tamura",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/70382e3e-de05-49da-a542-ba9c13ff4bfd/vector.svg",
+    "shows": [
+     "Ambulocetus natans",
+     "Ambulocetidae",
+     "Ambulocetoidea"
+    ],
+    "page": "https://www.phylopic.org/images/70382e3e-de05-49da-a542-ba9c13ff4bfd"
+   }
+  ]
+ },
+ "basilosaurus": {
+  "match": "Basilosaurus cetoides",
+  "images": [
+   {
+    "uuid": "77ccce85-0e91-4900-ab2b-761f94eee88c",
+    "title": "Basilosaurus cetoides",
+    "attribution": "Conty",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/77ccce85-0e91-4900-ab2b-761f94eee88c/vector.svg",
+    "shows": [
+     "Basilosaurus cetoides"
+    ],
+    "page": "https://www.phylopic.org/images/77ccce85-0e91-4900-ab2b-761f94eee88c"
+   }
+  ]
+ },
+ "blue-whale": {
+  "match": "Balaenoptera musculus",
+  "images": [
+   {
+    "uuid": "6ca9f0b7-cacb-45cc-9229-1b672d55b15b",
+    "title": "Balaenoptera musculus",
+    "attribution": null,
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/6ca9f0b7-cacb-45cc-9229-1b672d55b15b/vector.svg",
+    "shows": [
+     "Balaenoptera musculus"
+    ],
+    "page": "https://www.phylopic.org/images/6ca9f0b7-cacb-45cc-9229-1b672d55b15b"
+   },
+   {
+    "uuid": "69855d40-36ce-445b-bd8f-90cc7d0cca96",
+    "title": "Balaenoptera musculus",
+    "attribution": "Scott Hartman",
+    "contributor": "Scott Hartman",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/69855d40-36ce-445b-bd8f-90cc7d0cca96/vector.svg",
+    "shows": [
+     "Balaenoptera musculus",
+     "Balaenoptera (Rorqualus)"
+    ],
+    "page": "https://www.phylopic.org/images/69855d40-36ce-445b-bd8f-90cc7d0cca96"
+   },
+   {
+    "uuid": "16969246-31e0-48e3-90ff-cad9a8746073",
+    "title": "Balaenoptera musculus",
+    "attribution": "Chris huh",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "svg": "https://images.phylopic.org/images/16969246-31e0-48e3-90ff-cad9a8746073/vector.svg",
+    "shows": [
+     "Balaenoptera musculus",
+     "Balaenoptera (Rorqualus)"
+    ],
+    "page": "https://www.phylopic.org/images/16969246-31e0-48e3-90ff-cad9a8746073"
+   }
+  ]
+ },
+ "australopithecus": {
+  "match": "Australopithecus afarensis",
+  "images": [
+   {
+    "uuid": "6fcfb4dd-14de-4449-8f99-c84d910dcc20",
+    "title": "Praeanthropus afarensis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/6fcfb4dd-14de-4449-8f99-c84d910dcc20/vector.svg",
+    "shows": [
+     "Praeanthropus afarensis",
+     "Hominina"
+    ],
+    "page": "https://www.phylopic.org/images/6fcfb4dd-14de-4449-8f99-c84d910dcc20"
+   },
+   {
+    "uuid": "3489af6e-6c97-41a4-b3de-697b680c902a",
+    "title": "Praeanthropus afarensis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/3489af6e-6c97-41a4-b3de-697b680c902a/vector.svg",
+    "shows": [
+     "Praeanthropus afarensis",
+     "Hominina"
+    ],
+    "page": "https://www.phylopic.org/images/3489af6e-6c97-41a4-b3de-697b680c902a"
+   }
+  ]
+ },
+ "neanderthal": {
+  "match": "Homo neanderthalensis",
+  "images": [
+   {
+    "uuid": "e547cd01-7dd1-495b-8239-52cf9971a609",
+    "title": "Homo neanderthalensis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/e547cd01-7dd1-495b-8239-52cf9971a609/vector.svg",
+    "shows": [
+     "Homo neanderthalensis"
+    ],
+    "page": "https://www.phylopic.org/images/e547cd01-7dd1-495b-8239-52cf9971a609"
+   },
+   {
+    "uuid": "312a3222-7e8d-4fe0-91e7-2923dde20389",
+    "title": "Homo neanderthalensis neanderthalensis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/312a3222-7e8d-4fe0-91e7-2923dde20389/vector.svg",
+    "shows": [
+     "Homo neanderthalensis neanderthalensis",
+     "Homo neanderthalensis"
+    ],
+    "page": "https://www.phylopic.org/images/312a3222-7e8d-4fe0-91e7-2923dde20389"
+   },
+   {
+    "uuid": "3e518f46-2679-4a66-a7be-6d65d25ea98b",
+    "title": "Homo neanderthalensis neanderthalensis",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "svg": "https://images.phylopic.org/images/3e518f46-2679-4a66-a7be-6d65d25ea98b/vector.svg",
+    "shows": [
+     "Homo neanderthalensis neanderthalensis",
+     "Homo neanderthalensis"
+    ],
+    "page": "https://www.phylopic.org/images/3e518f46-2679-4a66-a7be-6d65d25ea98b"
+   }
+  ]
+ },
+ "chimpanzee": {
+  "match": "Pan troglodytes",
+  "images": [
+   {
+    "uuid": "7133ab33-cc79-4d7c-9656-48717359abb4",
+    "title": "Pan troglodytes",
+    "attribution": "Jonathan Lawley",
+    "contributor": "Jonathan Lawley",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/7133ab33-cc79-4d7c-9656-48717359abb4/vector.svg",
+    "shows": [
+     "Pan troglodytes"
+    ],
+    "page": "https://www.phylopic.org/images/7133ab33-cc79-4d7c-9656-48717359abb4"
+   },
+   {
+    "uuid": "34f93016-ee49-428c-8504-c7c4739232bc",
+    "title": "Pan troglodytes",
+    "attribution": "Kai R. Caspar",
+    "contributor": "Kai Caspar",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/34f93016-ee49-428c-8504-c7c4739232bc/vector.svg",
+    "shows": [
+     "Pan troglodytes",
+     "Pan"
+    ],
+    "page": "https://www.phylopic.org/images/34f93016-ee49-428c-8504-c7c4739232bc"
+   },
+   {
+    "uuid": "2f7da8c8-897a-445e-b003-b3955ad08850",
+    "title": "Pan troglodytes",
+    "attribution": "T. Michael Keesey (vectorization) and Tony Hisgett (photography)",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/licenses/by/3.0/",
+    "svg": "https://images.phylopic.org/images/2f7da8c8-897a-445e-b003-b3955ad08850/vector.svg",
+    "shows": [
+     "Pan troglodytes"
+    ],
+    "page": "https://www.phylopic.org/images/2f7da8c8-897a-445e-b003-b3955ad08850"
+   }
+  ]
+ },
+ "human": {
+  "match": "Homo sapiens",
+  "images": [
+   {
+    "uuid": "2b4c32f6-99d0-43ba-9180-8013aa5bccd2",
+    "title": "Homo sapiens sapiens",
+    "attribution": "T. Michael Keesey",
+    "contributor": "T. Michael Keesey",
+    "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "svg": "https://images.phylopic.org/images/2b4c32f6-99d0-43ba-9180-8013aa5bccd2/vector.svg",
+    "page": "https://www.phylopic.org/images/2b4c32f6-99d0-43ba-9180-8013aa5bccd2"
+   }
+  ]
+ }
+}

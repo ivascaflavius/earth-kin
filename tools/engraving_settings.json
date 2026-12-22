@@ -1,0 +1,171 @@
+{
+ "default": {
+  "cap": 42
+ },
+ "species": {
+  "amborella": {
+   "cap": 9
+  },
+  "archaefructus": {
+   "cap": 9
+  },
+  "archaeopteris": {
+   "cap": 9
+  },
+  "bakers-yeast": {
+   "cap": 9
+  },
+  "bangiomorpha": {
+   "cap": 9
+  },
+  "bracken": {
+   "cap": 9
+  },
+  "bread-mould": {
+   "cap": 9
+  },
+  "charnia": {
+   "cap": 9
+  },
+  "chlamydomonas": {
+   "cap": 9
+  },
+  "chytrid": {
+   "cap": 9
+  },
+  "cooksonia": {
+   "cap": 9
+  },
+  "fly-agaric": {
+   "cap": 9
+  },
+  "flying-fox": {
+   "cap": 9
+  },
+  "fruit-fly": {
+   "cap": 9
+  },
+  "giant-kelp": {
+   "cap": 9
+  },
+  "giant-sequoia": {
+   "cap": 9
+  },
+  "ginkgo": {
+   "cap": 9
+  },
+  "glossopteris": {
+   "cap": 9
+  },
+  "honeybee": {
+   "cap": 9
+  },
+  "horsetail": {
+   "cap": 9
+  },
+  "kelp": {
+   "cap": 9
+  },
+  "lepidodendron": {
+   "cap": 9
+  },
+  "liverwort": {
+   "cap": 9
+  },
+  "meganeura": {
+   "cap": 9
+  },
+  "monarch": {
+   "cap": 9
+  },
+  "oak": {
+   "cap": 9
+  },
+  "paleopyrenomycites": {
+   "cap": 9
+  },
+  "penicillium": {
+   "cap": 9
+  },
+  "rhynia": {
+   "cap": 9
+  },
+  "root-fungus": {
+   "cap": 9
+  },
+  "sago-cycad": {
+   "cap": 9
+  },
+  "staghorn-coral": {
+   "cap": 9
+  },
+  "starfish": {
+   "cap": 9
+  },
+  "stonewort": {
+   "cap": 9
+  },
+  "sunflower": {
+   "cap": 9
+  },
+  "wheat": {
+   "cap": 9
+  },
+  "dimetrodon": {
+   "thin": [
+    [
+     [
+      0.17,
+      0.66
+     ],
+     [
+      0.17,
+      0.1
+     ],
+     [
+      0.35,
+      -0.05
+     ],
+     [
+      0.56,
+      0.15
+     ],
+     [
+      0.56,
+      0.66
+     ],
+     [
+      0.36,
+      0.6
+     ]
+    ]
+   ]
+  },
+  "spinosaurus": {
+   "thin": [
+    [
+     [
+      0.2,
+      0.46
+     ],
+     [
+      0.17,
+      0.05
+     ],
+     [
+      0.5,
+      0.05
+     ],
+     [
+      0.53,
+      0.52
+     ],
+     [
+      0.36,
+      0.44
+     ]
+    ]
+   ]
+  }
+ }
+}

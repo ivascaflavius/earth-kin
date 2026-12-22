@@ -1,0 +1,6133 @@
+{
+ "status": "Species list approved 2026-12-22. Dates and tree shape are still a draft",
+ "unit": "Ma",
+ "note": "first/last are [older bound, younger bound] of the oldest/youngest record. splitKind says what split lo/hi are: interval95, calibration, points, combined, or derived (limits only: draw these faint, never as a date). null = no source read yet. conf is for a person to set.",
+ "nodes": [
+  {
+   "id": "life",
+   "parent": null,
+   "name": "Life",
+   "common": "All life",
+   "split": {
+    "mean": null,
+    "lo": 4477,
+    "hi": 4519
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "LUCA, joint 95% credibility interval (Results). Older than most other estimates: treat as debated",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "bacteria",
+   "parent": "life",
+   "name": "Bacteria",
+   "common": "Bacteria",
+   "split": {
+    "mean": null,
+    "lo": 4050,
+    "hi": 4490
+   },
+   "src": [
+    "mahendrarajah-2023"
+   ],
+   "conf": null,
+   "splitBasis": "Last bacterial common ancestor, 4.49-4.05 Ga (Results)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "cyanobacteria",
+   "parent": "bacteria",
+   "name": "Cyanobacteria",
+   "common": "Cyanobacteria",
+   "split": {
+    "mean": null,
+    "lo": 1023,
+    "hi": 1947
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Crown Cyanobacteria (Discussion)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "prochlorococcus",
+   "parent": "cyanobacteria",
+   "name": "Prochlorococcus marinus",
+   "common": "Ocean cyanobacterium",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 771087,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "gloeomargarita",
+   "parent": "cyanobacteria",
+   "name": "Gloeomargarita lithophora",
+   "common": "Freshwater cyanobacterium",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 417894,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "proteobacteria",
+   "parent": "bacteria",
+   "name": "Proteobacteria",
+   "common": "Proteobacteria",
+   "split": {
+    "mean": null,
+    "lo": 2120,
+    "hi": 4490
+   },
+   "src": [
+    "mahendrarajah-2023"
+   ],
+   "conf": null,
+   "splitBasis": "Limits only, not an estimate: younger than crown Bacteria, older than the split of mitochondria from Alphaproteobacteria (2.58-2.12 Ga)",
+   "splitKind": "derived"
+  },
+  {
+   "id": "e-coli",
+   "parent": "proteobacteria",
+   "name": "Escherichia coli",
+   "common": "E. coli",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 474506,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "rickettsia",
+   "parent": "proteobacteria",
+   "name": "Rickettsia prowazekii",
+   "common": "Typhus bacterium",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 320599,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "bacillus",
+   "parent": "bacteria",
+   "name": "Bacillus subtilis",
+   "common": "Hay bacillus",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 1084928,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "streptomyces",
+   "parent": "bacteria",
+   "name": "Streptomyces coelicolor",
+   "common": "Soil streptomycete",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 102276,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "deinococcus",
+   "parent": "bacteria",
+   "name": "Deinococcus radiodurans",
+   "common": "Radiation-resistant bacterium",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 563955,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "thermotoga",
+   "parent": "bacteria",
+   "name": "Thermotoga maritima",
+   "common": "Hot-vent bacterium",
+   "tip": true,
+   "group": "Bacteria",
+   "status": "living",
+   "ott": 1044370,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "archaea-and-eukaryotes",
+   "parent": "life",
+   "name": null,
+   "common": "Archaea, including complex life",
+   "split": {
+    "mean": null,
+    "lo": 3370,
+    "hi": 3950
+   },
+   "src": [
+    "mahendrarajah-2023"
+   ],
+   "conf": null,
+   "splitBasis": "Last archaeal common ancestor, 3.95-3.37 Ga (Results)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "methanocaldococcus",
+   "parent": "archaea-and-eukaryotes",
+   "name": "Methanocaldococcus jannaschii",
+   "common": "Methane-making archaeon",
+   "tip": true,
+   "group": "Archaea",
+   "status": "living",
+   "ott": 44033,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "halobacterium",
+   "parent": "archaea-and-eukaryotes",
+   "name": "Halobacterium salinarum",
+   "common": "Salt-loving archaeon",
+   "tip": true,
+   "group": "Archaea",
+   "status": "living",
+   "ott": 33192,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "sulfolobus",
+   "parent": "archaea-and-eukaryotes",
+   "name": "Sulfolobus acidocaldarius",
+   "common": "Hot-spring archaeon",
+   "tip": true,
+   "group": "Archaea",
+   "status": "living",
+   "ott": 98118,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "asgard-and-eukaryotes",
+   "parent": "archaea-and-eukaryotes",
+   "name": null,
+   "common": "Asgard archaea and complex life",
+   "split": {
+    "mean": null,
+    "lo": 2190,
+    "hi": 3050
+   },
+   "src": [
+    "mahendrarajah-2023",
+    "kay-2026"
+   ],
+   "conf": null,
+   "splitBasis": "Debated: 2.67-2.19 Ga in this study, 3.05-2.79 Ga in kay-2026. Range covers both",
+   "splitKind": "combined"
+  },
+  {
+   "id": "asgard",
+   "parent": "asgard-and-eukaryotes",
+   "name": "Promethearchaeum syntrophicum",
+   "common": "Asgard archaeon",
+   "tip": true,
+   "group": "Archaea",
+   "status": "living",
+   "ott": null,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "eukaryota",
+   "parent": "asgard-and-eukaryotes",
+   "name": "Eukaryota",
+   "common": "Complex-celled life",
+   "split": {
+    "mean": null,
+    "lo": 1210,
+    "hi": 1842
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Crown Eukaryota (Discussion)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "giardia",
+   "parent": "eukaryota",
+   "name": "Giardia intestinalis",
+   "common": "Giardia",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 694358,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "euglena",
+   "parent": "eukaryota",
+   "name": "Euglena gracilis",
+   "common": "Euglena",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 1073327,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "coccolithophore",
+   "parent": "eukaryota",
+   "name": "Emiliania huxleyi",
+   "common": "Coccolithophore",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 695761,
+   "pbdb": "421517",
+   "first": [
+    0.291,
+    0.291
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Emiliania huxleyi",
+   "src": [
+    "bottner-2024"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     100.5,
+     93.9
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Emiliania"
+   },
+   "rangeBasis": "Known from 291,000 years ago to today in deep-sea mud (Results)"
+  },
+  {
+   "id": "sar",
+   "parent": "eukaryota",
+   "name": "SAR",
+   "common": "Kelps, ciliates and kin",
+   "split": {
+    "mean": null,
+    "lo": 1115,
+    "hi": 1645
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Discussion",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "giant-kelp",
+   "parent": "sar",
+   "name": "Macrocystis pyrifera",
+   "common": "Giant kelp",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 753585,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "alveolata",
+   "parent": "sar",
+   "name": "Alveolata",
+   "common": "Alveolates",
+   "split": null,
+   "src": [],
+   "conf": null
+  },
+  {
+   "id": "paramecium",
+   "parent": "alveolata",
+   "name": "Paramecium caudatum",
+   "common": "Slipper animalcule",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 568125,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "plasmodium",
+   "parent": "alveolata",
+   "name": "Plasmodium falciparum",
+   "common": "Malaria parasite",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 201128,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "archaeplastida",
+   "parent": "eukaryota",
+   "name": "Archaeplastida",
+   "common": "Plants and their algal kin",
+   "split": {
+    "mean": null,
+    "lo": 1118,
+    "hi": 1667
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Discussion",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "bangiomorpha",
+   "parent": "archaeplastida",
+   "name": "Bangiomorpha pubescens",
+   "common": "Bangiomorpha",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "extinct",
+   "ott": 5403474,
+   "pbdb": "462558",
+   "first": [
+    1047,
+    1047
+   ],
+   "last": [
+    1047,
+    1047
+   ],
+   "rangeOf": "Bangiomorpha pubescens",
+   "src": [
+    "taphonomy-2021"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     1200,
+     1000
+    ],
+    "last": [
+     1200,
+     1000
+    ],
+    "rangeOf": "Bangiomorpha pubescens"
+   },
+   "rangeBasis": "Hunting Formation, about 1047 Ma (Discussion)"
+  },
+  {
+   "id": "chloroplastida",
+   "parent": "archaeplastida",
+   "name": "Chloroplastida",
+   "common": "Green plants",
+   "split": {
+    "mean": null,
+    "lo": 669.9,
+    "hi": 972.4
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "chlamydomonas",
+   "parent": "chloroplastida",
+   "name": "Chlamydomonas reinhardtii",
+   "common": "Green alga",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 33153,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "streptophyta",
+   "parent": "chloroplastida",
+   "name": "Streptophyta",
+   "common": "Land plants and stoneworts",
+   "split": {
+    "mean": null,
+    "lo": 629.1,
+    "hi": 890.9
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "stonewort",
+   "parent": "streptophyta",
+   "name": "Chara braunii",
+   "common": "Stonewort",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 179069,
+   "pbdb": "98316",
+   "first": [
+    154.8,
+    143.1
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Chara",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "embryophyta",
+   "parent": "streptophyta",
+   "name": "Embryophyta",
+   "common": "Land plants",
+   "split": {
+    "mean": null,
+    "lo": 473.5,
+    "hi": 514.8
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "liverwort",
+   "parent": "embryophyta",
+   "name": "Marchantia polymorpha",
+   "common": "Common liverwort",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 56596,
+   "pbdb": "337904",
+   "first": [
+    72.2,
+    66
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Marchantia",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Older relatives are known from the Triassic, but none is placed in this genus."
+  },
+  {
+   "id": "vascular-total",
+   "parent": "embryophyta",
+   "name": null,
+   "common": "Vascular plants and early kin",
+   "split": {
+    "mean": null,
+    "lo": 431.2,
+    "hi": 450.8
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic; crown Tracheophyta. Cooksonia and Rhynia may sit just outside it",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "cooksonia",
+   "parent": "vascular-total",
+   "name": "Cooksonia pertoni",
+   "common": "Cooksonia",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": 7718404,
+   "pbdb": "391162",
+   "first": [
+    430.6,
+    426.7
+   ],
+   "last": [
+    419.62,
+    413.02
+   ],
+   "rangeOf": "Cooksonia pertoni",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Archaeplastida"
+   ]
+  },
+  {
+   "id": "rhynia",
+   "parent": "vascular-total",
+   "name": "Rhynia gwynne-vaughanii",
+   "common": "Rhynia",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "414039",
+   "first": [
+    409.3,
+    404.9
+   ],
+   "last": [
+    409.3,
+    404.9
+   ],
+   "rangeOf": "Rhynia, from the Rhynie Chert only",
+   "src": [
+    "strullu-2023"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     413.02,
+     410.62
+    ],
+    "last": [
+     413.02,
+     410.62
+    ],
+    "rangeOf": "Rhynia"
+   },
+   "rangeBasis": "Rhynie Chert dated 407.1 +/- 2.2 Ma (Results)",
+   "placementUnchecked": [
+    "Archaeplastida"
+   ]
+  },
+  {
+   "id": "lepidodendron",
+   "parent": "vascular-total",
+   "name": "Lepidodendron aculeatum",
+   "common": "Scale tree",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": 5154630,
+   "pbdb": "125630",
+   "first": [
+    330.3,
+    316.9
+   ],
+   "last": [
+    309.8,
+    298.9
+   ],
+   "rangeOf": "Lepidodendron aculeatum",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "euphyllophyta",
+   "parent": "vascular-total",
+   "name": "Euphyllophyta",
+   "common": "Ferns and seed plants",
+   "split": {
+    "mean": null,
+    "lo": 402.2,
+    "hi": 437.6
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ferns-horsetails",
+   "parent": "euphyllophyta",
+   "name": null,
+   "common": "Ferns and horsetails",
+   "split": {
+    "mean": null,
+    "lo": 384.9,
+    "hi": 411.5
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "horsetail",
+   "parent": "ferns-horsetails",
+   "name": "Equisetum arvense",
+   "common": "Field horsetail",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 718999,
+   "pbdb": "448712",
+   "first": [
+    358.86,
+    323.4
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Equisetum arvense",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. The only record under this name is Mississippian, which looks like a mistake but is not confirmed."
+  },
+  {
+   "id": "bracken",
+   "parent": "ferns-horsetails",
+   "name": "Pteridium aquilinum",
+   "common": "Bracken",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 195639,
+   "pbdb": "319937",
+   "first": [
+    55,
+    55
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Pteridium (genus)",
+   "src": [
+    "dinan-2023"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     23.04,
+     13.82
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Pteridium"
+   },
+   "rangeBasis": "Genus has a fossil record of more than 55 million years (Discussion, in passing). The database only goes back to 23 Ma"
+  },
+  {
+   "id": "lignophytes",
+   "parent": "euphyllophyta",
+   "name": null,
+   "common": "Seed plants and Archaeopteris",
+   "split": {
+    "mean": null,
+    "lo": 382.31,
+    "hi": 437.6
+   },
+   "src": [
+    "guo-2023",
+    "ics-chart",
+    "lu-2019",
+    "morris-2018",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than archaeopteris, younger than the branch euphyllophyta"
+  },
+  {
+   "id": "archaeopteris",
+   "parent": "lignophytes",
+   "name": "Archaeopteris",
+   "common": "Archaeopteris",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": 4738368,
+   "pbdb": "249678",
+   "first": [
+    387.95,
+    382.31
+   ],
+   "last": [
+    365.2,
+    358.86
+   ],
+   "rangeOf": "Archaeopteris",
+   "src": [
+    "guo-2023",
+    "lu-2019",
+    "ics-chart",
+    "pbdb"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     387.95,
+     383.4
+    ],
+    "last": [
+     365.2,
+     358.86
+    ],
+    "rangeOf": "Archaeopteris"
+   },
+   "rangeBasis": "Givetian (Introduction) to Famennian (lu-2019, Discussion); stage limits from the ICS chart, last bound from the database",
+   "placementUnchecked": [
+    "Euphyllophyta"
+   ]
+  },
+  {
+   "id": "spermatophyta",
+   "parent": "lignophytes",
+   "name": "Spermatophyta",
+   "common": "Seed plants",
+   "split": {
+    "mean": null,
+    "lo": 330.9,
+    "hi": 365.0
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "glossopteris",
+   "parent": "spermatophyta",
+   "name": "Glossopteris",
+   "common": "Glossopteris",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": 5154238,
+   "pbdb": "157151",
+   "first": [
+    300,
+    300
+   ],
+   "last": [
+    252.6,
+    252.3
+   ],
+   "rangeOf": "Glossopteris",
+   "src": [
+    "prevec-2022",
+    "fielding-2019"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     315.2,
+     298.9
+    ],
+    "last": [
+     161.5,
+     143.1
+    ],
+    "rangeOf": "Glossopteris"
+   },
+   "rangeBasis": "From about 300 Ma (Introduction) to its collapse before 252.3 Ma (fielding-2019, Abstract). The later records in the database are not used",
+   "placementUnchecked": [
+    "Spermatophyta",
+    "Euphyllophyta"
+   ]
+  },
+  {
+   "id": "acrogymnospermae",
+   "parent": "spermatophyta",
+   "name": "Acrogymnospermae",
+   "common": "Living gymnosperms",
+   "split": {
+    "mean": null,
+    "lo": 308.4,
+    "hi": 337.2
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "sago-cycad",
+   "parent": "acrogymnospermae",
+   "name": "Cycas revoluta",
+   "common": "Sago cycad",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 99246,
+   "pbdb": "344467",
+   "first": [
+    48.07,
+    37.71
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Cycas",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Early Cenozoic leaves from China have been placed in the genus, but that is doubted."
+  },
+  {
+   "id": "ginkgo",
+   "parent": "acrogymnospermae",
+   "name": "Ginkgo biloba",
+   "common": "Ginkgo",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 994084,
+   "pbdb": "55067",
+   "first": [
+    170,
+    170
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Ginkgo (genus)",
+   "src": [
+    "ferrer-2023"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     251.902,
+     250.8
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Ginkgo"
+   },
+   "rangeBasis": "Genus at least from the Jurassic, 170 Ma (Introduction, in passing)"
+  },
+  {
+   "id": "giant-sequoia",
+   "parent": "acrogymnospermae",
+   "name": "Sequoiadendron giganteum",
+   "common": "Giant sequoia",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 810380,
+   "pbdb": "396373",
+   "first": [
+    83.6,
+    72.2
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Sequoiadendron",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "magnoliopsida",
+   "parent": "spermatophyta",
+   "name": "Magnoliopsida",
+   "common": "Flowering plants",
+   "split": {
+    "mean": null,
+    "lo": 197.5,
+    "hi": 246.5
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "archaefructus",
+   "parent": "magnoliopsida",
+   "name": "Archaefructus liaoningensis",
+   "common": "Archaefructus",
+   "tip": true,
+   "group": "Plants",
+   "status": "extinct",
+   "ott": 3882638,
+   "pbdb": "52853",
+   "first": [
+    125,
+    125
+   ],
+   "last": [
+    125,
+    125
+   ],
+   "rangeOf": "Archaefructus",
+   "src": [
+    "zeng-2014"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     125.77,
+     121.4
+    ],
+    "last": [
+     125.77,
+     121.4
+    ],
+    "rangeOf": "Archaefructus liaoningensis"
+   },
+   "rangeBasis": "About 125 Ma (Introduction)"
+  },
+  {
+   "id": "amborella",
+   "parent": "magnoliopsida",
+   "name": "Amborella trichopoda",
+   "common": "Amborella",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 303950,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "mesangiospermae",
+   "parent": "magnoliopsida",
+   "name": "Mesangiospermae",
+   "common": "Most flowering plants",
+   "split": {
+    "mean": null,
+    "lo": 139.5,
+    "hi": 180.4
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "wheat",
+   "parent": "mesangiospermae",
+   "name": "Triticum aestivum",
+   "common": "Bread wheat",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 31926,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "eudicotyledons",
+   "parent": "mesangiospermae",
+   "name": "eudicotyledons",
+   "common": "Eudicots",
+   "split": {
+    "mean": null,
+    "lo": 119.7,
+    "hi": 125.0
+   },
+   "src": [
+    "morris-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "oak",
+   "parent": "eudicotyledons",
+   "name": "Quercus robur",
+   "common": "English oak",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 239659,
+   "pbdb": "511516",
+   "first": [
+    56,
+    56
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Quercus (genus)",
+   "src": [
+    "kremer-2020"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     11.63,
+     5.333
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Quercus robur"
+   },
+   "rangeBasis": "Fossil pollen from the Paleocene-Eocene boundary, 56 Ma (Introduction). For the genus, not English oak itself"
+  },
+  {
+   "id": "sunflower",
+   "parent": "eudicotyledons",
+   "name": "Helianthus annuus",
+   "common": "Sunflower",
+   "tip": true,
+   "group": "Plants",
+   "status": "living",
+   "ott": 515712,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "amoebozoa",
+   "parent": "eukaryota",
+   "name": "Amoebozoa",
+   "common": "Amoebas and slime moulds",
+   "split": {
+    "mean": null,
+    "lo": 1045,
+    "hi": 1795
+   },
+   "src": [
+    "amoebozoa-2025"
+   ],
+   "conf": null,
+   "splitBasis": "Origin of Amoebozoa, 95% HPD across analyses (Results); means 1607-1298",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "amoeba",
+   "parent": "amoebozoa",
+   "name": "Amoeba proteus",
+   "common": "Giant amoeba",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 68587,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "dictyostelium",
+   "parent": "amoebozoa",
+   "name": "Dictyostelium discoideum",
+   "common": "Social amoeba",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 160850,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "opisthokonta",
+   "parent": "eukaryota",
+   "name": "Opisthokonta",
+   "common": "Animals, fungi and kin",
+   "split": {
+    "mean": null,
+    "lo": 1125,
+    "hi": 1707
+   },
+   "src": [
+    "betts-2018"
+   ],
+   "conf": null,
+   "splitBasis": "Discussion",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "fungi",
+   "parent": "opisthokonta",
+   "name": "Fungi",
+   "common": "Fungi",
+   "split": {
+    "mean": null,
+    "lo": 896,
+    "hi": 1401
+   },
+   "src": [
+    "fungi-2025"
+   ],
+   "conf": null,
+   "splitBasis": "Crown Fungi (Abstract)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "chytrid",
+   "parent": "fungi",
+   "name": "Batrachochytrium dendrobatidis",
+   "common": "Frog-killing chytrid",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 858873,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "mucoromycota",
+   "parent": "fungi",
+   "name": null,
+   "common": "Root-partner fungi and pin moulds",
+   "split": {
+    "mean": null,
+    "lo": 678,
+    "hi": 1213
+   },
+   "src": [
+    "fungi-2025"
+   ],
+   "conf": null,
+   "splitBasis": "Results",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "root-fungus",
+   "parent": "mucoromycota",
+   "name": "Rhizophagus irregularis",
+   "common": "Root-partner fungus",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 403130,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "bread-mould",
+   "parent": "mucoromycota",
+   "name": "Rhizopus stolonifer",
+   "common": "Black bread mould",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 219837,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "dikarya",
+   "parent": "fungi",
+   "name": "Dikarya",
+   "common": "Mushrooms, yeasts and moulds",
+   "split": {
+    "mean": null,
+    "lo": 701,
+    "hi": 1114
+   },
+   "src": [
+    "fungi-2025",
+    "garnica-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Results. Debated: garnica-2016 gives 452-638, mean 493",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "fly-agaric",
+   "parent": "dikarya",
+   "name": "Amanita muscaria",
+   "common": "Fly agaric",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 75257,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "ascomycota",
+   "parent": "dikarya",
+   "name": "Ascomycota",
+   "common": "Sac fungi",
+   "split": {
+    "mean": null,
+    "lo": 577,
+    "hi": 940
+   },
+   "src": [
+    "fungi-2025"
+   ],
+   "conf": null,
+   "splitBasis": "Results",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "bakers-yeast",
+   "parent": "ascomycota",
+   "name": "Saccharomyces cerevisiae",
+   "common": "Baker's yeast",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 356221,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "paleopyrenomycites",
+   "parent": "ascomycota",
+   "name": "Paleopyrenomycites devonicus",
+   "common": "Rhynie sac fungus",
+   "tip": true,
+   "group": "Fungi",
+   "status": "extinct",
+   "ott": 4114140,
+   "pbdb": null,
+   "first": null,
+   "last": null,
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists.",
+   "placementUnchecked": [
+    "Ascomycota",
+    "Dikarya"
+   ]
+  },
+  {
+   "id": "penicillium",
+   "parent": "ascomycota",
+   "name": "Penicillium rubens",
+   "common": "Penicillin mould",
+   "tip": true,
+   "group": "Fungi",
+   "status": "living",
+   "ott": 1034308,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "holozoa",
+   "parent": "opisthokonta",
+   "name": "Holozoa",
+   "common": "Animals and closest single-celled kin",
+   "split": {
+    "mean": null,
+    "lo": 649.8,
+    "hi": 1707
+   },
+   "src": [
+    "betts-2018",
+    "carlisle-2024",
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than metazoa, younger than the branch opisthokonta"
+  },
+  {
+   "id": "choanoflagellate",
+   "parent": "holozoa",
+   "name": "Monosiga brevicollis",
+   "common": "Choanoflagellate",
+   "tip": true,
+   "group": "Single-celled and algae",
+   "status": "living",
+   "ott": 281703,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "metazoa",
+   "parent": "holozoa",
+   "name": "Metazoa",
+   "common": "Animals",
+   "split": {
+    "mean": null,
+    "lo": 649.8,
+    "hi": 833.5
+   },
+   "src": [
+    "dosreis-2015",
+    "carlisle-2024"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD. Debated: carlisle-2024 gives 587-608 for the same split",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "comb-jelly",
+   "parent": "metazoa",
+   "name": "Mnemiopsis leidyi",
+   "common": "Sea walnut",
+   "tip": true,
+   "group": "Early animals",
+   "status": "living",
+   "ott": 161877,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "trichoplax",
+   "parent": "metazoa",
+   "name": "Trichoplax adhaerens",
+   "common": "Trichoplax",
+   "tip": true,
+   "group": "Early animals",
+   "status": "living",
+   "ott": 570365,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "charnia",
+   "parent": "metazoa",
+   "name": "Charnia masoni",
+   "common": "Charnia",
+   "tip": true,
+   "group": "Early animals",
+   "status": "extinct",
+   "ott": 4723168,
+   "pbdb": "121418",
+   "first": [
+    574.83,
+    573.51
+   ],
+   "last": [
+    570,
+    538.8
+   ],
+   "rangeOf": "Charnia",
+   "src": [
+    "pbdb",
+    "carlisle-2024"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     635,
+     538.8
+    ],
+    "last": [
+     570,
+     538.8
+    ],
+    "rangeOf": "Charnia masoni"
+   },
+   "rangeBasis": "Drook Formation, 574.17 +/- 0.66 Ma"
+  },
+  {
+   "id": "dickinsonia",
+   "parent": "metazoa",
+   "name": "Dickinsonia costata",
+   "common": "Dickinsonia",
+   "tip": true,
+   "group": "Early animals",
+   "status": "extinct",
+   "ott": 6372036,
+   "pbdb": "151850",
+   "first": [
+    567,
+    566
+   ],
+   "last": [
+    566,
+    538.8
+   ],
+   "rangeOf": "Dickinsonia",
+   "src": [
+    "whitesea-2026"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     635,
+     538.8
+    ],
+    "last": [
+     635,
+     538.8
+    ],
+    "rangeOf": "Dickinsonia costata"
+   },
+   "rangeBasis": "First appearance now about 567 to 566 Ma (Discussion). Last: some time before the end of the Ediacaran"
+  },
+  {
+   "id": "porifera",
+   "parent": "metazoa",
+   "name": "Porifera",
+   "common": "Sponges",
+   "split": {
+    "mean": null,
+    "lo": 509.7,
+    "hi": 833.5
+   },
+   "src": [
+    "carlisle-2024",
+    "dosreis-2015",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than archaeocyathus, younger than the branch metazoa"
+  },
+  {
+   "id": "sponge",
+   "parent": "porifera",
+   "name": "Amphimedon queenslandica",
+   "common": "Reef sponge",
+   "tip": true,
+   "group": "Early animals",
+   "status": "living",
+   "ott": 707499,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "archaeocyathus",
+   "parent": "porifera",
+   "name": "Archaeocyathus atlanticus",
+   "common": "Reef-building cup sponge",
+   "tip": true,
+   "group": "Early animals",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "376256",
+   "first": [
+    520,
+    509.7
+   ],
+   "last": [
+    516,
+    508.2
+   ],
+   "rangeOf": "Archaeocyathus atlanticus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "cnidaria",
+   "parent": "metazoa",
+   "name": "Cnidaria",
+   "common": "Jellyfish and corals",
+   "split": {
+    "mean": null,
+    "lo": 531.5,
+    "hi": 641.8
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "moon-jelly",
+   "parent": "cnidaria",
+   "name": "Aurelia aurita",
+   "common": "Moon jelly",
+   "tip": true,
+   "group": "Early animals",
+   "status": "living",
+   "ott": 404481,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "staghorn-coral",
+   "parent": "cnidaria",
+   "name": "Acropora millepora",
+   "common": "Staghorn coral",
+   "tip": true,
+   "group": "Early animals",
+   "status": "living",
+   "ott": 718262,
+   "pbdb": "178976",
+   "first": [
+    55.8,
+    55.8
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Acropora (genus)",
+   "src": [
+    "shinzato-2020"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     20.45,
+     15.98
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Acropora millepora"
+   },
+   "rangeBasis": "Oldest Acropora fossil used for dating, 55.8 Ma (Methods). For the genus, not this species"
+  },
+  {
+   "id": "bilateria",
+   "parent": "metazoa",
+   "name": "Bilateria",
+   "common": "Two-sided animals",
+   "split": {
+    "mean": null,
+    "lo": 595.7,
+    "hi": 688.3
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "kimberella",
+   "parent": "bilateria",
+   "name": "Kimberella quadrata",
+   "common": "Kimberella",
+   "tip": true,
+   "group": "Early animals",
+   "status": "extinct",
+   "ott": 6366134,
+   "pbdb": "151846",
+   "first": [
+    567,
+    566
+   ],
+   "last": [
+    566,
+    538.8
+   ],
+   "rangeOf": "Kimberella",
+   "src": [
+    "whitesea-2026"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     635,
+     538.8
+    ],
+    "last": [
+     635,
+     538.8
+    ],
+    "rangeOf": "Kimberella quadrata"
+   },
+   "rangeBasis": "First appearance now about 567 to 566 Ma (Discussion). Last: some time before the end of the Ediacaran",
+   "placementUnchecked": [
+    "Bilateria"
+   ]
+  },
+  {
+   "id": "protostomia",
+   "parent": "bilateria",
+   "name": "Protostomia",
+   "common": "Protostomes",
+   "split": {
+    "mean": null,
+    "lo": 578.1,
+    "hi": 653.1
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ecdysozoa",
+   "parent": "protostomia",
+   "name": "Ecdysozoa",
+   "common": "Moulting animals",
+   "split": {
+    "mean": null,
+    "lo": 566.5,
+    "hi": 628.9
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "hallucigenia",
+   "parent": "ecdysozoa",
+   "name": "Hallucigenia sparsa",
+   "common": "Hallucigenia",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 6372666,
+   "pbdb": "358348",
+   "first": [
+    521,
+    514.5
+   ],
+   "last": [
+    509.7,
+    505.3
+   ],
+   "rangeOf": "Hallucigenia sparsa",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "tardigrade",
+   "parent": "ecdysozoa",
+   "name": "Ramazzottius varieornatus",
+   "common": "Water bear",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 320817,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "arthropods-total",
+   "parent": "ecdysozoa",
+   "name": null,
+   "common": "Arthropods and early kin",
+   "split": {
+    "mean": null,
+    "lo": 530.8,
+    "hi": 628.9
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than arthropoda, younger than the branch ecdysozoa"
+  },
+  {
+   "id": "anomalocaris",
+   "parent": "arthropods-total",
+   "name": "Anomalocaris canadensis",
+   "common": "Anomalocaris",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 6520204,
+   "pbdb": "490825",
+   "first": [
+    509.7,
+    505.3
+   ],
+   "last": [
+    504.5,
+    497
+   ],
+   "rangeOf": "Anomalocaris canadensis",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "opabinia",
+   "parent": "arthropods-total",
+   "name": "Opabinia regalis",
+   "common": "Opabinia",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 7906305,
+   "pbdb": "490826",
+   "first": [
+    506.5,
+    504.5
+   ],
+   "last": [
+    506.5,
+    504.5
+   ],
+   "rangeOf": "Opabinia regalis",
+   "src": [
+    "pates-2022",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     509.7,
+     505.3
+    ],
+    "last": [
+     509.7,
+     505.3
+    ],
+    "rangeOf": "Opabinia regalis"
+   },
+   "rangeBasis": "Burgess Shale, Wuliuan (Figure 1); stage limits from the ICS chart"
+  },
+  {
+   "id": "arthropoda",
+   "parent": "arthropods-total",
+   "name": "Arthropoda",
+   "common": "Arthropods",
+   "split": {
+    "mean": null,
+    "lo": 530.8,
+    "hi": 560.7
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "trilobite",
+   "parent": "arthropoda",
+   "name": "Elrathia kingii",
+   "common": "Trilobite (Elrathia)",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 5131023,
+   "pbdb": "311126",
+   "first": [
+    506.5,
+    497
+   ],
+   "last": [
+    504.5,
+    497
+   ],
+   "rangeOf": "Elrathia kingi",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "chelicerata",
+   "parent": "arthropoda",
+   "name": "Chelicerata",
+   "common": "Spiders, horseshoe crabs, sea scorpions",
+   "split": {
+    "mean": null,
+    "lo": 415.7,
+    "hi": 526.3
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1: between the sea spider split (497.4-526.3) and the mite-spider split (415.7-492.5); horseshoe crab-spider split itself not in the table",
+   "splitKind": "combined"
+  },
+  {
+   "id": "horseshoe-crab",
+   "parent": "chelicerata",
+   "name": "Limulus polyphemus",
+   "common": "Atlantic horseshoe crab",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 511973,
+   "pbdb": "18931",
+   "first": [
+    83.6,
+    72.2
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Limulus (genus)",
+   "src": [
+    "lamsdell-2020",
+    "pbdb"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     83.6,
+     72.2
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Limulus"
+   },
+   "rangeBasis": "Limulus coffini is the only extinct species that surely belongs to the genus (Results); its age is from the database. An older claim of 148 Ma was moved to another genus"
+  },
+  {
+   "id": "eurypterus",
+   "parent": "chelicerata",
+   "name": "Eurypterus remipes",
+   "common": "Sea scorpion",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 5128465,
+   "pbdb": "109692",
+   "first": [
+    443.1,
+    422.7
+   ],
+   "last": [
+    422.7,
+    419.62
+   ],
+   "rangeOf": "Eurypterus remipes",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "garden-spider",
+   "parent": "chelicerata",
+   "name": "Araneus diadematus",
+   "common": "European garden spider",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 725241,
+   "pbdb": "257330",
+   "first": [
+    125.77,
+    121.4
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Araneus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "mandibulata",
+   "parent": "arthropoda",
+   "name": "Mandibulata",
+   "common": "Insects, crustaceans, millipedes",
+   "split": {
+    "mean": null,
+    "lo": 523.4,
+    "hi": 536.1
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "arthropleura",
+   "parent": "mandibulata",
+   "name": "Arthropleura armata",
+   "common": "Giant millipede",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 6164360,
+   "pbdb": "238292",
+   "first": [
+    318.7,
+    316.9
+   ],
+   "last": [
+    301.4,
+    300.3
+   ],
+   "rangeOf": "Arthropleura armata",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Mandibulata"
+   ]
+  },
+  {
+   "id": "pancrustacea",
+   "parent": "mandibulata",
+   "name": "Pancrustacea",
+   "common": "Insects and crustaceans",
+   "split": {
+    "mean": null,
+    "lo": 514.0,
+    "hi": 522.8
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "lobster",
+   "parent": "pancrustacea",
+   "name": "Homarus americanus",
+   "common": "American lobster",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 28247,
+   "pbdb": "216149",
+   "first": [
+    2.58,
+    0.0117
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Homarus americanus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "insecta",
+   "parent": "pancrustacea",
+   "name": "Insecta",
+   "common": "Insects",
+   "split": {
+    "mean": 401,
+    "lo": 384,
+    "hi": 418
+   },
+   "src": [
+    "wang-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Table of node ages, first model, 95% HPD: Pterygota, winged insects: the griffenfly joins here",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "meganeura",
+   "parent": "insecta",
+   "name": "Meganeura monyi",
+   "common": "Meganeura",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "extinct",
+   "ott": 6323921,
+   "pbdb": "175807",
+   "first": [
+    303.7,
+    298.9
+   ],
+   "last": [
+    303.7,
+    298.9
+   ],
+   "rangeOf": "Meganeura monyi",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "holometabola",
+   "parent": "insecta",
+   "name": "Holometabola",
+   "common": "Insects with a pupa",
+   "split": {
+    "mean": 354,
+    "lo": 329,
+    "hi": 378
+   },
+   "src": [
+    "wang-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Table of node ages, first model, 95% HPD: Holometabola",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "honeybee",
+   "parent": "holometabola",
+   "name": "Apis mellifera",
+   "common": "Western honeybee",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 461645,
+   "pbdb": "283625",
+   "first": [
+    35,
+    35
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Apis (genus)",
+   "src": [
+    "alqarni-2011"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     0.0117,
+     0
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Apis mellifera"
+   },
+   "rangeBasis": "Earliest sure Apis fossils, about 35 Ma (Introduction). For the genus, not the western honeybee itself"
+  },
+  {
+   "id": "beetles-flies-butterflies",
+   "parent": "holometabola",
+   "name": null,
+   "common": "Beetles, flies, butterflies",
+   "split": {
+    "mean": 341,
+    "lo": 317,
+    "hi": 365
+   },
+   "src": [
+    "wang-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Table of node ages, first model, 95% HPD: Neuropteroidea + Mecopterida",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ladybird",
+   "parent": "beetles-flies-butterflies",
+   "name": "Coccinella septempunctata",
+   "common": "Seven-spot ladybird",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 343294,
+   "pbdb": "400156",
+   "first": [
+    0.129,
+    0.0117
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Coccinella (Coccinella) septempunctata",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "flies-butterflies",
+   "parent": "beetles-flies-butterflies",
+   "name": null,
+   "common": "Flies and butterflies",
+   "split": {
+    "mean": 313,
+    "lo": 292,
+    "hi": 344
+   },
+   "src": [
+    "wang-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Table of node ages, first model, 95% HPD: Mecopterida",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "fruit-fly",
+   "parent": "flies-butterflies",
+   "name": "Drosophila melanogaster",
+   "common": "Fruit fly",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 505714,
+   "pbdb": "139428",
+   "first": [
+    27.3,
+    23.04
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Drosophila",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "monarch",
+   "parent": "flies-butterflies",
+   "name": "Danaus plexippus",
+   "common": "Monarch butterfly",
+   "tip": true,
+   "group": "Arthropods",
+   "status": "living",
+   "ott": 190091,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "lophotrochozoa",
+   "parent": "protostomia",
+   "name": "Lophotrochozoa",
+   "common": "Molluscs, worms, lamp shells",
+   "split": {
+    "mean": null,
+    "lo": 552.2,
+    "hi": 595.1
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD; annelid-mollusc split, lamp shells not sampled",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "earthworm",
+   "parent": "lophotrochozoa",
+   "name": "Lumbricus terrestris",
+   "common": "Common earthworm",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 316441,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "mollusca",
+   "parent": "lophotrochozoa",
+   "name": "Mollusca",
+   "common": "Molluscs",
+   "split": {
+    "mean": null,
+    "lo": 538.3,
+    "hi": 550.3
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "wiwaxia",
+   "parent": "mollusca",
+   "name": "Wiwaxia corrugata",
+   "common": "Wiwaxia",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "extinct",
+   "ott": 4987729,
+   "pbdb": "331618",
+   "first": [
+    515.3,
+    509.7
+   ],
+   "last": [
+    500.5,
+    497
+   ],
+   "rangeOf": "Wiwaxia corrugata",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "garden-snail",
+   "parent": "mollusca",
+   "name": "Cornu aspersum",
+   "common": "Garden snail",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 349699,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "oyster",
+   "parent": "mollusca",
+   "name": "Magallana gigas",
+   "common": "Pacific oyster",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 987409,
+   "pbdb": "16578",
+   "first": [
+    165.3,
+    161.5
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Crassostrea",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "cephalopoda",
+   "parent": "mollusca",
+   "name": "Cephalopoda",
+   "common": "Cephalopods",
+   "split": {
+    "mean": 415,
+    "lo": 182.9,
+    "hi": 550.3
+   },
+   "src": [
+    "dosreis-2015",
+    "pbdb",
+    "tanner-2017"
+   ],
+   "conf": null,
+   "splitBasis": "Nautilus-coleoid split at about 415 Ma (Introduction/Results). Interval not in the readable text, so lo and hi are derived bounds Limits only, not an estimate: older than ammonite, younger than the branch mollusca",
+   "splitKind": "derived"
+  },
+  {
+   "id": "nautilus",
+   "parent": "cephalopoda",
+   "name": "Nautilus pompilius",
+   "common": "Chambered nautilus",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 616359,
+   "pbdb": "113308",
+   "first": [
+    11.63,
+    5.333
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Nautilus pompilius",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "ammonites-coleoids",
+   "parent": "cephalopoda",
+   "name": null,
+   "common": "Ammonites, squid and octopuses",
+   "split": {
+    "mean": null,
+    "lo": 182.9,
+    "hi": 550.3
+   },
+   "src": [
+    "dosreis-2015",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than ammonite, younger than the branch mollusca"
+  },
+  {
+   "id": "ammonite",
+   "parent": "ammonites-coleoids",
+   "name": "Dactylioceras commune",
+   "common": "Ammonite (Dactylioceras)",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "extinct",
+   "ott": 4955062,
+   "pbdb": "527300",
+   "first": [
+    192.9,
+    182.9
+   ],
+   "last": [
+    181.3,
+    174.7
+   ],
+   "rangeOf": "Dactylioceras (Dactylioceras) commune",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "coleoidea",
+   "parent": "ammonites-coleoids",
+   "name": "Coleoidea",
+   "common": "Squid, octopuses, belemnites",
+   "split": {
+    "mean": null,
+    "lo": 72.2,
+    "hi": 550.3
+   },
+   "src": [
+    "dosreis-2015",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than belemnite, younger than the branch mollusca"
+  },
+  {
+   "id": "belemnite",
+   "parent": "coleoidea",
+   "name": "Belemnitella mucronata",
+   "common": "Belemnite (Belemnitella)",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "441140",
+   "first": [
+    83.6,
+    72.2
+   ],
+   "last": [
+    83.6,
+    72.2
+   ],
+   "rangeOf": "Belemnitella mucronata",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "octopus",
+   "parent": "coleoidea",
+   "name": "Octopus vulgaris",
+   "common": "Common octopus",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 110468,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "brachiopoda",
+   "parent": "lophotrochozoa",
+   "name": "Brachiopoda",
+   "common": "Lamp shells",
+   "split": {
+    "mean": null,
+    "lo": 382.31,
+    "hi": 595.1
+   },
+   "src": [
+    "dosreis-2015",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than mucrospirifer, younger than the branch lophotrochozoa"
+  },
+  {
+   "id": "lingula",
+   "parent": "brachiopoda",
+   "name": "Lingula anatina",
+   "common": "Lingula",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "living",
+   "ott": 1027439,
+   "pbdb": "26367",
+   "first": [
+    506.5,
+    504.5
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Lingula",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "mucrospirifer",
+   "parent": "brachiopoda",
+   "name": "Mucrospirifer mucronatus",
+   "common": "Winged brachiopod",
+   "tip": true,
+   "group": "Molluscs and relatives",
+   "status": "extinct",
+   "ott": 4163037,
+   "pbdb": "313900",
+   "first": [
+    393.47,
+    382.31
+   ],
+   "last": [
+    382.31,
+    372.15
+   ],
+   "rangeOf": "Mucrospirifer mucronatus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "deuterostomia",
+   "parent": "bilateria",
+   "name": "Deuterostomia",
+   "common": "Deuterostomes",
+   "split": {
+    "mean": null,
+    "lo": 587.2,
+    "hi": 662.3
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ambulacraria",
+   "parent": "deuterostomia",
+   "name": null,
+   "common": "Echinoderms and acorn worms",
+   "split": {
+    "mean": null,
+    "lo": 534.1,
+    "hi": 603.1
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "graptolite",
+   "parent": "ambulacraria",
+   "name": "Didymograptus murchisoni",
+   "common": "Graptolite (Didymograptus)",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "extinct",
+   "ott": 4940357,
+   "pbdb": "364799",
+   "first": [
+    469.4,
+    463.3
+   ],
+   "last": [
+    461,
+    458
+   ],
+   "rangeOf": "Didymograptus murchisoni",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "echinodermata",
+   "parent": "ambulacraria",
+   "name": "Echinodermata",
+   "common": "Echinoderms",
+   "split": {
+    "mean": null,
+    "lo": 509,
+    "hi": 549
+   },
+   "src": [
+    "benton-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Node 14, crown Echinodermata",
+   "splitKind": "calibration"
+  },
+  {
+   "id": "sea-urchin",
+   "parent": "echinodermata",
+   "name": "Strongylocentrotus purpuratus",
+   "common": "Purple sea urchin",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "living",
+   "ott": 564702,
+   "pbdb": "392117",
+   "first": [
+    5.333,
+    2.58
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Strongylocentrotus purpuratus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "starfish",
+   "parent": "echinodermata",
+   "name": "Asterias rubens",
+   "common": "Common starfish",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "living",
+   "ott": 721252,
+   "pbdb": "31411",
+   "first": [
+    201.4,
+    199.5
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Asterias",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "chordata",
+   "parent": "deuterostomia",
+   "name": "Chordata",
+   "common": "Chordates",
+   "split": {
+    "mean": null,
+    "lo": 555.4,
+    "hi": 635.7
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "pikaia",
+   "parent": "chordata",
+   "name": "Pikaia gracilens",
+   "common": "Pikaia",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "473168",
+   "first": [
+    509.7,
+    505.3
+   ],
+   "last": [
+    509.7,
+    505.3
+   ],
+   "rangeOf": "Pikaia gracilens",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "lancelet",
+   "parent": "chordata",
+   "name": "Branchiostoma lanceolatum",
+   "common": "Lancelet",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "living",
+   "ott": 801608,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "olfactores",
+   "parent": "chordata",
+   "name": null,
+   "common": "Sea squirts and vertebrates",
+   "split": {
+    "mean": null,
+    "lo": 516.3,
+    "hi": 600.0
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "sea-squirt",
+   "parent": "olfactores",
+   "name": "Ciona intestinalis",
+   "common": "Sea squirt",
+   "tip": true,
+   "group": "Echinoderms and early chordates",
+   "status": "living",
+   "ott": 744224,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "vertebrata",
+   "parent": "olfactores",
+   "name": "Vertebrata",
+   "common": "Vertebrates",
+   "split": {
+    "mean": null,
+    "lo": 459.3,
+    "hi": 533.8
+   },
+   "src": [
+    "dosreis-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Table 1, composite 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "haikouichthys",
+   "parent": "vertebrata",
+   "name": "Haikouichthys ercaicunensis",
+   "common": "Haikouichthys",
+   "tip": true,
+   "group": "Fish",
+   "status": "extinct",
+   "ott": 4143635,
+   "pbdb": "91609",
+   "first": [
+    518,
+    518
+   ],
+   "last": [
+    518,
+    518
+   ],
+   "rangeOf": "Haikouichthys ercaicunensis",
+   "src": [
+    "tihelka-2022",
+    "pbdb"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     521,
+     516
+    ],
+    "last": [
+     521,
+     516
+    ],
+    "rangeOf": "Haikouichthys ercaicunensis"
+   },
+   "rangeBasis": "Chengjiang biota, about 518 Ma (Introduction); the database places the species in its rock unit, the Yuanshan Formation"
+  },
+  {
+   "id": "sea-lamprey",
+   "parent": "vertebrata",
+   "name": "Petromyzon marinus",
+   "common": "Sea lamprey",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 227494,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "jawed-total",
+   "parent": "vertebrata",
+   "name": null,
+   "common": "Jawed vertebrates and armoured kin",
+   "split": {
+    "mean": null,
+    "lo": 439.0,
+    "hi": 533.8
+   },
+   "src": [
+    "dosreis-2015",
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than gnathostomata, younger than the branch vertebrata"
+  },
+  {
+   "id": "cephalaspis",
+   "parent": "jawed-total",
+   "name": "Cephalaspis lyelli",
+   "common": "Armoured jawless fish",
+   "tip": true,
+   "group": "Fish",
+   "status": "extinct",
+   "ott": 6139074,
+   "pbdb": "440403",
+   "first": [
+    419.62,
+    393.47
+   ],
+   "last": [
+    419.62,
+    393.47
+   ],
+   "rangeOf": "Cephalaspis lyelli",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "gnathostomata",
+   "parent": "jawed-total",
+   "name": "Gnathostomata",
+   "common": "Jawed vertebrates",
+   "split": {
+    "mean": 457.6,
+    "lo": 439.0,
+    "hi": 465.4
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Carcharodo and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "dunkleosteus",
+   "parent": "gnathostomata",
+   "name": "Dunkleosteus terrelli",
+   "common": "Dunkleosteus",
+   "tip": true,
+   "group": "Fish",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "421176",
+   "first": [
+    372.15,
+    358.86
+   ],
+   "last": [
+    372.15,
+    358.86
+   ],
+   "rangeOf": "Dunkleosteus terrelli",
+   "src": [
+    "engelman-2024",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     382.31,
+     358.86
+    ],
+    "last": [
+     382.31,
+     358.86
+    ],
+    "rangeOf": "Dunkleosteus terrelli"
+   },
+   "rangeBasis": "Famennian (Introduction); stage limits from the ICS chart",
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "lamniformes",
+   "parent": "gnathostomata",
+   "name": "Lamniformes",
+   "common": "Mackerel sharks",
+   "split": {
+    "mean": null,
+    "lo": 11.6,
+    "hi": 465.4
+   },
+   "src": [
+    "boessenecker-2019",
+    "irisarri-2017",
+    "pimiento-2014"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than megalodon, younger than the branch gnathostomata"
+  },
+  {
+   "id": "great-white",
+   "parent": "lamniformes",
+   "name": "Carcharodon carcharias",
+   "common": "Great white shark",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 554297,
+   "pbdb": "83174",
+   "first": [
+    5.333,
+    5.333
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Carcharodon carcharias",
+   "src": [
+    "whiteshark-2023",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     23.04,
+     15.98
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Carcharodon carcharias"
+   },
+   "rangeBasis": "Modern teeth appear around the Miocene-Pliocene transition (Abstract); boundary age from the ICS chart"
+  },
+  {
+   "id": "megalodon",
+   "parent": "lamniformes",
+   "name": "Otodus megalodon",
+   "common": "Megalodon",
+   "tip": true,
+   "group": "Fish",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "381671",
+   "first": [
+    15.9,
+    11.6
+   ],
+   "last": [
+    4.1,
+    3.2
+   ],
+   "rangeOf": "Otodus megalodon",
+   "src": [
+    "boessenecker-2019",
+    "pimiento-2014"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     66,
+     61.66
+    ],
+    "last": [
+     3.6,
+     0.34
+    ],
+    "rangeOf": "Otodus megalodon"
+   },
+   "rangeBasis": "First: middle Miocene, 15.9-11.6 Ma (pimiento-2014). Last: 3.6 Ma, estimates 4.1-3.2",
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "bony-vertebrates",
+   "parent": "gnathostomata",
+   "name": null,
+   "common": "Bony vertebrates",
+   "split": {
+    "mean": 449.1,
+    "lo": 431.0,
+    "hi": 461.9
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Danio_reri and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "actinopterygii",
+   "parent": "bony-vertebrates",
+   "name": "Actinopterygii",
+   "common": "Ray-finned fishes",
+   "split": {
+    "mean": null,
+    "lo": 59.7,
+    "hi": 297.3
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "Debated: two time trees in the same data set give 117 (60-191) and 277 (244-297) Ma for zebrafish and pufferfish. Range covers both.",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "zebrafish",
+   "parent": "actinopterygii",
+   "name": "Danio rerio",
+   "common": "Zebrafish",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 1005914,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "seahorse",
+   "parent": "actinopterygii",
+   "name": "Hippocampus hippocampus",
+   "common": "Short-snouted seahorse",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 630167,
+   "pbdb": "35862",
+   "first": [
+    12.8,
+    11.6
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Hippocampus (genus)",
+   "src": [
+    "li-2021",
+    "pbdb"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     12.8,
+     11.63
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Hippocampus"
+   },
+   "rangeBasis": "Youngest possible age of the oldest seahorse fossil 11.6 Ma (Methods); older bound from the database"
+  },
+  {
+   "id": "sarcopterygii",
+   "parent": "bony-vertebrates",
+   "name": "Sarcopterygii",
+   "common": "Lobe-finned vertebrates",
+   "split": {
+    "mean": 427.5,
+    "lo": 413.2,
+    "hi": 443.7
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Latimeria_ and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "coelacanth",
+   "parent": "sarcopterygii",
+   "name": "Latimeria chalumnae",
+   "common": "Coelacanth",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 773491,
+   "pbdb": "320869",
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists."
+  },
+  {
+   "id": "lungfish-tetrapods",
+   "parent": "sarcopterygii",
+   "name": null,
+   "common": "Lungfish and four-limbed animals",
+   "split": {
+    "mean": 412.0,
+    "lo": 407.6,
+    "hi": 418.9
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Neoceratod and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "lungfish",
+   "parent": "lungfish-tetrapods",
+   "name": "Neoceratodus forsteri",
+   "common": "Australian lungfish",
+   "tip": true,
+   "group": "Fish",
+   "status": "living",
+   "ott": 773500,
+   "pbdb": "194486",
+   "first": [
+    135,
+    135
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Neoceratodus (genus)",
+   "src": [
+    "bailes-2007"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     100.5,
+     93.9
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Neoceratodus forsteri"
+   },
+   "rangeBasis": "Genus known from the Lower Cretaceous, 135 Ma (Introduction, in passing). For the genus, not the living species"
+  },
+  {
+   "id": "tetrapodomorpha",
+   "parent": "lungfish-tetrapods",
+   "name": null,
+   "common": "Four-limbed animals and fish kin",
+   "split": {
+    "mean": null,
+    "lo": 372.15,
+    "hi": 418.9
+   },
+   "src": [
+    "ics-chart",
+    "irisarri-2017",
+    "lemberg-2021"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than tiktaalik, younger than the branch lungfish-tetrapods"
+  },
+  {
+   "id": "eusthenopteron",
+   "parent": "tetrapodomorpha",
+   "name": "Eusthenopteron foordi",
+   "common": "Eusthenopteron",
+   "tip": true,
+   "group": "Fish",
+   "status": "extinct",
+   "ott": 7667260,
+   "pbdb": "229325",
+   "first": [
+    382.31,
+    372.15
+   ],
+   "last": [
+    382.31,
+    372.15
+   ],
+   "rangeOf": "Eusthenopteron foordi",
+   "src": [
+    "doeland-2019",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     382.31,
+     372.15
+    ],
+    "last": [
+     382.31,
+     372.15
+    ],
+    "rangeOf": "Eusthenopteron foordi"
+   },
+   "rangeBasis": "Frasnian, Escuminac Formation (Methods); stage limits from the ICS chart"
+  },
+  {
+   "id": "elpistostegalia",
+   "parent": "tetrapodomorpha",
+   "name": null,
+   "common": "Tiktaalik and limbed animals",
+   "split": {
+    "mean": null,
+    "lo": 372.15,
+    "hi": 418.9
+   },
+   "src": [
+    "ics-chart",
+    "irisarri-2017",
+    "lemberg-2021"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than tiktaalik, younger than the branch lungfish-tetrapods"
+  },
+  {
+   "id": "tiktaalik",
+   "parent": "elpistostegalia",
+   "name": "Tiktaalik roseae",
+   "common": "Tiktaalik",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "77136",
+   "first": [
+    382.31,
+    372.15
+   ],
+   "last": [
+    382.31,
+    372.15
+   ],
+   "rangeOf": "Tiktaalik roseae",
+   "src": [
+    "lemberg-2021",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     382.31,
+     379
+    ],
+    "last": [
+     382.31,
+     372.15
+    ],
+    "rangeOf": "Tiktaalik roseae"
+   },
+   "rangeBasis": "Frasnian, about 375 Ma (Introduction); stage limits from the ICS chart",
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "limbed-1",
+   "parent": "elpistostegalia",
+   "name": null,
+   "common": "Limbed vertebrates",
+   "split": {
+    "mean": null,
+    "lo": 365,
+    "hi": 418.9
+   },
+   "src": [
+    "estefa-2021",
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than acanthostega, younger than the branch lungfish-tetrapods"
+  },
+  {
+   "id": "acanthostega",
+   "parent": "limbed-1",
+   "name": "Acanthostega gunnari",
+   "common": "Acanthostega",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "extinct",
+   "ott": 6158510,
+   "pbdb": "227000",
+   "first": [
+    365,
+    365
+   ],
+   "last": [
+    365,
+    365
+   ],
+   "rangeOf": "Acanthostega",
+   "src": [
+    "estefa-2021"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     372.15,
+     358.86
+    ],
+    "last": [
+     365.2,
+     358.86
+    ],
+    "rangeOf": "Acanthostega gunnari"
+   },
+   "rangeBasis": "365 million years old (Introduction)"
+  },
+  {
+   "id": "limbed-2",
+   "parent": "limbed-1",
+   "name": null,
+   "common": "Ichthyostega and later limbed vertebrates",
+   "split": {
+    "mean": null,
+    "lo": 360,
+    "hi": 418.9
+   },
+   "src": [
+    "irisarri-2017",
+    "strong-2025"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than ichthyostega, younger than the branch lungfish-tetrapods"
+  },
+  {
+   "id": "ichthyostega",
+   "parent": "limbed-2",
+   "name": "Ichthyostega stensioei",
+   "common": "Ichthyostega",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "extinct",
+   "ott": 6159263,
+   "pbdb": "229326",
+   "first": [
+    365,
+    360
+   ],
+   "last": [
+    365,
+    360
+   ],
+   "rangeOf": "Ichthyostega",
+   "src": [
+    "strong-2025"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     372.15,
+     358.86
+    ],
+    "last": [
+     372.15,
+     358.86
+    ],
+    "rangeOf": "Ichthyostega stensioei"
+   },
+   "rangeBasis": "About 360-365 Ma (Introduction)"
+  },
+  {
+   "id": "tetrapoda",
+   "parent": "limbed-2",
+   "name": "Tetrapoda",
+   "common": "Four-limbed vertebrates",
+   "split": {
+    "mean": 346.2,
+    "lo": 333.1,
+    "hi": 351.4
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Xenopus_tr and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "amphibia",
+   "parent": "tetrapoda",
+   "name": "Amphibia",
+   "common": "Amphibians",
+   "split": {
+    "mean": null,
+    "lo": 293.1,
+    "hi": 351.4
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than living-amphibians, younger than the branch tetrapoda"
+  },
+  {
+   "id": "eryops",
+   "parent": "amphibia",
+   "name": "Eryops megacephalus",
+   "common": "Eryops",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "extinct",
+   "ott": 4126334,
+   "pbdb": "70397",
+   "first": [
+    298.9,
+    290.1
+   ],
+   "last": [
+    283.3,
+    274.4
+   ],
+   "rangeOf": "Eryops megacephalus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "living-amphibians",
+   "parent": "amphibia",
+   "name": null,
+   "common": "Frogs and salamanders",
+   "split": {
+    "mean": 314.9,
+    "lo": 293.1,
+    "hi": 332.1
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Ambystoma_ and Rana_chens; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "axolotl",
+   "parent": "living-amphibians",
+   "name": "Ambystoma mexicanum",
+   "common": "Axolotl",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "living",
+   "ott": 984726,
+   "pbdb": "362458",
+   "first": [
+    37,
+    33.9
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Amblystoma",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "common-frog",
+   "parent": "living-amphibians",
+   "name": "Rana temporaria",
+   "common": "Common frog",
+   "tip": true,
+   "group": "Amphibians and early tetrapods",
+   "status": "living",
+   "ott": 14718,
+   "pbdb": "288767",
+   "first": [
+    5.333,
+    1.8
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Rana temporaria",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Early Miocene frogs from Germany belong to its species group, not surely to the species."
+  },
+  {
+   "id": "amniota",
+   "parent": "tetrapoda",
+   "name": "Amniota",
+   "common": "Amniotes",
+   "split": {
+    "mean": 316.6,
+    "lo": 299.0,
+    "hi": 330.1
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Gallus_gal and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "synapsida",
+   "parent": "amniota",
+   "name": "Synapsida",
+   "common": "Mammals and early kin",
+   "split": {
+    "mean": null,
+    "lo": 290.1,
+    "hi": 330.1
+   },
+   "src": [
+    "irisarri-2017",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than dimetrodon, younger than the branch amniota"
+  },
+  {
+   "id": "dimetrodon",
+   "parent": "synapsida",
+   "name": "Dimetrodon limbatus",
+   "common": "Dimetrodon",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4126330,
+   "pbdb": "344229",
+   "first": [
+    298.9,
+    290.1
+   ],
+   "last": [
+    283.3,
+    274.4
+   ],
+   "rangeOf": "Dimetrodon limbatus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "therapsida",
+   "parent": "synapsida",
+   "name": "Therapsida",
+   "common": "Therapsids",
+   "split": {
+    "mean": null,
+    "lo": 258.09,
+    "hi": 281.96
+   },
+   "src": [
+    "therapsid-2026"
+   ],
+   "conf": null,
+   "splitBasis": "Between Therapsida (275.54-281.96 in three analyses) and Cynodontia (258.09-259.37)",
+   "splitKind": "points"
+  },
+  {
+   "id": "lystrosaurus",
+   "parent": "therapsida",
+   "name": "Lystrosaurus murrayi",
+   "common": "Lystrosaurus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4126426,
+   "pbdb": "122595",
+   "first": [
+    259.857,
+    251.902
+   ],
+   "last": [
+    251.902,
+    247
+   ],
+   "rangeOf": "Lystrosaurus murrayi",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "cynodontia",
+   "parent": "therapsida",
+   "name": "Cynodontia",
+   "common": "Cynodonts",
+   "split": {
+    "mean": null,
+    "lo": 258.09,
+    "hi": 259.37
+   },
+   "src": [
+    "therapsid-2026"
+   ],
+   "conf": null,
+   "splitBasis": "Point estimates from two analyses; the paper gives no interval in its text",
+   "splitKind": "points"
+  },
+  {
+   "id": "thrinaxodon",
+   "parent": "cynodontia",
+   "name": "Thrinaxodon liorhinus",
+   "common": "Thrinaxodon",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4946130,
+   "pbdb": "144734",
+   "first": [
+    251.902,
+    247
+   ],
+   "last": [
+    251.902,
+    247
+   ],
+   "rangeOf": "Thrinaxodon liorhinus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "mammaliaformes",
+   "parent": "cynodontia",
+   "name": "Mammaliaformes",
+   "common": "Mammals and closest kin",
+   "split": {
+    "mean": null,
+    "lo": 202.8,
+    "hi": 259.37
+   },
+   "src": [
+    "irisarri-2017",
+    "therapsid-2026"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than mammalia, younger than the branch cynodontia"
+  },
+  {
+   "id": "morganucodon",
+   "parent": "mammaliaformes",
+   "name": "Morganucodon watsoni",
+   "common": "Morganucodon",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "203396",
+   "first": [
+    201.4,
+    192.9
+   ],
+   "last": [
+    201.4,
+    192.9
+   ],
+   "rangeOf": "Morganucodon watsoni",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "mammalia",
+   "parent": "mammaliaformes",
+   "name": "Mammalia",
+   "common": "Mammals",
+   "split": {
+    "mean": 254.7,
+    "lo": 202.8,
+    "hi": 290.8
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Ornithorhy and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "platypus",
+   "parent": "mammalia",
+   "name": "Ornithorhynchus anatinus",
+   "common": "Platypus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 962377,
+   "pbdb": "166835",
+   "first": [
+    3.8,
+    3.8
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Ornithorhynchus (a fragment named O. agilis)",
+   "src": [
+    "bino-2019"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     5.333,
+     2.58
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Ornithorhynchus anatinus"
+   },
+   "rangeBasis": "May be the oldest known record, about 3.8 Ma (Introduction)"
+  },
+  {
+   "id": "theria",
+   "parent": "mammalia",
+   "name": "Theria",
+   "common": "Marsupials and placentals",
+   "split": {
+    "mean": 214.5,
+    "lo": 168.9,
+    "hi": 257.1
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Macropus_e and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "red-kangaroo",
+   "parent": "theria",
+   "name": "Osphranter rufus",
+   "common": "Red kangaroo",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 897696,
+   "pbdb": "162528",
+   "first": [
+    2.58,
+    0.0117
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Macropus (Osphranter) rufus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "placentalia",
+   "parent": "theria",
+   "name": "Placentalia",
+   "common": "Placental mammals",
+   "split": {
+    "mean": 101.5,
+    "lo": 73.3,
+    "hi": 138.5
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Loxodonta_ and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "armadillo",
+   "parent": "placentalia",
+   "name": "Dasypus novemcinctus",
+   "common": "Nine-banded armadillo",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 796672,
+   "pbdb": "161184",
+   "first": [
+    0.4,
+    0.0117
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Dasypus (Dasypus) novemcinctus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "elephantidae",
+   "parent": "placentalia",
+   "name": "Elephantidae",
+   "common": "Elephants and mammoths",
+   "split": {
+    "mean": 7.6,
+    "lo": 6.6,
+    "hi": 8.8
+   },
+   "src": [
+    "rohland-2007"
+   ],
+   "conf": null,
+   "splitBasis": "African elephant against Asian elephant and mammoth, 95% interval",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "african-elephant",
+   "parent": "elephantidae",
+   "name": "Loxodonta africana",
+   "common": "African bush elephant",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 541936,
+   "pbdb": "157818",
+   "first": [
+    2.58,
+    0.0117
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Loxodonta africana",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "woolly-mammoth",
+   "parent": "elephantidae",
+   "name": "Mammuthus primigenius",
+   "common": "Woolly mammoth",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 106258,
+   "pbdb": "47880",
+   "first": [
+    0.8,
+    0.6
+   ],
+   "last": [
+    0.004,
+    0.004
+   ],
+   "rangeOf": "Mammuthus primigenius",
+   "src": [
+    "chang-2017",
+    "wrangel-2017"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     7.246,
+     2.58
+    ],
+    "last": [
+     0.0117,
+     0
+    ],
+    "rangeOf": "Mammuthus primigenius"
+   },
+   "rangeBasis": "Woolly features appear in Asia about 800-600 ka; last on Wrangel Island 4,000 years ago (wrangel-2017)"
+  },
+  {
+   "id": "boreoeutheria",
+   "parent": "placentalia",
+   "name": "Boreoeutheria",
+   "common": "Boreoeutherians",
+   "split": {
+    "mean": 90.9,
+    "lo": 65.7,
+    "hi": 122.3
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Canis_fami and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "euarchontoglires",
+   "parent": "boreoeutheria",
+   "name": "Euarchontoglires",
+   "common": "Primates, rodents and kin",
+   "split": {
+    "mean": 79.1,
+    "lo": 60.2,
+    "hi": 101.6
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Mus_muscul and Homo_sapie; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "house-mouse",
+   "parent": "euarchontoglires",
+   "name": "Mus musculus",
+   "common": "House mouse",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 542509,
+   "pbdb": "104205",
+   "first": [
+    2.58,
+    0.129
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Mus musculus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Known beside people in the Levant about 14,500 years ago. No readable source for the oldest wild fossil."
+  },
+  {
+   "id": "homininae",
+   "parent": "euarchontoglires",
+   "name": "Homininae",
+   "common": "Humans, chimpanzees and kin",
+   "split": {
+    "mean": null,
+    "lo": 6.5,
+    "hi": 10
+   },
+   "src": [
+    "benton-2015"
+   ],
+   "conf": null,
+   "splitBasis": "Node 87, chimpanzee-human",
+   "splitKind": "calibration"
+  },
+  {
+   "id": "chimpanzee",
+   "parent": "homininae",
+   "name": "Pan troglodytes",
+   "common": "Chimpanzee",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 417950,
+   "pbdb": "157891",
+   "first": [
+    0.5,
+    0.5
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Pan (teeth from Kenya)",
+   "src": [
+    "pan-2022"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": null,
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": null
+   },
+   "rangeBasis": "Kapthurin teeth, about 500,000 years (Discussion)"
+  },
+  {
+   "id": "hominina",
+   "parent": "homininae",
+   "name": "Hominina",
+   "common": "Human line",
+   "split": {
+    "mean": null,
+    "lo": 3.7,
+    "hi": 10
+   },
+   "src": [
+    "benton-2015",
+    "ekstrom-2025",
+    "ledi-2026"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than australopithecus, younger than the branch homininae"
+  },
+  {
+   "id": "australopithecus",
+   "parent": "hominina",
+   "name": "Australopithecus afarensis",
+   "common": "Australopithecus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 3607710,
+   "pbdb": "83055",
+   "first": [
+    3.7,
+    3.7
+   ],
+   "last": [
+    2.95,
+    2.95
+   ],
+   "rangeOf": "Australopithecus afarensis",
+   "src": [
+    "ekstrom-2025",
+    "ledi-2026"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     7.246,
+     5.333
+    ],
+    "last": [
+     3.6,
+     2.58
+    ],
+    "rangeOf": "Australopithecus afarensis"
+   },
+   "rangeBasis": "From about 3.7 Ma (Introduction, in passing); not known after 2.95 Ma (ledi-2026, Introduction)",
+   "placementUnchecked": [
+    "Hominina"
+   ]
+  },
+  {
+   "id": "homo",
+   "parent": "hominina",
+   "name": "Homo",
+   "common": "Humans",
+   "split": {
+    "mean": null,
+    "lo": 0.55,
+    "hi": 0.765
+   },
+   "src": [
+    "morocco-2026"
+   ],
+   "conf": null,
+   "splitBasis": "Last common ancestor of living people, Neanderthals and Denisovans, palaeogenetic range (Abstract)",
+   "splitKind": "points"
+  },
+  {
+   "id": "neanderthal",
+   "parent": "homo",
+   "name": "Homo neanderthalensis",
+   "common": "Neanderthal",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 83926,
+   "pbdb": "83087",
+   "first": [
+    0.43,
+    0.43
+   ],
+   "last": [
+    0.041,
+    0.0408
+   ],
+   "rangeOf": "Neanderthal line, including Sima de los Huesos",
+   "src": [
+    "neanderthal-2025"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     0.774,
+     0.129
+    ],
+    "last": [
+     0.129,
+     0.0117
+    ],
+    "rangeOf": "Homo neanderthalensis"
+   },
+   "rangeBasis": "Sima de los Huesos about 430 ka; late Neanderthals to 40.8 ka (Methods)",
+   "placementUnchecked": [
+    "Hominina"
+   ]
+  },
+  {
+   "id": "human",
+   "parent": "homo",
+   "name": "Homo sapiens",
+   "common": "Human",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 770315,
+   "pbdb": "83088",
+   "first": [
+    0.349,
+    0.281
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Homo sapiens",
+   "src": [
+    "mounier-2019"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     5.333,
+     0.774
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Homo sapiens"
+   },
+   "rangeBasis": "Jebel Irhoud, 315 +/- 34 ka (Table). Its place in our species is debated",
+   "placementUnchecked": [
+    "Hominina"
+   ]
+  },
+  {
+   "id": "laurasiatheria",
+   "parent": "boreoeutheria",
+   "name": "Laurasiatheria",
+   "common": "Bats, carnivores, hoofed mammals, whales",
+   "split": {
+    "mean": null,
+    "lo": 67.9,
+    "hi": 88.29
+   },
+   "src": [
+    "foley-2023"
+   ],
+   "conf": null,
+   "splitBasis": "95% interval over the splits between its orders, means 73.6-81.6 (Results)",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "flying-fox",
+   "parent": "laurasiatheria",
+   "name": "Pteropus vampyrus",
+   "common": "Large flying fox",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 448935,
+   "pbdb": null,
+   "first": null,
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": null,
+   "src": [],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "No dated fossil record under this name in the Paleobiology Database. This does not prove that none exists.",
+   "placementUnchecked": [
+    "Placentalia",
+    "Mammaliaformes",
+    "Cynodontia",
+    "Therapsida",
+    "Synapsida"
+   ]
+  },
+  {
+   "id": "horse",
+   "parent": "laurasiatheria",
+   "name": "Equus caballus",
+   "common": "Horse",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 1068218,
+   "pbdb": "46259",
+   "first": [
+    0.7,
+    0.6
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Equus ferus, the wild horse",
+   "src": [
+    "cirilli-2022"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     5.333,
+     2.58
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Equus caballus"
+   },
+   "rangeBasis": "First appears in western Eurasia about 0.7-0.6 Ma; no precise age available (species list)"
+  },
+  {
+   "id": "carnivora",
+   "parent": "laurasiatheria",
+   "name": "Carnivora",
+   "common": "Carnivores",
+   "split": {
+    "mean": 53.8,
+    "lo": 32.7,
+    "hi": 82.1
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Canis_fami and Felis_catu; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "dog",
+   "parent": "carnivora",
+   "name": "Canis lupus familiaris",
+   "common": "Dog",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 247333,
+   "pbdb": "44860",
+   "first": [
+    0.0158,
+    0.0142
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Canis lupus familiaris",
+   "src": [
+    "dogs-2026",
+    "dogs-anatolia-2026"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     3.6,
+     2.58
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Canis lupus"
+   },
+   "rangeBasis": "Oldest dogs known from ancient DNA: 15,800 to 14,200 years ago (Abstracts of two 2026 papers)"
+  },
+  {
+   "id": "cat",
+   "parent": "carnivora",
+   "name": "Felis catus",
+   "common": "Cat",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 563166,
+   "pbdb": "104159",
+   "first": [
+    0.0108,
+    0.009
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Cats living alongside people, Cyprus",
+   "src": [
+    "vigne-2016"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     2.58,
+     0.774
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Felis catus"
+   },
+   "rangeBasis": "Cat remains from 10,800 years ago; burial with a person 9,500-9,000 years ago (Introduction). Wild ancestors are older"
+  },
+  {
+   "id": "artiodactyla",
+   "parent": "laurasiatheria",
+   "name": "Artiodactyla",
+   "common": "Even-toed hoofed mammals and whales",
+   "split": {
+    "mean": 53.92,
+    "lo": 52.4,
+    "hi": 66
+   },
+   "src": [
+    "mcgowen-2020"
+   ],
+   "conf": null,
+   "splitBasis": "Hippo-whale split. Calibration limits from the table; mean from the Discussion",
+   "splitKind": "calibration"
+  },
+  {
+   "id": "hippo",
+   "parent": "artiodactyla",
+   "name": "Hippopotamus amphibius",
+   "common": "Hippopotamus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 510762,
+   "pbdb": "77338",
+   "first": [
+    5.333,
+    2.58
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Hippopotamus amphibius",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Oldest confirmed European fossil 560,000-460,000 years (Cava Montanari, Rome). No readable source for the oldest African one."
+  },
+  {
+   "id": "whales-indohyus",
+   "parent": "artiodactyla",
+   "name": null,
+   "common": "Whales and Indohyus",
+   "split": {
+    "mean": null,
+    "lo": 48.6,
+    "hi": 66
+   },
+   "src": [
+    "mcgowen-2020",
+    "nery-2013",
+    "pozzi-2015"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than pakicetus, younger than the branch artiodactyla"
+  },
+  {
+   "id": "indohyus",
+   "parent": "whales-indohyus",
+   "name": "Indohyus indirae",
+   "common": "Indohyus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4944836,
+   "pbdb": "86796",
+   "first": [
+    56,
+    48.07
+   ],
+   "last": [
+    48.07,
+    37.71
+   ],
+   "rangeOf": "Indohyus indirae",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "cetacea",
+   "parent": "whales-indohyus",
+   "name": "Cetacea",
+   "common": "Whales",
+   "split": {
+    "mean": null,
+    "lo": 48.6,
+    "hi": 66
+   },
+   "src": [
+    "mcgowen-2020",
+    "nery-2013",
+    "pozzi-2015"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than pakicetus, younger than the branch artiodactyla"
+  },
+  {
+   "id": "pakicetus",
+   "parent": "cetacea",
+   "name": "Pakicetus inachus",
+   "common": "Pakicetus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4942571,
+   "pbdb": "53310",
+   "first": [
+    50,
+    48.6
+   ],
+   "last": [
+    50,
+    48.6
+   ],
+   "rangeOf": "Pakicetus",
+   "src": [
+    "nery-2013",
+    "pozzi-2015"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     48.07,
+     41.03
+    ],
+    "last": [
+     48.07,
+     41.03
+    ],
+    "rangeOf": "Pakicetus inachus"
+   },
+   "rangeBasis": "Early Eocene, about 50 Ma (Introduction); older than 48.6 Ma (pozzi-2015, calibration table)"
+  },
+  {
+   "id": "whales-2",
+   "parent": "cetacea",
+   "name": null,
+   "common": "Ambulocetus and later whales",
+   "split": {
+    "mean": null,
+    "lo": 48,
+    "hi": 66
+   },
+   "src": [
+    "gaudry-2017",
+    "mcgowen-2020"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than ambulocetus, younger than the branch artiodactyla"
+  },
+  {
+   "id": "ambulocetus",
+   "parent": "whales-2",
+   "name": "Ambulocetus natans",
+   "common": "Ambulocetus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 3612381,
+   "pbdb": "62971",
+   "first": [
+    48,
+    48
+   ],
+   "last": [
+    48,
+    48
+   ],
+   "rangeOf": "Ambulocetus",
+   "src": [
+    "gaudry-2017"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     48.07,
+     41.03
+    ],
+    "last": [
+     48.07,
+     41.03
+    ],
+    "rangeOf": "Ambulocetus natans"
+   },
+   "rangeBasis": "48 Ma (Results, in passing)"
+  },
+  {
+   "id": "pelagiceti",
+   "parent": "whales-2",
+   "name": "Pelagiceti",
+   "common": "Fully aquatic whales",
+   "split": {
+    "mean": null,
+    "lo": 37.71,
+    "hi": 66
+   },
+   "src": [
+    "antar-2023",
+    "ics-chart",
+    "mcgowen-2020"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than basilosaurus, younger than the branch artiodactyla"
+  },
+  {
+   "id": "basilosaurus",
+   "parent": "pelagiceti",
+   "name": "Basilosaurus cetoides",
+   "common": "Basilosaurus",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "extinct",
+   "ott": 4942613,
+   "pbdb": "53153",
+   "first": [
+    41.03,
+    37.71
+   ],
+   "last": [
+    37.71,
+    33.9
+   ],
+   "rangeOf": "Basilosaurus",
+   "src": [
+    "antar-2023",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     56,
+     33.9
+    ],
+    "last": [
+     37.71,
+     33.9
+    ],
+    "rangeOf": "Basilosaurus cetoides"
+   },
+   "rangeBasis": "Bartonian to Priabonian (Introduction); stage limits from the ICS chart"
+  },
+  {
+   "id": "blue-whale",
+   "parent": "pelagiceti",
+   "name": "Balaenoptera musculus",
+   "common": "Blue whale",
+   "tip": true,
+   "group": "Mammals and relatives",
+   "status": "living",
+   "ott": 226190,
+   "pbdb": "70697",
+   "first": [
+    1.9,
+    1.9
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Balaenoptera musculus",
+   "src": [
+    "wolf-2025"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     23.04,
+     2.58
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Balaenoptera musculus"
+   },
+   "rangeBasis": "Oldest known fossil, around 1.9 Ma (Methods)"
+  },
+  {
+   "id": "sauropsida",
+   "parent": "amniota",
+   "name": "Sauropsida",
+   "common": "Reptiles and birds",
+   "split": {
+    "mean": 294.4,
+    "lo": 272.9,
+    "hi": 313.0
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Anolis_car and Gallus_gal; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ichthyosaurus",
+   "parent": "sauropsida",
+   "name": "Ichthyosaurus communis",
+   "common": "Ichthyosaurus",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "extinct",
+   "ott": 4946339,
+   "pbdb": "95786",
+   "first": [
+    205.7,
+    199.5
+   ],
+   "last": [
+    192.9,
+    174.7
+   ],
+   "rangeOf": "Ichthyosaurus communis",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "plesiosaurus",
+   "parent": "sauropsida",
+   "name": "Plesiosaurus dolichodeirus",
+   "common": "Plesiosaurus",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "extinct",
+   "ott": 4128303,
+   "pbdb": "100059",
+   "first": [
+    201.4,
+    192.9
+   ],
+   "last": [
+    199.5,
+    184.2
+   ],
+   "rangeOf": "Plesiosaurus dolichodeirus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "green-turtle",
+   "parent": "sauropsida",
+   "name": "Chelonia mydas",
+   "common": "Green sea turtle",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "living",
+   "ott": 559133,
+   "pbdb": "173399",
+   "first": [
+    1.75,
+    0.4
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Chelonia mydas",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it."
+  },
+  {
+   "id": "lepidosauria",
+   "parent": "sauropsida",
+   "name": "Lepidosauria",
+   "common": "Lizards, snakes, tuatara",
+   "split": {
+    "mean": 270.8,
+    "lo": 246.2,
+    "hi": 298.1
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Sphenodon_ and Anolis_car; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "tuatara",
+   "parent": "lepidosauria",
+   "name": "Sphenodon punctatus",
+   "common": "Tuatara",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "living",
+   "ott": 35890,
+   "pbdb": "92231",
+   "first": [
+    19,
+    16
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "A close relative of the tuatara, St Bathans, New Zealand",
+   "src": [
+    "hand-2015"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     18.7,
+     15.9
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Sphenodon"
+   },
+   "rangeBasis": "St Bathans Fauna, 19-16 Ma, includes the oldest New Zealand fossil of the tuatara group (Introduction)"
+  },
+  {
+   "id": "squamata",
+   "parent": "lepidosauria",
+   "name": "Squamata",
+   "common": "Lizards and snakes",
+   "split": {
+    "mean": 193,
+    "lo": 176,
+    "hi": 213
+   },
+   "src": [
+    "jones-2013",
+    "evo-squamates-2025"
+   ],
+   "conf": null,
+   "splitBasis": "Crown Squamata (Abstract). Debated: evo-squamates-2025 gives 214.6",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "komodo-dragon",
+   "parent": "squamata",
+   "name": "Varanus komodoensis",
+   "common": "Komodo dragon",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "living",
+   "ott": 1091028,
+   "pbdb": "374206",
+   "first": [
+    3.8,
+    3.8
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Varanus komodoensis",
+   "src": [
+    "hocknull-2009"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     2.58,
+     0.774
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Varanus komodoensis"
+   },
+   "rangeBasis": "Fossils from Australia, more than 3.8 Ma (Abstract)"
+  },
+  {
+   "id": "mosasaurus",
+   "parent": "squamata",
+   "name": "Mosasaurus hoffmannii",
+   "common": "Mosasaurus",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "extinct",
+   "ott": null,
+   "pbdb": "170671",
+   "first": [
+    83.6,
+    72.2
+   ],
+   "last": [
+    72.2,
+    61.66
+   ],
+   "rangeOf": "Mosasaurus hoffmannii",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Lepidosauria",
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  {
+   "id": "archosauria",
+   "parent": "sauropsida",
+   "name": "Archosauria",
+   "common": "Crocodiles, dinosaurs, birds",
+   "split": {
+    "mean": 259.4,
+    "lo": 226.0,
+    "hi": 288.4
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Crocodylus and Gallus_gal; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "nile-crocodile",
+   "parent": "archosauria",
+   "name": "Crocodylus niloticus",
+   "common": "Nile crocodile",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "living",
+   "ott": 35864,
+   "pbdb": "158096",
+   "first": [
+    11.63,
+    2.58
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Crocodylus niloticus",
+   "src": [
+    "rio-2021",
+    "delfino-2020"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     23.04,
+     15.98
+    ],
+    "last": [
+     0,
+     0
+    ],
+    "rangeOf": "Crocodylus niloticus"
+   },
+   "rangeBasis": "Papers disagree: late Miocene (rio-2021, Discussion) or no older than the Quaternary (delfino-2020, Abstract). The range covers both"
+  },
+  {
+   "id": "avemetatarsalia",
+   "parent": "archosauria",
+   "name": null,
+   "common": "Pterosaurs and dinosaurs",
+   "split": {
+    "mean": null,
+    "lo": 236.0,
+    "hi": 288.4
+   },
+   "src": [
+    "irisarri-2017",
+    "lloyd-2016"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than dinosauria, younger than the branch archosauria"
+  },
+  {
+   "id": "pteranodon",
+   "parent": "avemetatarsalia",
+   "name": "Pteranodon longiceps",
+   "common": "Pteranodon",
+   "tip": true,
+   "group": "Other reptiles",
+   "status": "extinct",
+   "ott": 4946947,
+   "pbdb": "52932",
+   "first": [
+    85.7,
+    83.6
+   ],
+   "last": [
+    83.6,
+    72.2
+   ],
+   "rangeOf": "Pteranodon longiceps",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "dinosauria",
+   "parent": "avemetatarsalia",
+   "name": "Dinosauria",
+   "common": "Dinosaurs",
+   "split": {
+    "mean": null,
+    "lo": 236.0,
+    "hi": 249.8
+   },
+   "src": [
+    "lloyd-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Tyrannosaurus-Triceratops node. 95% ranges computed from the archived sampled dates: 236.4-248.3 (cal3) and 236.0-249.8 (Hedman). Range covers both",
+   "splitKind": "combined"
+  },
+  {
+   "id": "ornithischia",
+   "parent": "dinosauria",
+   "name": "Ornithischia",
+   "common": "Bird-hipped dinosaurs",
+   "split": {
+    "mean": null,
+    "lo": 149.2,
+    "hi": 249.8
+   },
+   "src": [
+    "lloyd-2016",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than stegosaurus, younger than the branch dinosauria"
+  },
+  {
+   "id": "stegosaurus",
+   "parent": "ornithischia",
+   "name": "Stegosaurus stenops",
+   "common": "Stegosaurus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 6150455,
+   "pbdb": "56491",
+   "first": [
+    154.8,
+    149.2
+   ],
+   "last": [
+    149.2,
+    143.1
+   ],
+   "rangeOf": "Stegosaurus stenops",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "cerapoda",
+   "parent": "ornithischia",
+   "name": "Cerapoda",
+   "common": "Horned and duck-billed dinosaurs",
+   "split": {
+    "mean": null,
+    "lo": 76,
+    "hi": 249.8
+   },
+   "src": [
+    "gates-2021",
+    "lloyd-2016"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than parasaurolophus, younger than the branch dinosauria"
+  },
+  {
+   "id": "triceratops",
+   "parent": "cerapoda",
+   "name": "Triceratops horridus",
+   "common": "Triceratops",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4947056,
+   "pbdb": "63759",
+   "first": [
+    67.81,
+    66.93
+   ],
+   "last": [
+    66.05,
+    66
+   ],
+   "rangeOf": "Triceratops",
+   "src": [
+    "roberts-2026",
+    "ics-chart"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     83.6,
+     72.2
+    ],
+    "last": [
+     72.2,
+     66
+    ],
+    "rangeOf": "Triceratops horridus"
+   },
+   "rangeBasis": "Base of the Hell Creek Formation, about 67.1 Ma (+0.71/-0.17) (Abstract). The genus is found through the whole formation (PMC4104892, seen as a search summary)"
+  },
+  {
+   "id": "parasaurolophus",
+   "parent": "cerapoda",
+   "name": "Parasaurolophus walkeri",
+   "common": "Parasaurolophus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4128536,
+   "pbdb": "63256",
+   "first": [
+    77,
+    76
+   ],
+   "last": [
+    77,
+    76
+   ],
+   "rangeOf": "Parasaurolophus walkeri",
+   "src": [
+    "gates-2021"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     83.6,
+     72.2
+    ],
+    "last": [
+     83.6,
+     72.2
+    ],
+    "rangeOf": "Parasaurolophus walkeri"
+   },
+   "rangeBasis": "Only the lower Dinosaur Park Formation, about 77-76 Ma (Introduction, Discussion)"
+  },
+  {
+   "id": "saurischia",
+   "parent": "dinosauria",
+   "name": "Saurischia",
+   "common": "Lizard-hipped dinosaurs",
+   "split": {
+    "mean": null,
+    "lo": 227.3,
+    "hi": 249.8
+   },
+   "src": [
+    "lloyd-2016",
+    "pbdb"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than herrerasaurus, younger than the branch dinosauria"
+  },
+  {
+   "id": "herrerasaurus",
+   "parent": "saurischia",
+   "name": "Herrerasaurus ischigualastensis",
+   "common": "Herrerasaurus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4946937,
+   "pbdb": "55000",
+   "first": [
+    237,
+    227.3
+   ],
+   "last": [
+    233.6,
+    227.3
+   ],
+   "rangeOf": "Herrerasaurus ischigualastensis",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "diplodocus",
+   "parent": "saurischia",
+   "name": "Diplodocus carnegii",
+   "common": "Diplodocus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4946873,
+   "pbdb": "65917",
+   "first": [
+    154.8,
+    143.1
+   ],
+   "last": [
+    154.8,
+    143.1
+   ],
+   "rangeOf": "Diplodocus carnegii",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null
+  },
+  {
+   "id": "theropoda",
+   "parent": "saurischia",
+   "name": "Theropoda",
+   "common": "Theropods",
+   "split": {
+    "mean": null,
+    "lo": 153.0,
+    "hi": 249.8
+   },
+   "src": [
+    "lloyd-2016",
+    "zhang-wang-2019"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than paraves, younger than the branch dinosauria"
+  },
+  {
+   "id": "spinosaurus",
+   "parent": "theropoda",
+   "name": "Spinosaurus aegyptiacus",
+   "common": "Spinosaurus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4130098,
+   "pbdb": "53372",
+   "first": [
+    119.57,
+    110.1
+   ],
+   "last": [
+    100.5,
+    93.9
+   ],
+   "rangeOf": "Spinosaurus aegyptiacus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Saurischia"
+   ]
+  },
+  {
+   "id": "coelurosauria",
+   "parent": "theropoda",
+   "name": "Coelurosauria",
+   "common": "Coelurosaurs",
+   "split": {
+    "mean": null,
+    "lo": 153.0,
+    "hi": 249.8
+   },
+   "src": [
+    "lloyd-2016",
+    "zhang-wang-2019"
+   ],
+   "conf": null,
+   "splitKind": "derived",
+   "splitBasis": "Limits only, not an estimate: older than paraves, younger than the branch dinosauria"
+  },
+  {
+   "id": "tyrannosaurus",
+   "parent": "coelurosauria",
+   "name": "Tyrannosaurus rex",
+   "common": "Tyrannosaurus",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 664349,
+   "pbdb": "54833",
+   "first": [
+    68,
+    68
+   ],
+   "last": [
+    66,
+    66
+   ],
+   "rangeOf": "Tyrannosaurus rex",
+   "src": [
+    "wakabayashi-2025",
+    "dalman-2023"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     83.6,
+     72.2
+    ],
+    "last": [
+     72.2,
+     66
+    ],
+    "rangeOf": "Tyrannosaurus rex"
+   },
+   "rangeBasis": "About 68 to 66 Ma (Methods, in passing); latest Maastrichtian (dalman-2023, Introduction)"
+  },
+  {
+   "id": "paraves",
+   "parent": "coelurosauria",
+   "name": "Paraves",
+   "common": "Birds and raptors",
+   "split": {
+    "mean": 162.56,
+    "lo": 153.0,
+    "hi": 171.26
+   },
+   "src": [
+    "zhang-wang-2019"
+   ],
+   "conf": null,
+   "splitBasis": "Root of the tree, birds and dromaeosaurs, 95% HPD",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "velociraptor",
+   "parent": "paraves",
+   "name": "Velociraptor mongoliensis",
+   "common": "Velociraptor",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 4946064,
+   "pbdb": "54554",
+   "first": [
+    75,
+    71
+   ],
+   "last": [
+    75,
+    71
+   ],
+   "rangeOf": "Velociraptor mongoliensis, Djadokhta Formation",
+   "src": [
+    "scarpetta-2024"
+   ],
+   "checked": true,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     89.8,
+     83.6
+    ],
+    "last": [
+     83.6,
+     66
+    ],
+    "rangeOf": "Velociraptor mongoliensis"
+   },
+   "rangeBasis": "Djadokhta Formation, 75-71 Ma, a tentative estimate (Appendix)",
+   "placementUnchecked": [
+    "Saurischia"
+   ]
+  },
+  {
+   "id": "avialae",
+   "parent": "paraves",
+   "name": "Avialae",
+   "common": "Birds and closest kin",
+   "split": {
+    "mean": null,
+    "lo": 150.8,
+    "hi": 171.4
+   },
+   "src": [
+    "lloyd-2016"
+   ],
+   "conf": null,
+   "splitBasis": "Archaeopteryx-Vegavis node. 95% ranges computed from the archived sampled dates: 150.8-165.8 (cal3) and 152.1-171.4 (Hedman). Range covers both",
+   "splitKind": "combined"
+  },
+  {
+   "id": "archaeopteryx",
+   "parent": "avialae",
+   "name": "Archaeopteryx lithographica",
+   "common": "Archaeopteryx",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "extinct",
+   "ott": 3604082,
+   "pbdb": "55487",
+   "first": [
+    149.2,
+    145.06
+   ],
+   "last": [
+    149.2,
+    145.06
+   ],
+   "rangeOf": "Archaeopteryx lithographica",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "placementUnchecked": [
+    "Paraves"
+   ]
+  },
+  {
+   "id": "aves",
+   "parent": "avialae",
+   "name": "Aves",
+   "common": "Living birds",
+   "split": {
+    "mean": 150.3,
+    "lo": 86.8,
+    "hi": 212.0
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Struthio_c and Gallus_gal; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "ostrich",
+   "parent": "aves",
+   "name": "Struthio camelus",
+   "common": "Common ostrich",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "living",
+   "ott": 647692,
+   "pbdb": "223891",
+   "first": [
+    7.246,
+    2.58
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Struthio camelus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it. Eggshell from Laetoli is older, but its species is not settled in the papers read.",
+   "placementUnchecked": [
+    "Avialae"
+   ]
+  },
+  {
+   "id": "neognathae",
+   "parent": "aves",
+   "name": "Neognathae",
+   "common": "Most living birds",
+   "split": {
+    "mean": 116.7,
+    "lo": 57.9,
+    "hi": 187.8
+   },
+   "src": [
+    "irisarri-2017"
+   ],
+   "conf": null,
+   "splitBasis": "time-tree node joining Gallus_gal and Taeniopygi; living members only",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "chicken",
+   "parent": "neognathae",
+   "name": "Gallus gallus",
+   "common": "Chicken",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "living",
+   "ott": 153563,
+   "pbdb": "368033",
+   "first": [
+    0.129,
+    0
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Gallus gallus",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it.",
+   "placementUnchecked": [
+    "Paraves"
+   ]
+  },
+  {
+   "id": "neoaves",
+   "parent": "neognathae",
+   "name": "Neoaves",
+   "common": "Neoavian birds",
+   "split": {
+    "mean": 67.4,
+    "lo": 66.2,
+    "hi": 68.9
+   },
+   "src": [
+    "stiller-2024"
+   ],
+   "conf": null,
+   "splitBasis": "First split inside Neoaves, 95% credible interval",
+   "splitKind": "interval95"
+  },
+  {
+   "id": "dodo",
+   "parent": "neoaves",
+   "name": "Raphus cucullatus",
+   "common": "Dodo",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "recently extinct",
+   "ott": 455687,
+   "pbdb": "92329",
+   "first": [
+    0.0117,
+    0
+   ],
+   "last": [
+    0.00036,
+    0.0003
+   ],
+   "rangeOf": "Raphus cucullatus",
+   "src": [
+    "pbdb",
+    "angst-2017"
+   ],
+   "checked": false,
+   "conf": null,
+   "databaseRange": {
+    "first": [
+     0.0117,
+     0
+    ],
+    "last": [
+     0.0117,
+     0
+    ],
+    "rangeOf": "Raphus cucullatus"
+   },
+   "rangeBasis": "Became extinct between 1662 and 1693 (Introduction). First date is still the database one",
+   "placementUnchecked": [
+    "Avialae"
+   ]
+  },
+  {
+   "id": "emperor-penguin",
+   "parent": "neoaves",
+   "name": "Aptenodytes forsteri",
+   "common": "Emperor penguin",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "living",
+   "ott": 494370,
+   "pbdb": "372694",
+   "first": [
+    0.0117,
+    0
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Aptenodytes forsteri",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it.",
+   "placementUnchecked": [
+    "Avialae"
+   ]
+  },
+  {
+   "id": "raven",
+   "parent": "neoaves",
+   "name": "Corvus corax",
+   "common": "Common raven",
+   "tip": true,
+   "group": "Dinosaurs and birds",
+   "status": "living",
+   "ott": 140425,
+   "pbdb": "133788",
+   "first": [
+    2.58,
+    0.21
+   ],
+   "last": [
+    0,
+    0
+   ],
+   "rangeOf": "Corvus corax",
+   "src": [
+    "pbdb"
+   ],
+   "checked": false,
+   "conf": null,
+   "rangeNote": "Searched for a published range on 2026-12-22 and found none that settles it.",
+   "placementUnchecked": [
+    "Neoaves",
+    "Avialae"
+   ]
+  }
+ ]
+}

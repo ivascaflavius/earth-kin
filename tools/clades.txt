@@ -1,0 +1,204 @@
+Life|All life
+ Bacteria|Bacteria
+  Cyanobacteria|Cyanobacteria
+   @prochlorococcus @gloeomargarita
+  Proteobacteria|Proteobacteria
+   @e-coli @rickettsia
+  @bacillus @streptomyces @deinococcus @thermotoga
+ ~archaea-and-eukaryotes|Archaea, including complex life
+  @methanocaldococcus @halobacterium @sulfolobus
+  ~asgard-and-eukaryotes|Asgard archaea and complex life
+   @asgard
+   Eukaryota|Complex-celled life
+    @giardia @euglena @coccolithophore
+    SAR|Kelps, ciliates and kin
+     @giant-kelp
+     Alveolata|Alveolates
+      @paramecium @plasmodium
+    Archaeplastida|Plants and their algal kin
+     @bangiomorpha
+     Chloroplastida|Green plants
+      @chlamydomonas
+      Streptophyta|Land plants and stoneworts
+       @stonewort
+       Embryophyta|Land plants
+        @liverwort
+        ~vascular-total|Vascular plants and early kin
+         @cooksonia @rhynia @lepidodendron
+         Euphyllophyta|Ferns and seed plants
+          ~ferns-horsetails|Ferns and horsetails
+           @horsetail @bracken
+          ~lignophytes|Seed plants and Archaeopteris
+           @archaeopteris
+           Spermatophyta|Seed plants
+            @glossopteris
+            Acrogymnospermae|Living gymnosperms
+             @sago-cycad @ginkgo @giant-sequoia
+            Magnoliopsida|Flowering plants
+             @archaefructus @amborella
+             Mesangiospermae|Most flowering plants
+              @wheat
+              eudicotyledons|Eudicots
+               @oak @sunflower
+    Amoebozoa|Amoebas and slime moulds
+     @amoeba @dictyostelium
+    Opisthokonta|Animals, fungi and kin
+     Fungi|Fungi
+      @chytrid
+      ~mucoromycota|Root-partner fungi and pin moulds
+       @root-fungus @bread-mould
+      Dikarya|Mushrooms, yeasts and moulds
+       @fly-agaric
+       Ascomycota|Sac fungi
+        @bakers-yeast @paleopyrenomycites @penicillium
+     Holozoa|Animals and closest single-celled kin
+      @choanoflagellate
+      Metazoa|Animals
+       @comb-jelly @trichoplax @charnia @dickinsonia
+       Porifera|Sponges
+        @sponge @archaeocyathus
+       Cnidaria|Jellyfish and corals
+        @moon-jelly @staghorn-coral
+       Bilateria|Two-sided animals
+        @kimberella
+        Protostomia|Protostomes
+         Ecdysozoa|Moulting animals
+          @hallucigenia @tardigrade
+          ~arthropods-total|Arthropods and early kin
+           @anomalocaris @opabinia
+           Arthropoda|Arthropods
+            @trilobite
+            Chelicerata|Spiders, horseshoe crabs, sea scorpions
+             @horseshoe-crab @eurypterus @garden-spider
+            Mandibulata|Insects, crustaceans, millipedes
+             @arthropleura
+             Pancrustacea|Insects and crustaceans
+              @lobster
+              Insecta|Insects
+               @meganeura
+               Holometabola|Insects with a pupa
+                @honeybee
+                ~beetles-flies-butterflies|Beetles, flies, butterflies
+                 @ladybird
+                 ~flies-butterflies|Flies and butterflies
+                  @fruit-fly @monarch
+         Lophotrochozoa|Molluscs, worms, lamp shells
+          @earthworm
+          Mollusca|Molluscs
+           @wiwaxia @garden-snail @oyster
+           Cephalopoda|Cephalopods
+            @nautilus
+            ~ammonites-coleoids|Ammonites, squid and octopuses
+             @ammonite
+             Coleoidea|Squid, octopuses, belemnites
+              @belemnite @octopus
+          Brachiopoda|Lamp shells
+           @lingula @mucrospirifer
+        Deuterostomia|Deuterostomes
+         ~ambulacraria|Echinoderms and acorn worms
+          @graptolite
+          Echinodermata|Echinoderms
+           @sea-urchin @starfish
+         Chordata|Chordates
+          @pikaia @lancelet
+          ~olfactores|Sea squirts and vertebrates
+           @sea-squirt
+           Vertebrata|Vertebrates
+            @haikouichthys @sea-lamprey
+            ~jawed-total|Jawed vertebrates and armoured kin
+             @cephalaspis
+             Gnathostomata|Jawed vertebrates
+              @dunkleosteus
+              Lamniformes|Mackerel sharks
+               @great-white @megalodon
+              ~bony-vertebrates|Bony vertebrates
+               Actinopterygii|Ray-finned fishes
+                @zebrafish @seahorse
+               Sarcopterygii|Lobe-finned vertebrates
+                @coelacanth
+                ~lungfish-tetrapods|Lungfish and four-limbed animals
+                 @lungfish
+                 ~tetrapodomorpha|Four-limbed animals and fish kin
+                  @eusthenopteron
+                  ~elpistostegalia|Tiktaalik and limbed animals
+                   @tiktaalik
+                   ~limbed-1|Limbed vertebrates
+                    @acanthostega
+                    ~limbed-2|Ichthyostega and later limbed vertebrates
+                     @ichthyostega
+                     Tetrapoda|Four-limbed vertebrates
+                      Amphibia|Amphibians
+                       @eryops
+                       ~living-amphibians|Frogs and salamanders
+                        @axolotl @common-frog
+                      Amniota|Amniotes
+                       Synapsida|Mammals and early kin
+                        @dimetrodon
+                        Therapsida|Therapsids
+                         @lystrosaurus
+                         Cynodontia|Cynodonts
+                          @thrinaxodon
+                          Mammaliaformes|Mammals and closest kin
+                           @morganucodon
+                           Mammalia|Mammals
+                            @platypus
+                            Theria|Marsupials and placentals
+                             @red-kangaroo
+                             Placentalia|Placental mammals
+                              @armadillo
+                              Elephantidae|Elephants and mammoths
+                               @african-elephant @woolly-mammoth
+                              Boreoeutheria|Boreoeutherians
+                               Euarchontoglires|Primates, rodents and kin
+                                @house-mouse
+                                Homininae|Humans, chimpanzees and kin
+                                 @chimpanzee
+                                 Hominina|Human line
+                                  @australopithecus
+                                  Homo|Humans
+                                   @neanderthal @human
+                               Laurasiatheria|Bats, carnivores, hoofed mammals, whales
+                                @flying-fox @horse
+                                Carnivora|Carnivores
+                                 @dog @cat
+                                Artiodactyla|Even-toed hoofed mammals and whales
+                                 @hippo
+                                 ~whales-indohyus|Whales and Indohyus
+                                  @indohyus
+                                  Cetacea|Whales
+                                   @pakicetus
+                                   ~whales-2|Ambulocetus and later whales
+                                    @ambulocetus
+                                    Pelagiceti|Fully aquatic whales
+                                     @basilosaurus @blue-whale
+                       Sauropsida|Reptiles and birds
+                        @ichthyosaurus @plesiosaurus @green-turtle
+                        Lepidosauria|Lizards, snakes, tuatara
+                         @tuatara
+                         Squamata|Lizards and snakes
+                          @komodo-dragon @mosasaurus
+                        Archosauria|Crocodiles, dinosaurs, birds
+                         @nile-crocodile
+                         ~avemetatarsalia|Pterosaurs and dinosaurs
+                          @pteranodon
+                          Dinosauria|Dinosaurs
+                           Ornithischia|Bird-hipped dinosaurs
+                            @stegosaurus
+                            Cerapoda|Horned and duck-billed dinosaurs
+                             @triceratops @parasaurolophus
+                           Saurischia|Lizard-hipped dinosaurs
+                            @herrerasaurus @diplodocus
+                            Theropoda|Theropods
+                             @spinosaurus
+                             Coelurosauria|Coelurosaurs
+                              @tyrannosaurus
+                              Paraves|Birds and raptors
+                               @velociraptor
+                               Avialae|Birds and closest kin
+                                @archaeopteryx
+                                Aves|Living birds
+                                 @ostrich
+                                 Neognathae|Most living birds
+                                  @chicken
+                                  Neoaves|Neoavian birds
+                                   @dodo @emperor-penguin @raven

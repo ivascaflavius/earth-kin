@@ -1,0 +1,2630 @@
+{
+ "ranges_to_review": {
+  "stonewort": [
+   "genus-level range, not this species"
+  ],
+  "liverwort": [
+   "genus-level range, not this species"
+  ],
+  "horsetail": [
+   "only 1 record(s)"
+  ],
+  "sago-cycad": [
+   "genus-level range, not this species",
+   "oldest age rests on one locality (48.07 Ma; next is 41.03 Ma)",
+   "first record dated only to 48.07-37.71 Ma"
+  ],
+  "giant-sequoia": [
+   "genus-level range, not this species"
+  ],
+  "garden-spider": [
+   "genus-level range, not this species"
+  ],
+  "lobster": [
+   "only 2 record(s)",
+   "first record dated only to 2.58-0.0117 Ma"
+  ],
+  "ladybird": [
+   "only 1 record(s)",
+   "oldest age rests on one locality (168.2 Ma; next is 0.129 Ma)",
+   "first record dated only to 0.129-0.0117 Ma"
+  ],
+  "fruit-fly": [
+   "genus-level range, not this species",
+   "oldest age rests on one locality (27.3 Ma; next is 20.45 Ma)",
+   "first record dated only to 27.3-23.04 Ma"
+  ],
+  "oyster": [
+   "genus-level range, not this species",
+   "oldest age rests on one locality (165.3 Ma; next is 143.1 Ma)"
+  ],
+  "nautilus": [
+   "oldest age rests on one locality (11.63 Ma; next is 1.8 Ma)",
+   "first record dated only to 11.63-5.333 Ma"
+  ],
+  "lingula": [
+   "genus-level range, not this species"
+  ],
+  "sea-urchin": [
+   "oldest age rests on one locality (5.333 Ma; next is 3.6 Ma)",
+   "first record dated only to 5.333-2.58 Ma"
+  ],
+  "starfish": [
+   "genus-level range, not this species",
+   "oldest age rests on one locality (201.4 Ma; next is 168.2 Ma)"
+  ],
+  "cephalaspis": [
+   "only 2 record(s)"
+  ],
+  "axolotl": [
+   "genus-level range, not this species",
+   "oldest age rests on one locality (37 Ma; next is 18.5 Ma)"
+  ],
+  "common-frog": [
+   "oldest age rests on one locality (5.333 Ma; next is 3.55 Ma)",
+   "first record dated only to 5.333-1.8 Ma"
+  ],
+  "red-kangaroo": [
+   "oldest age rests on one locality (2.58 Ma; next is 0.129 Ma)",
+   "first record dated only to 2.58-0.0117 Ma"
+  ],
+  "armadillo": [
+   "oldest age rests on one locality (0.4 Ma; next is 0.129 Ma)",
+   "first record dated only to 0.4-0.0117 Ma"
+  ],
+  "african-elephant": [
+   "first record dated only to 2.58-0.0117 Ma"
+  ],
+  "house-mouse": [
+   "first record dated only to 2.58-0.129 Ma"
+  ],
+  "hippo": [
+   "first record dated only to 5.333-2.58 Ma"
+  ],
+  "indohyus": [
+   "oldest age rests on one locality (56 Ma; next is 48.07 Ma)"
+  ],
+  "green-turtle": [
+   "oldest age rests on one locality (1.75 Ma; next is 0.21 Ma)",
+   "first record dated only to 1.75-0.4 Ma",
+   "Wikipedia gives a first record of 0.21 Ma, outside 1.75-0.4 Ma"
+  ],
+  "ostrich": [
+   "oldest age rests on one locality (3.6 Ma; next is 2.58 Ma)",
+   "first record dated only to 7.246-2.58 Ma",
+   "Wikipedia gives a first record of 15.0 Ma, outside 7.246-2.58 Ma"
+  ],
+  "chicken": [
+   "first record dated only to 0.129-0 Ma"
+  ],
+  "dodo": [
+   "first record dated only to 0.0117-0 Ma"
+  ],
+  "emperor-penguin": [
+   "first record dated only to 0.0117-0 Ma"
+  ],
+  "raven": [
+   "first record dated only to 2.58-0.21 Ma"
+  ]
+ },
+ "no_fossil_range": [
+  "prochlorococcus",
+  "gloeomargarita",
+  "e-coli",
+  "rickettsia",
+  "bacillus",
+  "streptomyces",
+  "deinococcus",
+  "thermotoga",
+  "methanocaldococcus",
+  "halobacterium",
+  "sulfolobus",
+  "asgard",
+  "giardia",
+  "euglena",
+  "giant-kelp",
+  "paramecium",
+  "plasmodium",
+  "chlamydomonas",
+  "amborella",
+  "wheat",
+  "sunflower",
+  "amoeba",
+  "dictyostelium",
+  "chytrid",
+  "root-fungus",
+  "bread-mould",
+  "fly-agaric",
+  "bakers-yeast",
+  "paleopyrenomycites",
+  "penicillium",
+  "choanoflagellate",
+  "comb-jelly",
+  "trichoplax",
+  "sponge",
+  "moon-jelly",
+  "tardigrade",
+  "monarch",
+  "earthworm",
+  "garden-snail",
+  "octopus",
+  "lancelet",
+  "sea-squirt",
+  "sea-lamprey",
+  "zebrafish",
+  "coelacanth",
+  "flying-fox"
+ ],
+ "no_split": [
+  "alveolata"
+ ],
+ "conflicts": [],
+ "placement": {
+  "prochlorococcus": {
+   "supported": [
+    "Cyanobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "gloeomargarita": {
+   "supported": [
+    "Cyanobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "e-coli": {
+   "supported": [
+    "Proteobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "rickettsia": {
+   "supported": [
+    "Proteobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "bacillus": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "streptomyces": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "deinococcus": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "thermotoga": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  },
+  "methanocaldococcus": {
+   "supported": [],
+   "unsupported": []
+  },
+  "halobacterium": {
+   "supported": [],
+   "unsupported": []
+  },
+  "sulfolobus": {
+   "supported": [],
+   "unsupported": []
+  },
+  "asgard": {
+   "supported": [],
+   "unsupported": []
+  },
+  "giardia": {
+   "supported": [
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "euglena": {
+   "supported": [
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "coccolithophore": {
+   "supported": [
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "giant-kelp": {
+   "supported": [
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "paramecium": {
+   "supported": [
+    "Alveolata:O",
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "plasmodium": {
+   "supported": [
+    "Alveolata:O",
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "bangiomorpha": {
+   "supported": [
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "chlamydomonas": {
+   "supported": [
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "stonewort": {
+   "supported": [
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "liverwort": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "cooksonia": {
+   "supported": [
+    "Embryophyta:P",
+    "Streptophyta:P",
+    "Chloroplastida:P",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Archaeplastida"
+   ]
+  },
+  "rhynia": {
+   "supported": [
+    "Embryophyta:P",
+    "Streptophyta:P",
+    "Chloroplastida:P",
+    "Eukaryota:P"
+   ],
+   "unsupported": [
+    "Archaeplastida"
+   ]
+  },
+  "lepidodendron": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "horsetail": {
+   "supported": [
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "bracken": {
+   "supported": [
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "archaeopteris": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Euphyllophyta"
+   ]
+  },
+  "glossopteris": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Spermatophyta",
+    "Euphyllophyta"
+   ]
+  },
+  "sago-cycad": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "ginkgo": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "giant-sequoia": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "archaefructus": {
+   "supported": [
+    "Magnoliopsida:OP",
+    "Spermatophyta:OP",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "amborella": {
+   "supported": [
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "wheat": {
+   "supported": [
+    "Mesangiospermae:O",
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "oak": {
+   "supported": [
+    "eudicotyledons:O",
+    "Mesangiospermae:O",
+    "Magnoliopsida:OP",
+    "Spermatophyta:OP",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  },
+  "sunflower": {
+   "supported": [
+    "eudicotyledons:O",
+    "Mesangiospermae:O",
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "amoeba": {
+   "supported": [
+    "Amoebozoa:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "dictyostelium": {
+   "supported": [
+    "Amoebozoa:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "chytrid": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "root-fungus": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "bread-mould": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "fly-agaric": {
+   "supported": [
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "bakers-yeast": {
+   "supported": [
+    "Ascomycota:O",
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "paleopyrenomycites": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Ascomycota",
+    "Dikarya"
+   ]
+  },
+  "penicillium": {
+   "supported": [
+    "Ascomycota:O",
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "choanoflagellate": {
+   "supported": [
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "comb-jelly": {
+   "supported": [
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "trichoplax": {
+   "supported": [
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "charnia": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "dickinsonia": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "sponge": {
+   "supported": [
+    "Porifera:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "archaeocyathus": {
+   "supported": [
+    "Porifera:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "moon-jelly": {
+   "supported": [
+    "Cnidaria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "staghorn-coral": {
+   "supported": [
+    "Cnidaria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "kimberella": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Bilateria"
+   ]
+  },
+  "hallucigenia": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "tardigrade": {
+   "supported": [
+    "Ecdysozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "anomalocaris": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "opabinia": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "trilobite": {
+   "supported": [
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "horseshoe-crab": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "eurypterus": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "garden-spider": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "arthropleura": {
+   "supported": [
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Mandibulata"
+   ]
+  },
+  "lobster": {
+   "supported": [
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "meganeura": {
+   "supported": [
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "honeybee": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "ladybird": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "fruit-fly": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "monarch": {
+   "supported": [
+    "Holometabola:O",
+    "Insecta:O",
+    "Pancrustacea:O",
+    "Mandibulata:O",
+    "Arthropoda:O",
+    "Ecdysozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "earthworm": {
+   "supported": [
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "wiwaxia": {
+   "supported": [
+    "Mollusca:P",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "garden-snail": {
+   "supported": [
+    "Mollusca:O",
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "oyster": {
+   "supported": [
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "nautilus": {
+   "supported": [
+    "Cephalopoda:OP",
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "ammonite": {
+   "supported": [
+    "Cephalopoda:OP",
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "belemnite": {
+   "supported": [
+    "Coleoidea:P",
+    "Cephalopoda:P",
+    "Mollusca:P",
+    "Lophotrochozoa:P",
+    "Protostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "octopus": {
+   "supported": [
+    "Coleoidea:O",
+    "Cephalopoda:O",
+    "Mollusca:O",
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "lingula": {
+   "supported": [
+    "Brachiopoda:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "mucrospirifer": {
+   "supported": [
+    "Brachiopoda:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "graptolite": {
+   "supported": [
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "sea-urchin": {
+   "supported": [
+    "Echinodermata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "starfish": {
+   "supported": [
+    "Echinodermata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "pikaia": {
+   "supported": [
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "lancelet": {
+   "supported": [
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "sea-squirt": {
+   "supported": [
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "haikouichthys": {
+   "supported": [
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "sea-lamprey": {
+   "supported": [
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "cephalaspis": {
+   "supported": [
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "dunkleosteus": {
+   "supported": [
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "great-white": {
+   "supported": [
+    "Lamniformes:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "megalodon": {
+   "supported": [
+    "Lamniformes:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "zebrafish": {
+   "supported": [
+    "Actinopterygii:O",
+    "Gnathostomata:O",
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "seahorse": {
+   "supported": [
+    "Actinopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "coelacanth": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "lungfish": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "eusthenopteron": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "tiktaalik": {
+   "supported": [
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "acanthostega": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "ichthyostega": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "eryops": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "axolotl": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "common-frog": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "dimetrodon": {
+   "supported": [
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "lystrosaurus": {
+   "supported": [
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "thrinaxodon": {
+   "supported": [
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "morganucodon": {
+   "supported": [
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:P",
+    "Tetrapoda:P",
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "platypus": {
+   "supported": [
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "red-kangaroo": {
+   "supported": [
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "armadillo": {
+   "supported": [
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "african-elephant": {
+   "supported": [
+    "Elephantidae:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "woolly-mammoth": {
+   "supported": [
+    "Elephantidae:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "house-mouse": {
+   "supported": [
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "chimpanzee": {
+   "supported": [
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "australopithecus": {
+   "supported": [
+    "Homininae:P",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  },
+  "neanderthal": {
+   "supported": [
+    "Homo:OP",
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  },
+  "human": {
+   "supported": [
+    "Homo:OP",
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  },
+  "flying-fox": {
+   "supported": [
+    "Laurasiatheria:O",
+    "Boreoeutheria:O",
+    "Theria:O",
+    "Mammalia:O",
+    "Amniota:O",
+    "Tetrapoda:O",
+    "Sarcopterygii:O",
+    "Gnathostomata:O",
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Placentalia",
+    "Mammaliaformes",
+    "Cynodontia",
+    "Therapsida",
+    "Synapsida"
+   ]
+  },
+  "horse": {
+   "supported": [
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "dog": {
+   "supported": [
+    "Carnivora:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "cat": {
+   "supported": [
+    "Carnivora:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "hippo": {
+   "supported": [
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "indohyus": {
+   "supported": [
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "pakicetus": {
+   "supported": [
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "ambulocetus": {
+   "supported": [
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "basilosaurus": {
+   "supported": [
+    "Pelagiceti:P",
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "blue-whale": {
+   "supported": [
+    "Pelagiceti:P",
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "ichthyosaurus": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "plesiosaurus": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "green-turtle": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "tuatara": {
+   "supported": [
+    "Lepidosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "komodo-dragon": {
+   "supported": [
+    "Squamata:OP",
+    "Lepidosauria:O",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "mosasaurus": {
+   "supported": [
+    "Squamata:P",
+    "Sauropsida:P",
+    "Amniota:P",
+    "Tetrapoda:P",
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Lepidosauria",
+    "Holozoa",
+    "Eukaryota"
+   ]
+  },
+  "nile-crocodile": {
+   "supported": [
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "pteranodon": {
+   "supported": [
+    "Archosauria:P",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "stegosaurus": {
+   "supported": [
+    "Ornithischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "triceratops": {
+   "supported": [
+    "Cerapoda:P",
+    "Ornithischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "parasaurolophus": {
+   "supported": [
+    "Cerapoda:P",
+    "Ornithischia:OP",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "herrerasaurus": {
+   "supported": [
+    "Saurischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "diplodocus": {
+   "supported": [
+    "Saurischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "spinosaurus": {
+   "supported": [
+    "Theropoda:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Saurischia"
+   ]
+  },
+  "tyrannosaurus": {
+   "supported": [
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  },
+  "velociraptor": {
+   "supported": [
+    "Paraves:P",
+    "Coelurosauria:P",
+    "Theropoda:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Saurischia"
+   ]
+  },
+  "archaeopteryx": {
+   "supported": [
+    "Avialae:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Paraves"
+   ]
+  },
+  "ostrich": {
+   "supported": [
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  },
+  "chicken": {
+   "supported": [
+    "Neognathae:O",
+    "Aves:O",
+    "Avialae:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Paraves"
+   ]
+  },
+  "dodo": {
+   "supported": [
+    "Neoaves:P",
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  },
+  "emperor-penguin": {
+   "supported": [
+    "Neoaves:P",
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  },
+  "raven": {
+   "supported": [
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Neoaves",
+    "Avialae"
+   ]
+  }
+ },
+ "pins_removed": {
+  "human": 1,
+  "australopithecus": 1,
+  "woolly-mammoth": 1,
+  "dog": 11,
+  "great-white": 7,
+  "megalodon": 8,
+  "coccolithophore": 5,
+  "glossopteris": 5,
+  "ginkgo": 10,
+  "oak": 9,
+  "staghorn-coral": 5,
+  "dunkleosteus": 2,
+  "horse": 5,
+  "cat": 35,
+  "blue-whale": 1,
+  "nile-crocodile": 1,
+  "triceratops": 1,
+  "tyrannosaurus": 4,
+  "velociraptor": 1,
+  "lungfish": 1
+ },
+ "searched_not_settled": [
+  "hippo",
+  "house-mouse",
+  "common-frog",
+  "liverwort",
+  "horsetail",
+  "garden-spider",
+  "lobster",
+  "ladybird",
+  "fruit-fly",
+  "oyster",
+  "nautilus",
+  "stonewort",
+  "sago-cycad",
+  "giant-sequoia",
+  "lingula",
+  "sea-urchin",
+  "starfish",
+  "cephalaspis",
+  "axolotl",
+  "red-kangaroo",
+  "armadillo",
+  "african-elephant",
+  "indohyus",
+  "green-turtle",
+  "ostrich",
+  "chicken",
+  "emperor-penguin",
+  "raven"
+ ],
+ "derived": {
+  "lignophytes": [
+   437.6,
+   382.31
+  ],
+  "holozoa": [
+   1707,
+   649.8
+  ],
+  "porifera": [
+   833.5,
+   509.7
+  ],
+  "arthropods-total": [
+   628.9,
+   530.8
+  ],
+  "cephalopoda": [
+   550.3,
+   182.9
+  ],
+  "ammonites-coleoids": [
+   550.3,
+   182.9
+  ],
+  "coleoidea": [
+   550.3,
+   72.2
+  ],
+  "brachiopoda": [
+   595.1,
+   382.31
+  ],
+  "jawed-total": [
+   533.8,
+   439.0
+  ],
+  "lamniformes": [
+   465.4,
+   11.6
+  ],
+  "tetrapodomorpha": [
+   418.9,
+   372.15
+  ],
+  "elpistostegalia": [
+   418.9,
+   372.15
+  ],
+  "limbed-1": [
+   418.9,
+   365
+  ],
+  "limbed-2": [
+   418.9,
+   360
+  ],
+  "amphibia": [
+   351.4,
+   293.1
+  ],
+  "synapsida": [
+   330.1,
+   290.1
+  ],
+  "mammaliaformes": [
+   259.37,
+   202.8
+  ],
+  "hominina": [
+   10,
+   3.7
+  ],
+  "whales-indohyus": [
+   66,
+   48.6
+  ],
+  "cetacea": [
+   66,
+   48.6
+  ],
+  "whales-2": [
+   66,
+   48
+  ],
+  "pelagiceti": [
+   66,
+   37.71
+  ],
+  "avemetatarsalia": [
+   288.4,
+   236.0
+  ],
+  "ornithischia": [
+   249.8,
+   149.2
+  ],
+  "cerapoda": [
+   249.8,
+   76
+  ],
+  "saurischia": [
+   249.8,
+   227.3
+  ],
+  "theropoda": [
+   249.8,
+   153.0
+  ],
+  "coelurosauria": [
+   249.8,
+   153.0
+  ]
+ }
+}

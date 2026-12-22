@@ -1,0 +1,215 @@
+{
+ "status": "14 of about 30 planned events; texts not written",
+ "missing": [
+  "Snowball Earth ice ages",
+  "other ice ages",
+  "Chicxulub impact detail",
+  "supercontinents",
+  "our species",
+  "Great Ordovician diversification",
+  "Cambrian explosion"
+ ],
+ "events": [
+  {
+   "id": "last-common-ancestor",
+   "type": "origin",
+   "title": "Last common ancestor of everything alive",
+   "from": 4519,
+   "to": 4477,
+   "node": "life",
+   "src": [
+    "betts-2018"
+   ]
+  },
+  {
+   "id": "great-oxidation",
+   "type": "environment",
+   "title": "Oxygen builds up in the air",
+   "from": 2400,
+   "to": 2400,
+   "approx": true,
+   "src": [
+    "betts-2018"
+   ]
+  },
+  {
+   "id": "mitochondria",
+   "type": "origin",
+   "title": "Bacteria move in and become mitochondria",
+   "from": 2053,
+   "to": 1210,
+   "src": [
+    "betts-2018"
+   ]
+  },
+  {
+   "id": "complex-cells",
+   "type": "origin",
+   "title": "Living complex cells share an ancestor",
+   "from": 1842,
+   "to": 1210,
+   "node": "eukaryota",
+   "src": [
+    "betts-2018"
+   ]
+  },
+  {
+   "id": "chloroplasts",
+   "type": "origin",
+   "title": "Cyanobacteria move in and become chloroplasts",
+   "from": 1774,
+   "to": 1118,
+   "src": [
+    "betts-2018"
+   ]
+  },
+  {
+   "id": "animals",
+   "type": "origin",
+   "title": "Living animals share an ancestor",
+   "from": 833.5,
+   "to": 649.8,
+   "node": "metazoa",
+   "src": [
+    "dosreis-2015"
+   ]
+  },
+  {
+   "id": "land-plants",
+   "type": "origin",
+   "title": "Living land plants share an ancestor",
+   "from": 514.8,
+   "to": 473.5,
+   "node": "embryophyta",
+   "src": [
+    "morris-2018"
+   ]
+  },
+  {
+   "id": "end-ordovician",
+   "type": "extinction",
+   "title": "End-Ordovician extinction",
+   "from": 445.2,
+   "to": 443.1,
+   "speciesLossPct": [
+    86,
+    86
+   ],
+   "causes": [
+    "glaciation",
+    "sea level change",
+    "possible volcanic trigger"
+   ],
+   "src": [
+    "barnosky-2011",
+    "harper-2023",
+    "ics-chart"
+   ]
+  },
+  {
+   "id": "late-devonian",
+   "type": "extinction",
+   "title": "Late Devonian extinction",
+   "from": 372.15,
+   "to": 372.15,
+   "speciesLossPct": [
+    75,
+    75
+   ],
+   "causes": [
+    "climate and sea level change",
+    "loss of oxygen in the sea",
+    "volcanic activity"
+   ],
+   "src": [
+    "barnosky-2011",
+    "ics-chart"
+   ],
+   "note": "The table puts the date at about 359 Ma, the end of the period; the spec uses 372.15 Ma (Frasnian-Famennian). Say which event is meant."
+  },
+  {
+   "id": "four-limbs",
+   "type": "origin",
+   "title": "Living four-limbed animals share an ancestor",
+   "from": 351.4,
+   "to": 333.1,
+   "node": "tetrapoda",
+   "src": [
+    "irisarri-2017"
+   ]
+  },
+  {
+   "id": "end-permian",
+   "type": "extinction",
+   "title": "End-Permian extinction",
+   "from": 251.902,
+   "to": 251.902,
+   "speciesLossPct": [
+    81,
+    96
+   ],
+   "causes": [
+    "volcanic activity",
+    "loss of oxygen in the sea",
+    "sea level change"
+   ],
+   "src": [
+    "stanley-2016",
+    "barnosky-2011",
+    "ics-chart"
+   ],
+   "note": "81% is for marine species only and is the newer estimate (Stanley 2016)."
+  },
+  {
+   "id": "flowers",
+   "type": "origin",
+   "title": "Living flowering plants share an ancestor",
+   "from": 246.5,
+   "to": 197.5,
+   "node": "magnoliopsida",
+   "src": [
+    "morris-2018"
+   ]
+  },
+  {
+   "id": "end-triassic",
+   "type": "extinction",
+   "title": "End-Triassic extinction",
+   "from": 201.4,
+   "to": 201.4,
+   "speciesLossPct": [
+    80,
+    80
+   ],
+   "causes": [
+    "volcanic activity",
+    "sea level change",
+    "loss of oxygen in the sea"
+   ],
+   "src": [
+    "barnosky-2011",
+    "ics-chart"
+   ]
+  },
+  {
+   "id": "end-cretaceous",
+   "type": "extinction",
+   "title": "End-Cretaceous extinction",
+   "from": 66.0,
+   "to": 66.0,
+   "speciesLossPct": [
+    76,
+    76
+   ],
+   "causes": [
+    "asteroid impact",
+    "sea level fall",
+    "climate change"
+   ],
+   "src": [
+    "barnosky-2011",
+    "ics-chart"
+   ]
+  }
+ ]
+}

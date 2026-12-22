@@ -1,0 +1,664 @@
+{
+ "unit": "Ma",
+ "note": "kind says what lo and hi are: interval95, calibration, points, combined or derived. Mean is null where the paper gives only a range.",
+ "splits": {
+  "gnathostomata": {
+   "mean": 457.6,
+   "lo": 439.0,
+   "hi": 465.4,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Carcharodo and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "bony-vertebrates": {
+   "mean": 449.1,
+   "lo": 431.0,
+   "hi": 461.9,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Danio_reri and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "actinopterygii": {
+   "mean": null,
+   "lo": 59.7,
+   "hi": 297.3,
+   "src": "irisarri-2017",
+   "basis": "Debated: two time trees in the same data set give 117 (60-191) and 277 (244-297) Ma for zebrafish and pufferfish. Range covers both.",
+   "kind": "interval95"
+  },
+  "sarcopterygii": {
+   "mean": 427.5,
+   "lo": 413.2,
+   "hi": 443.7,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Latimeria_ and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "lungfish-tetrapods": {
+   "mean": 412.0,
+   "lo": 407.6,
+   "hi": 418.9,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Neoceratod and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "tetrapoda": {
+   "mean": 346.2,
+   "lo": 333.1,
+   "hi": 351.4,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Xenopus_tr and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "living-amphibians": {
+   "mean": 314.9,
+   "lo": 293.1,
+   "hi": 332.1,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Ambystoma_ and Rana_chens; living members only",
+   "kind": "interval95"
+  },
+  "amniota": {
+   "mean": 316.6,
+   "lo": 299.0,
+   "hi": 330.1,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Gallus_gal and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "sauropsida": {
+   "mean": 294.4,
+   "lo": 272.9,
+   "hi": 313.0,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Anolis_car and Gallus_gal; living members only",
+   "kind": "interval95"
+  },
+  "lepidosauria": {
+   "mean": 270.8,
+   "lo": 246.2,
+   "hi": 298.1,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Sphenodon_ and Anolis_car; living members only",
+   "kind": "interval95"
+  },
+  "archosauria": {
+   "mean": 259.4,
+   "lo": 226.0,
+   "hi": 288.4,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Crocodylus and Gallus_gal; living members only",
+   "kind": "interval95"
+  },
+  "aves": {
+   "mean": 150.3,
+   "lo": 86.8,
+   "hi": 212.0,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Struthio_c and Gallus_gal; living members only",
+   "kind": "interval95"
+  },
+  "neognathae": {
+   "mean": 116.7,
+   "lo": 57.9,
+   "hi": 187.8,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Gallus_gal and Taeniopygi; living members only",
+   "kind": "interval95"
+  },
+  "mammalia": {
+   "mean": 254.7,
+   "lo": 202.8,
+   "hi": 290.8,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Ornithorhy and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "theria": {
+   "mean": 214.5,
+   "lo": 168.9,
+   "hi": 257.1,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Macropus_e and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "placentalia": {
+   "mean": 101.5,
+   "lo": 73.3,
+   "hi": 138.5,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Loxodonta_ and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "boreoeutheria": {
+   "mean": 90.9,
+   "lo": 65.7,
+   "hi": 122.3,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Canis_fami and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "euarchontoglires": {
+   "mean": 79.1,
+   "lo": 60.2,
+   "hi": 101.6,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Mus_muscul and Homo_sapie; living members only",
+   "kind": "interval95"
+  },
+  "carnivora": {
+   "mean": 53.8,
+   "lo": 32.7,
+   "hi": 82.1,
+   "src": "irisarri-2017",
+   "basis": "time-tree node joining Canis_fami and Felis_catu; living members only",
+   "kind": "interval95"
+  },
+  "life": {
+   "mean": null,
+   "lo": 4477,
+   "hi": 4519,
+   "src": "betts-2018",
+   "basis": "LUCA, joint 95% credibility interval (Results). Older than most other estimates: treat as debated",
+   "kind": "interval95"
+  },
+  "cyanobacteria": {
+   "mean": null,
+   "lo": 1023,
+   "hi": 1947,
+   "src": "betts-2018",
+   "basis": "Crown Cyanobacteria (Discussion)",
+   "kind": "interval95"
+  },
+  "eukaryota": {
+   "mean": null,
+   "lo": 1210,
+   "hi": 1842,
+   "src": "betts-2018",
+   "basis": "Crown Eukaryota (Discussion)",
+   "kind": "interval95"
+  },
+  "opisthokonta": {
+   "mean": null,
+   "lo": 1125,
+   "hi": 1707,
+   "src": "betts-2018",
+   "basis": "Discussion",
+   "kind": "interval95"
+  },
+  "archaeplastida": {
+   "mean": null,
+   "lo": 1118,
+   "hi": 1667,
+   "src": "betts-2018",
+   "basis": "Discussion",
+   "kind": "interval95"
+  },
+  "sar": {
+   "mean": null,
+   "lo": 1115,
+   "hi": 1645,
+   "src": "betts-2018",
+   "basis": "Discussion",
+   "kind": "interval95"
+  },
+  "chloroplastida": {
+   "mean": null,
+   "lo": 669.9,
+   "hi": 972.4,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "streptophyta": {
+   "mean": null,
+   "lo": 629.1,
+   "hi": 890.9,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "embryophyta": {
+   "mean": null,
+   "lo": 473.5,
+   "hi": 514.8,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "euphyllophyta": {
+   "mean": null,
+   "lo": 402.2,
+   "hi": 437.6,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "ferns-horsetails": {
+   "mean": null,
+   "lo": 384.9,
+   "hi": 411.5,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "spermatophyta": {
+   "mean": null,
+   "lo": 330.9,
+   "hi": 365.0,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "acrogymnospermae": {
+   "mean": null,
+   "lo": 308.4,
+   "hi": 337.2,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "magnoliopsida": {
+   "mean": null,
+   "lo": 197.5,
+   "hi": 246.5,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "mesangiospermae": {
+   "mean": null,
+   "lo": 139.5,
+   "hi": 180.4,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "eudicotyledons": {
+   "mean": null,
+   "lo": 119.7,
+   "hi": 125.0,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic",
+   "kind": "interval95"
+  },
+  "vascular-total": {
+   "mean": null,
+   "lo": 431.2,
+   "hi": 450.8,
+   "src": "morris-2018",
+   "basis": "Table 2, 95% HPD, bryophytes monophyletic; crown Tracheophyta. Cooksonia and Rhynia may sit just outside it",
+   "kind": "interval95"
+  },
+  "metazoa": {
+   "mean": null,
+   "lo": 649.8,
+   "hi": 833.5,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD. Debated: carlisle-2024 gives 587-608 for the same split",
+   "also": [
+    "carlisle-2024"
+   ],
+   "kind": "interval95"
+  },
+  "bilateria": {
+   "mean": null,
+   "lo": 595.7,
+   "hi": 688.3,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "deuterostomia": {
+   "mean": null,
+   "lo": 587.2,
+   "hi": 662.3,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "chordata": {
+   "mean": null,
+   "lo": 555.4,
+   "hi": 635.7,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "vertebrata": {
+   "mean": null,
+   "lo": 459.3,
+   "hi": 533.8,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "protostomia": {
+   "mean": null,
+   "lo": 578.1,
+   "hi": 653.1,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "mollusca": {
+   "mean": null,
+   "lo": 538.3,
+   "hi": 550.3,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "ecdysozoa": {
+   "mean": null,
+   "lo": 566.5,
+   "hi": 628.9,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "arthropoda": {
+   "mean": null,
+   "lo": 530.8,
+   "hi": 560.7,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "mandibulata": {
+   "mean": null,
+   "lo": 523.4,
+   "hi": 536.1,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "bacteria": {
+   "mean": null,
+   "lo": 4050,
+   "hi": 4490,
+   "src": "mahendrarajah-2023",
+   "basis": "Last bacterial common ancestor, 4.49-4.05 Ga (Results)",
+   "kind": "interval95"
+  },
+  "proteobacteria": {
+   "mean": null,
+   "lo": 2120,
+   "hi": 4490,
+   "src": "mahendrarajah-2023",
+   "basis": "Limits only, not an estimate: younger than crown Bacteria, older than the split of mitochondria from Alphaproteobacteria (2.58-2.12 Ga)",
+   "kind": "derived"
+  },
+  "archaea-and-eukaryotes": {
+   "mean": null,
+   "lo": 3370,
+   "hi": 3950,
+   "src": "mahendrarajah-2023",
+   "basis": "Last archaeal common ancestor, 3.95-3.37 Ga (Results)",
+   "kind": "interval95"
+  },
+  "asgard-and-eukaryotes": {
+   "mean": null,
+   "lo": 2190,
+   "hi": 3050,
+   "src": "mahendrarajah-2023",
+   "basis": "Debated: 2.67-2.19 Ga in this study, 3.05-2.79 Ga in kay-2026. Range covers both",
+   "kind": "combined",
+   "also": [
+    "kay-2026"
+   ]
+  },
+  "amoebozoa": {
+   "mean": null,
+   "lo": 1045,
+   "hi": 1795,
+   "src": "amoebozoa-2025",
+   "basis": "Origin of Amoebozoa, 95% HPD across analyses (Results); means 1607-1298",
+   "kind": "interval95"
+  },
+  "fungi": {
+   "mean": null,
+   "lo": 896,
+   "hi": 1401,
+   "src": "fungi-2025",
+   "basis": "Crown Fungi (Abstract)",
+   "kind": "interval95"
+  },
+  "mucoromycota": {
+   "mean": null,
+   "lo": 678,
+   "hi": 1213,
+   "src": "fungi-2025",
+   "basis": "Results",
+   "kind": "interval95"
+  },
+  "ascomycota": {
+   "mean": null,
+   "lo": 577,
+   "hi": 940,
+   "src": "fungi-2025",
+   "basis": "Results",
+   "kind": "interval95"
+  },
+  "dikarya": {
+   "mean": null,
+   "lo": 701,
+   "hi": 1114,
+   "src": "fungi-2025",
+   "basis": "Results. Debated: garnica-2016 gives 452-638, mean 493",
+   "also": [
+    "garnica-2016"
+   ],
+   "kind": "interval95"
+  },
+  "cnidaria": {
+   "mean": null,
+   "lo": 531.5,
+   "hi": 641.8,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "olfactores": {
+   "mean": null,
+   "lo": 516.3,
+   "hi": 600.0,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "ambulacraria": {
+   "mean": null,
+   "lo": 534.1,
+   "hi": 603.1,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "pancrustacea": {
+   "mean": null,
+   "lo": 514.0,
+   "hi": 522.8,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD",
+   "kind": "interval95"
+  },
+  "lophotrochozoa": {
+   "mean": null,
+   "lo": 552.2,
+   "hi": 595.1,
+   "src": "dosreis-2015",
+   "basis": "Table 1, composite 95% HPD; annelid-mollusc split, lamp shells not sampled",
+   "kind": "interval95"
+  },
+  "chelicerata": {
+   "mean": null,
+   "lo": 415.7,
+   "hi": 526.3,
+   "src": "dosreis-2015",
+   "basis": "Table 1: between the sea spider split (497.4-526.3) and the mite-spider split (415.7-492.5); horseshoe crab-spider split itself not in the table",
+   "kind": "combined"
+  },
+  "echinodermata": {
+   "mean": null,
+   "lo": 509,
+   "hi": 549,
+   "src": "benton-2015",
+   "basis": "Node 14, crown Echinodermata",
+   "kind": "calibration"
+  },
+  "insecta": {
+   "mean": 401,
+   "lo": 384,
+   "hi": 418,
+   "src": "wang-2016",
+   "basis": "Table of node ages, first model, 95% HPD: Pterygota, winged insects: the griffenfly joins here",
+   "kind": "interval95"
+  },
+  "holometabola": {
+   "mean": 354,
+   "lo": 329,
+   "hi": 378,
+   "src": "wang-2016",
+   "basis": "Table of node ages, first model, 95% HPD: Holometabola",
+   "kind": "interval95"
+  },
+  "beetles-flies-butterflies": {
+   "mean": 341,
+   "lo": 317,
+   "hi": 365,
+   "src": "wang-2016",
+   "basis": "Table of node ages, first model, 95% HPD: Neuropteroidea + Mecopterida",
+   "kind": "interval95"
+  },
+  "flies-butterflies": {
+   "mean": 313,
+   "lo": 292,
+   "hi": 344,
+   "src": "wang-2016",
+   "basis": "Table of node ages, first model, 95% HPD: Mecopterida",
+   "kind": "interval95"
+  },
+  "cephalopoda": {
+   "mean": 415,
+   "lo": null,
+   "hi": null,
+   "src": "tanner-2017",
+   "basis": "Nautilus-coleoid split at about 415 Ma (Introduction/Results). Interval not in the readable text, so lo and hi are derived bounds",
+   "kind": "derived"
+  },
+  "therapsida": {
+   "mean": null,
+   "lo": 258.09,
+   "hi": 281.96,
+   "src": "therapsid-2026",
+   "basis": "Between Therapsida (275.54-281.96 in three analyses) and Cynodontia (258.09-259.37)",
+   "kind": "points"
+  },
+  "cynodontia": {
+   "mean": null,
+   "lo": 258.09,
+   "hi": 259.37,
+   "src": "therapsid-2026",
+   "basis": "Point estimates from two analyses; the paper gives no interval in its text",
+   "kind": "points"
+  },
+  "elephantidae": {
+   "mean": 7.6,
+   "lo": 6.6,
+   "hi": 8.8,
+   "src": "rohland-2007",
+   "basis": "African elephant against Asian elephant and mammoth, 95% interval",
+   "kind": "interval95"
+  },
+  "homininae": {
+   "mean": null,
+   "lo": 6.5,
+   "hi": 10,
+   "src": "benton-2015",
+   "basis": "Node 87, chimpanzee-human",
+   "kind": "calibration"
+  },
+  "homo": {
+   "mean": null,
+   "lo": 0.55,
+   "hi": 0.765,
+   "src": "morocco-2026",
+   "basis": "Last common ancestor of living people, Neanderthals and Denisovans, palaeogenetic range (Abstract)",
+   "kind": "points"
+  },
+  "laurasiatheria": {
+   "mean": null,
+   "lo": 67.9,
+   "hi": 88.29,
+   "src": "foley-2023",
+   "basis": "95% interval over the splits between its orders, means 73.6-81.6 (Results)",
+   "kind": "interval95"
+  },
+  "artiodactyla": {
+   "mean": 53.92,
+   "lo": 52.4,
+   "hi": 66,
+   "src": "mcgowen-2020",
+   "basis": "Hippo-whale split. Calibration limits from the table; mean from the Discussion",
+   "kind": "calibration"
+  },
+  "squamata": {
+   "mean": 193,
+   "lo": 176,
+   "hi": 213,
+   "src": "jones-2013",
+   "basis": "Crown Squamata (Abstract). Debated: evo-squamates-2025 gives 214.6",
+   "also": [
+    "evo-squamates-2025"
+   ],
+   "kind": "interval95"
+  },
+  "dinosauria": {
+   "mean": null,
+   "lo": 236.0,
+   "hi": 249.8,
+   "src": "lloyd-2016",
+   "basis": "Tyrannosaurus-Triceratops node. 95% ranges computed from the archived sampled dates: 236.4-248.3 (cal3) and 236.0-249.8 (Hedman). Range covers both",
+   "kind": "combined"
+  },
+  "avialae": {
+   "mean": null,
+   "lo": 150.8,
+   "hi": 171.4,
+   "src": "lloyd-2016",
+   "basis": "Archaeopteryx-Vegavis node. 95% ranges computed from the archived sampled dates: 150.8-165.8 (cal3) and 152.1-171.4 (Hedman). Range covers both",
+   "kind": "combined"
+  },
+  "paraves": {
+   "mean": 162.56,
+   "lo": 153.0,
+   "hi": 171.26,
+   "src": "zhang-wang-2019",
+   "basis": "Root of the tree, birds and dromaeosaurs, 95% HPD",
+   "kind": "interval95"
+  },
+  "neoaves": {
+   "mean": 67.4,
+   "lo": 66.2,
+   "hi": 68.9,
+   "src": "stiller-2024",
+   "basis": "First split inside Neoaves, 95% credible interval",
+   "kind": "interval95"
+  }
+ },
+ "endosymbiosis": {
+  "mitochondria": {
+   "hi": 2053,
+   "lo": 1210,
+   "src": "betts-2018",
+   "basis": "Abstract"
+  },
+  "chloroplast": {
+   "hi": 1774,
+   "lo": 1118,
+   "src": "betts-2018",
+   "basis": "Discussion"
+  }
+ }
+}

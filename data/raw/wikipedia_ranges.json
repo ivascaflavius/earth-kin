@@ -1,0 +1,744 @@
+{
+ "prochlorococcus": {
+  "title": "Prochlorococcus",
+  "rev": 1385145932,
+  "range": null
+ },
+ "gloeomargarita": {
+  "title": "Gloeomargarita lithophora",
+  "rev": 1378969354,
+  "range": null
+ },
+ "e-coli": {
+  "title": "Escherichia coli",
+  "rev": 1391267265,
+  "range": "{{Geological range|22.4|0| earliest=30.8}}<ref name=\"pmid9866203\">{{cite journal | vauthors = Lecointre G, Rachdi L, Darlu P, Denamur E | title = Escherichia coli molecular phylogeny using the incongruence length difference test | journal = Molecular Biology and Evolution | volume = 15 | issue = 12 | pages = 1685–95 | date = December 1998 | pmid = 9866203 | doi = 10.1093/oxfordjournals.molbev.a025895 | doi-access = free }}</ref>"
+ },
+ "rickettsia": {
+  "title": "Rickettsia prowazekii",
+  "rev": 1386381662,
+  "range": null
+ },
+ "bacillus": {
+  "title": "Bacillus subtilis",
+  "rev": 1389821074,
+  "range": null
+ },
+ "streptomyces": {
+  "title": "Streptomyces albidoflavus",
+  "rev": 1335474466,
+  "range": null
+ },
+ "deinococcus": {
+  "title": "Deinococcus radiodurans",
+  "rev": 1384109165,
+  "range": null
+ },
+ "thermotoga": {
+  "title": "Thermotoga maritima",
+  "rev": 1314610206,
+  "range": null
+ },
+ "asgard": {
+  "title": "Promethearchaeum",
+  "rev": 1387266509,
+  "range": null
+ },
+ "methanocaldococcus": {
+  "title": "Methanocaldococcus jannaschii",
+  "rev": 1376116238,
+  "range": null
+ },
+ "sulfolobus": {
+  "title": "Sulfolobus acidocaldarius",
+  "rev": 1375923392,
+  "range": null
+ },
+ "halobacterium": {
+  "title": "Halobacterium salinarum",
+  "rev": 1390645100,
+  "range": null
+ },
+ "giardia": {
+  "title": "Giardia duodenalis",
+  "rev": 1372876603,
+  "range": null
+ },
+ "euglena": {
+  "title": "Euglena gracilis",
+  "rev": 1390171752,
+  "range": null
+ },
+ "amoeba": {
+  "title": "Amoeba proteus",
+  "rev": 1386284727,
+  "range": null
+ },
+ "dictyostelium": {
+  "title": "Dictyostelium discoideum",
+  "rev": 1392266939,
+  "range": null
+ },
+ "paramecium": {
+  "title": "Paramecium caudatum",
+  "rev": 1289350646,
+  "range": null
+ },
+ "plasmodium": {
+  "title": "Plasmodium falciparum",
+  "rev": 1390735557,
+  "range": null
+ },
+ "coccolithophore": {
+  "title": "Gephyrocapsa huxleyi",
+  "rev": 1384489078,
+  "range": null
+ },
+ "giant-kelp": {
+  "title": "Macrocystis",
+  "rev": 1387654755,
+  "range": null
+ },
+ "bangiomorpha": {
+  "title": "Bangiomorpha",
+  "rev": 1353145056,
+  "range": "{{Long fossil range | 1047| ps= +13/–17&nbsp;Ma|earliest=1060|latest=1030}}"
+ },
+ "choanoflagellate": null,
+ "chlamydomonas": {
+  "title": "Chlamydomonas reinhardtii",
+  "rev": 1383754215,
+  "range": null
+ },
+ "stonewort": {
+  "title": "Chara braunii",
+  "rev": 1379398624,
+  "range": null
+ },
+ "liverwort": {
+  "title": "Marchantia polymorpha",
+  "rev": 1368026746,
+  "range": null
+ },
+ "cooksonia": {
+  "title": "Cooksonia",
+  "rev": 1384379239,
+  "range": "{{Geological range/linked|Wenlock|Early Devonian|link1=Wenlock (Silurian)|ref=<ref name=\"Edwards-1980\"/><ref name=\"Boyce-2008\"/>}}"
+ },
+ "rhynia": {
+  "title": "Rhynia",
+  "rev": 1327942828,
+  "range": "{{geological range/linked|Early Devonian}}"
+ },
+ "lepidodendron": {
+  "title": "Lepidodendron",
+  "rev": 1392659145,
+  "range": "{{fossilrange|Early Carboniferous|Late Permian}}"
+ },
+ "horsetail": {
+  "title": "Equisetum arvense",
+  "rev": 1379571962,
+  "range": null
+ },
+ "bracken": {
+  "title": "Pteridium aquilinum",
+  "rev": 1387102843,
+  "range": null
+ },
+ "archaeopteris": {
+  "title": "Archaeopteris",
+  "rev": 1386294068,
+  "range": "{{Geological range|385|323|Middle Devonian - Mississippian}}\n{{Period fossil range|Devonian-Carboniferous|385|323}}"
+ },
+ "glossopteris": {
+  "title": "Glossopteris",
+  "rev": 1390803085,
+  "range": "{{Fossil range|Cisuralian|Changhsingian|[[Cisuralian]]-[[Changhsingian]]}}<ref>{{Cite web|url=https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=157151|title=PBDB|website=paleobiodb.org}}</ref><ref name=\"Fielding et al 2019\">{{cite journal |last1=Fielding |first1=CR |last2=Frank |first2=TD |last3=Vajda |first3=V |last4=McLoughlin |first4=S |last5=Mays |first5=C |last6=Tevyaw |first6=AP |last7=Winguth |first7=A |last8=Winguth |first8=C | last9=Nicoll |first9=RS |last10=Bocking |first10=M |last11=Crowley |first11=JL | title= Age and pattern of the southern high-latitude continental end-Permian extinction constrained by multiproxy analysis |journal=Nature Communications |date=23 January 2019 |volume=10 |number=385 |page=385 |doi=10.1038/s41467-018-07934-z |pmid=30674880 |pmc=6344581 |bibcode=2019NatCo..10..385F |doi-access=free }}</ref>"
+ },
+ "ginkgo": {
+  "title": "Ginkgo biloba",
+  "rev": 1392811926,
+  "range": "{{Geological range|51.5|0}}Early [[Eocene]] ([[Ypresian]]) – [[Holocene|Present]]<ref name=Mustoe>{{cite journal |last1=Mustoe |first1=G.E. |year=2002 |title=Eocene Ginkgo leaf fossils from the Pacific Northwest |journal=Canadian Journal of Botany |volume=80 |pages=1078–1087 |doi=10.1139/b02-097 |issue=10 |bibcode=2002CaJB...80.1078M }}</ref>"
+ },
+ "sago-cycad": {
+  "title": "Cycas revoluta",
+  "rev": 1365345740,
+  "range": null
+ },
+ "giant-sequoia": {
+  "title": "Sequoiadendron giganteum",
+  "rev": 1389144199,
+  "range": null
+ },
+ "archaefructus": {
+  "title": "Archaefructus",
+  "rev": 1369352723,
+  "range": "[[Early Cretaceous]] {{fossilrange|125}}"
+ },
+ "amborella": {
+  "title": "Amborella",
+  "rev": 1382062948,
+  "range": null
+ },
+ "oak": {
+  "title": "Quercus robur",
+  "rev": 1387404264,
+  "range": null
+ },
+ "wheat": {
+  "title": "Common wheat",
+  "rev": 1391404063,
+  "range": null
+ },
+ "sunflower": {
+  "title": "Common sunflower",
+  "rev": 1392510838,
+  "range": null
+ },
+ "bakers-yeast": {
+  "title": "Saccharomyces cerevisiae",
+  "rev": 1384753745,
+  "range": null
+ },
+ "fly-agaric": {
+  "title": "Amanita muscaria",
+  "rev": 1389957694,
+  "range": null
+ },
+ "paleopyrenomycites": {
+  "title": "Paleopyrenomycites",
+  "rev": 1329424321,
+  "range": "{{fossilrange|Pragian}}"
+ },
+ "penicillium": {
+  "title": "Penicillium rubens",
+  "rev": 1373656981,
+  "range": null
+ },
+ "root-fungus": {
+  "title": "Rhizophagus irregularis",
+  "rev": 1374676724,
+  "range": null
+ },
+ "chytrid": {
+  "title": "Batrachochytrium dendrobatidis",
+  "rev": 1390092302,
+  "range": null
+ },
+ "bread-mould": {
+  "title": "Rhizopus stolonifer",
+  "rev": 1376177991,
+  "range": null
+ },
+ "sponge": {
+  "title": "Amphimedon queenslandica",
+  "rev": 1368834150,
+  "range": null
+ },
+ "comb-jelly": {
+  "title": "Mnemiopsis",
+  "rev": 1391433353,
+  "range": null
+ },
+ "trichoplax": {
+  "title": "Trichoplax",
+  "rev": 1391156552,
+  "range": null
+ },
+ "moon-jelly": {
+  "title": "Aurelia aurita",
+  "rev": 1383738367,
+  "range": null
+ },
+ "staghorn-coral": {
+  "title": "Acropora millepora",
+  "rev": 1313817197,
+  "range": null
+ },
+ "charnia": {
+  "title": "Charnia",
+  "rev": 1385820967,
+  "range": "Late [[Ediacaran]], {{long fossil range|570|550|ref=<ref name=\"Leicester\">{{cite web | title=Leicester's fossil celebrity: Charnia and the evolution of early life | url=http://www.le.ac.uk/gl/charnia2007/AbstractBooklet2007r.pdf | website=University of Leicester | access-date=5 April 2016 | archive-date=8 March 2021 | archive-url=https://web.archive.org/web/20210308141852/https://www.le.ac.uk/gl/charnia2007/AbstractBooklet2007r.pdf | url-status=dead }}</ref>}}{{period fossil range|Neoproterozoic|570|550}}"
+ },
+ "dickinsonia": {
+  "title": "Dickinsonia",
+  "rev": 1387838507,
+  "range": "Late [[Ediacaran]], {{long Geological range|567|550}}{{period fossil range|Neoproterozoic|567|550}}"
+ },
+ "kimberella": {
+  "title": "Kimberella",
+  "rev": 1385825595,
+  "range": "[[Ediacaran]], {{fossil range|earliest=570|558|555.3}}"
+ },
+ "archaeocyathus": {
+  "title": "Archaeocyatha",
+  "rev": 1391958683,
+  "range": "{{fossil range|earliest=545|Fortunian|Middle Cambrian|Fortunian<ref name=\"c507\">{{cite journal | last1=Wang | first1=Qi | last2=Dai | first2=Qiaokun | last3=Vayda | first3=Prescott | last4=Luo | first4=Jinzhou | last5=Shao | first5=Tiequan | last6=Liu | first6=Yunhuan | last7=Hua | first7=Hong | last8=Xiao | first8=Shuhai | title=Fortunian archaeocyath sponges acquired biomineralization in the beginning of the Cambrian explosion | journal=Geology | date=2025-04-04 | issn=0091-7613 | doi=10.1130/G53249.1 | url=https://pubs.geoscienceworld.org/geology/article/doi/10.1130/G53249.1/653480/Fortunian-archaeocyath-sponges-acquired | access-date=2025-04-19 | page=| url-access=subscription | doi-access=free }}</ref> - Mid Cambrian (possible [[Ediacaran]] records<ref name=arimasia>{{cite journal |last1=Runnegar |first1=Bruce |last2=Gehling |first2=James G. |last3=Jensen |first3=Sören |last4=Saltzman |first4=Matthew R. |title=Ediacaran paleobiology and biostratigraphy of the Nama Group, Namibia, with emphasis on the erniettomorphs, tubular and trace fossils, and a new sponge, Arimasia germsi n. gen. n. sp. |journal=Journal of Paleontology |date=October 2024 |volume=98 |issue=S94 |pages=1–59 |doi=10.1017/jpa.2023.81|bibcode=2024JPal...98S...1R |doi-access=free }}</ref>)}}"
+ },
+ "anomalocaris": {
+  "title": "Anomalocaris",
+  "rev": 1391671293,
+  "range": "[[Cambrian Series 2|Early Cambrian]] to [[Middle Cambrian]] ([[Cambrian Stage 3|Stage 3]] to [[Guzhangian]]), {{fossil range|520|499|reference=<ref name=\"Lerosey-Aubril-2014\"/>}}{{Period fossil range|Cambrian|520|499}}"
+ },
+ "hallucigenia": {
+  "title": "Hallucigenia",
+  "rev": 1389422596,
+  "range": "{{Fossil range |Cambrian Stage 3|Middle Cambrian}}"
+ },
+ "opabinia": {
+  "title": "Opabinia",
+  "rev": 1390803811,
+  "range": "[[Middle Cambrian]] ([[Wuliuan]]), {{fossilrange|505}}"
+ },
+ "tardigrade": null,
+ "trilobite": {
+  "title": "Elrathia",
+  "rev": 1391694967,
+  "range": "Middle [[Cambrian]], {{Fossil range|513.0|498.5|ref=<ref name=FWElrathia>[https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=20481 ''Elrathia''] at [[Fossilworks]].org</ref>}}"
+ },
+ "eurypterus": {
+  "title": "Eurypterus",
+  "rev": 1389940997,
+  "range": "[[Silurian]], {{fossil range|432|418.1}}\n{{period fossil range|Silurian|432|418.1}}"
+ },
+ "horseshoe-crab": {
+  "title": "Atlantic horseshoe crab",
+  "rev": 1391402379,
+  "range": null
+ },
+ "garden-spider": {
+  "title": "Araneus diadematus",
+  "rev": 1365178067,
+  "range": null
+ },
+ "arthropleura": {
+  "title": "Arthropleura",
+  "rev": 1385819802,
+  "range": "Early [[Viséan]]-[[Sakmarian]], {{fossil range|344|292|ref=<ref name=complete2024/>}}\n{{Period fossil range|Carboniferous-Permian|344|292}}"
+ },
+ "lobster": {
+  "title": "American lobster",
+  "rev": 1392419414,
+  "range": "{{fossil range|Pleistocene|Recent}}"
+ },
+ "meganeura": {
+  "title": "Meganeura",
+  "rev": 1387292517,
+  "range": "[[Carboniferous]], [[Pennsylvanian (geology)|Late&nbsp;Pennsylvanian]] {{Geological range|Gzhelian|Gzhelian|([[Gzhelian]])|ref= <ref name=PBDB>{{Cite PBDB|taxon|175803|Meganeura}}</ref>}}"
+ },
+ "honeybee": {
+  "title": "Western honey bee",
+  "rev": 1390423667,
+  "range": "{{fossil range|Oligocene|Recent}}"
+ },
+ "fruit-fly": {
+  "title": "Drosophila melanogaster",
+  "rev": 1391198535,
+  "range": null
+ },
+ "monarch": {
+  "title": "Monarch butterfly",
+  "rev": 1390393785,
+  "range": null
+ },
+ "ladybird": {
+  "title": "Coccinella septempunctata",
+  "rev": 1391452367,
+  "range": null
+ },
+ "ammonite": {
+  "title": "Dactylioceras",
+  "rev": 1389549201,
+  "range": "{{fossil range|Pliensbachian|Toarcian|ref=<ref name=\"Sepkoski Ceph\">{{cite web |last=Sepkoski |first=Jack |title=Sepkoski's Online Genus Database |year=2002 |url=http://strata.geology.wisc.edu/jack/showgenera.php?taxon=231&rank=class |access-date=2014-05-28}}</ref>}}"
+ },
+ "belemnite": {
+  "title": "Belemnitella",
+  "rev": 1391526290,
+  "range": "{{fossil range|84.9|66.043}}"
+ },
+ "octopus": {
+  "title": "Common octopus",
+  "rev": 1390088139,
+  "range": "{{fossil range|Pleistocene|Recent|[[Pleistocene]] to recent|ref=<ref>{{cite journal |last1=Quinteiro |first1=Javier |last2=Rodríguez-Castro |first2=Jorge |last3=Rey-Méndez |first3=Manuel |last4=González-Henríquez |first4=Nieves |title=Phylogeography of the insular populations of common octopus, Octopus vulgaris Cuvier, 1797, in the Atlantic Macaronesia |journal=PLOS ONE |date=19 March 2020 |volume=15 |issue=3 |pages=e0230294 |doi=10.1371/journal.pone.0230194 |pmid=32191765 |pmc=7082011 |bibcode=2020PLoSO..1530294Q |doi-access=free }}</ref>}}"
+ },
+ "nautilus": {
+  "title": "Chambered nautilus",
+  "rev": 1387320841,
+  "range": "{{Fossil range|Pleistocene|Holocene|earliest=3}}"
+ },
+ "garden-snail": {
+  "title": "Cornu aspersum",
+  "rev": 1388856172,
+  "range": null
+ },
+ "oyster": {
+  "title": "Pacific oyster",
+  "rev": 1390658442,
+  "range": null
+ },
+ "earthworm": {
+  "title": "Lumbricus terrestris",
+  "rev": 1374796561,
+  "range": null
+ },
+ "lingula": {
+  "title": "Lingula anatina",
+  "rev": 1334171821,
+  "range": null
+ },
+ "mucrospirifer": {
+  "title": "Mucrospirifer",
+  "rev": 1340631238,
+  "range": "{{fossil range|Emsian|Tournaisian|[[Emsian]]-[[Tournasian]]<ref name='PBDB'>[https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=29445 Paleobiology Database]</ref>}}"
+ },
+ "wiwaxia": {
+  "title": "Wiwaxia",
+  "rev": 1392760176,
+  "range": "[[Cambrian Series 2|Early Cambrian]] to [[Middle Cambrian]] ([[Cambrian Stage 3|Stage 3]] to [[Wuliuan]]), {{Geological range|520|505|latest=Darriwilian|refs=<ref name=Kimming-etal-2019/>}}\n<small>Possible record of [[Late Cambrian]] and [[Ordovician]] period</small>"
+ },
+ "sea-urchin": {
+  "title": "Strongylocentrotus purpuratus",
+  "rev": 1390222329,
+  "range": null
+ },
+ "starfish": {
+  "title": "Common starfish",
+  "rev": 1379223320,
+  "range": null
+ },
+ "graptolite": {
+  "title": "Didymograptus",
+  "rev": 1348827917,
+  "range": "[[Middle Ordovician]]<br>~{{fossil range|478|443}}"
+ },
+ "pikaia": {
+  "title": "Pikaia",
+  "rev": 1387371961,
+  "range": "[[Miaolingian|Middle Cambrian]] {{Fossil range|505}} {{period fossil range|Cambrian|505}}"
+ },
+ "sea-squirt": {
+  "title": "Ciona intestinalis",
+  "rev": 1391174509,
+  "range": null
+ },
+ "lancelet": {
+  "title": "Branchiostoma lanceolatum",
+  "rev": 1376789844,
+  "range": null
+ },
+ "haikouichthys": {
+  "title": "Haikouichthys",
+  "rev": 1392775262,
+  "range": "[[Cambrian Stage 3]], {{Fossil range |518 |ref=<ref>{{Cite journal |last1=Yang |first1=C. |last2=Li |first2=X.-H. |last3=Zhu |first3=M. |last4=Condon |first4=D. J. |last5=Chen |first5=J. |date=2018 |title=Geochronological constraint on the Cambrian Chengjiang biota, South China |journal=Journal of the Geological Society |volume=175 |issue=4 |pages=659–666 |doi=10.1144/jgs2017-103 |bibcode=2018JGSoc.175..659Y |s2cid=135091168 |issn=0016-7649 |url=http://nora.nerc.ac.uk/id/eprint/521412/1/2018-JGS-Chuan%20Yang%20et%20al.pdf}}</ref>}}"
+ },
+ "sea-lamprey": {
+  "title": "Sea lamprey",
+  "rev": 1389958661,
+  "range": null
+ },
+ "cephalaspis": {
+  "title": "Cephalaspis",
+  "rev": 1383526072,
+  "range": "[[Early Devonian]] ([[Lochkovian]] to [[Emsian]]), {{fossil range|415|398}}"
+ },
+ "dunkleosteus": {
+  "title": "Dunkleosteus",
+  "rev": 1391782139,
+  "range": "[[Late Devonian]] ([[Frasnian]] to [[Famennian]]), {{Fossil range|382|358}}\n{{Period fossil range|Devonian|382|358}}"
+ },
+ "great-white": {
+  "title": "Great white shark",
+  "rev": 1392633680,
+  "range": "[[Pliocene|Early Pliocene]] – [[Holocene|Recent]] {{Fossilrange|5|0|ref=<ref name=Boessenecker2019 />}}{{Period fossil range|Neogene-Quaternary|5|0}}"
+ },
+ "megalodon": {
+  "title": "Megalodon",
+  "rev": 1390910929,
+  "range": "{{longitem|[[Early Miocene]] to [[Early Pliocene]] ([[Aquitanian age|Aquitanian]]–[[Zanclean]]), c. {{Geological range|23|3.58}}{{Period fossil range|Neogene|23|3.58}}}}"
+ },
+ "zebrafish": {
+  "title": "Zebrafish",
+  "rev": 1380373470,
+  "range": null
+ },
+ "seahorse": {
+  "title": "Short-snouted seahorse",
+  "rev": 1387347243,
+  "range": null
+ },
+ "coelacanth": {
+  "title": "West Indian Ocean coelacanth",
+  "rev": 1390377221,
+  "range": "| image = Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png"
+ },
+ "lungfish": {
+  "title": "Australian lungfish",
+  "rev": 1384673030,
+  "range": "{{Fossil range|28.40|0}} [[Rupelian]] – [[Holocene|Recent]]<ref>{{cite web |title=Neoceratodus forsteri Krefft 1870 |url=https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=194486&is_real_user=1 |website=PBDB}}</ref>"
+ },
+ "eusthenopteron": {
+  "title": "Eusthenopteron",
+  "rev": 1337535782,
+  "range": "[[Devonian|Late Devonian]], {{fossil range|383.7|372.2}}"
+ },
+ "tiktaalik": {
+  "title": "Tiktaalik",
+  "rev": 1388939645,
+  "range": "[[Late Devonian]] ([[Frasnian]]), {{Fossil range|375|earliest=383}} {{period fossil range|Devonian|375|earliest=383}}"
+ },
+ "acanthostega": {
+  "title": "Acanthostega",
+  "rev": 1390378533,
+  "range": "[[Late Devonian]] ([[Famennian]]), {{Fossil range|365}}"
+ },
+ "ichthyostega": {
+  "title": "Ichthyostega",
+  "rev": 1390389379,
+  "range": "[[Late Devonian]] ([[Famennian]]), {{Fossil range|365|360}}{{Period fossil range|Devonian|365|360}}"
+ },
+ "eryops": {
+  "title": "Eryops",
+  "rev": 1371900429,
+  "range": "[[Pennsylvanian (geology)|Pennsylvanian]] to [[Cisuralian]] ([[Gzhelian]] to [[Kungurian]]), {{fossilrange|303|275}}\n{{Period fossil range|Carboniferous-Permian|303|275}}"
+ },
+ "axolotl": {
+  "title": "Axolotl",
+  "rev": 1392282753,
+  "range": null
+ },
+ "common-frog": {
+  "title": "Common frog",
+  "rev": 1371074037,
+  "range": "{{Fossil range|Early Pleistocene|present}}"
+ },
+ "ichthyosaurus": {
+  "title": "Ichthyosaurus",
+  "rev": 1392285645,
+  "range": "[[Jurassic]]<br/><small>Possible [[Late Triassic]] ([[Rhaetian]]) record, but yet to be confirmed</small><ref name=Lomax2019>{{cite web|last1=Lomax|first1=D.R.|year=2019|title=A revision of Ichthyosaurus (Reptilia, Ichthyosauria)|publisher=Manchester eScholar|location=The University of Manchester|url=https://www.research.manchester.ac.uk/portal/files/127924285/FULL_TEXT.PDF|pages=1–414|s2cid=210305170}}</ref><br/>{{fossil range|199.5|192.9|earliest=Rhaetian}}\n{{Period fossil range|Jurassic|199.5|192.9|earliest=Rhaetian}}"
+ },
+ "plesiosaurus": {
+  "title": "Plesiosaurus",
+  "rev": 1374370901,
+  "range": "[[Early Jurassic]], {{Fossil range|199.5|192.9}}\n{{Period fossil range|Jurassic|199.5|192.9}}|"
+ },
+ "mosasaurus": {
+  "title": "Mosasaurus",
+  "rev": 1390060229,
+  "range": "[[Campanian]]-[[Maastrichtian]], {{fossil range|82.7|66.0|ref=<ref name=GeologicTime>{{citation|author1=James G. Ogg|author2=Linda A. Hinnov|chapter=Cretaceous|year=2012|pages=793–853|editor1=Felix M. Gradstein|editor2=James G. Ogg|editor3=Mark D. Schmitz|editor4=Gabi M. Ogg|title=The Geologic Time Scale|publisher=Elsevier|place=Oxford|doi=10.1016/B978-0-444-59425-9.00027-5|isbn=978-0-444-59425-9|s2cid=127523816}}</ref><ref name=Gallagher2005>{{cite journal|author=William B. Gallagher|title=Recent mosasaur discoveries from New Jersey and Delaware, USA: stratigraphy, taphonomy and implications for mosasaur extinction|year=2005|journal=Netherlands Journal of Geosciences|volume=84|issue=3|pages=241–245|doi=10.1017/S0016774600021028|doi-access=free|bibcode=2005NJGeo..84..241G }}</ref><ref name=Gallagher1984>{{cite journal|author=William B. Gallagher|title=Paleoecology of the Delaware Valley region, Part II: Cretaceous to Quaternary|year=1984|journal=The Mosasaur|volume=2|issue=1|pages=9–43|url=https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxkdnBzcGFsZW98Z3g6NzMyMmYyZDM2ZGE0MWE5MA}}</ref><ref name=Obasietal>{{cite journal|author1=Christian C. Obasi|author2=Dennis O. Terry Jr.|author3=George H. Myer|author4=David E. Grandstaff|title=Glauconite Composition and Morphology, Shocked Quartz, and the Origin of the Cretaceous(?) Main Fossiliferous Layer (MFL) in Southern New Jersey, U.S.A.|year=2011|journal=Journal of Sedimentary Research|volume=81|issue=1|pages=479–"
+ },
+ "pteranodon": {
+  "title": "Pteranodon",
+  "rev": 1391470526,
+  "range": "[[Late Cretaceous]] ([[Santonian]]-[[Campanian]]), {{Fossil range|86|78.25|earliest=88}}<ref name=\"Starkey Habib pteranodontid wing\">{{cite journal |last1=Starkey |first1=Rebecca |last2=Habib |first2=Michael |last3=Persons |first3=W. Scott |title=A pteranodontid wing with traces of extensive invertebrate scavenging from the Pierre Shale (Sharon Springs Member, Campanian–Maastrichtian), east central Wyoming (Niobrara County) |journal=Cretaceous Research |date=June 2024 |volume=158 |article-number=105837 |doi=10.1016/j.cretres.2024.105837 |bibcode=2024CrRes.15805837S }}</ref>"
+ },
+ "tuatara": {
+  "title": "Tuatara",
+  "rev": 1392756136,
+  "range": "Early [[Miocene]] – present, {{fossilrange| 19|0|earliest=19}}<ref>{{cite web |title=''Sphenodon'' |website=Paleobiology Database |url=https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=92231&is_real_user=1 |archive-url=https://web.archive.org/web/20200715230031/https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=92231&is_real_user=1 |archive-date=15 July 2020}}</ref>"
+ },
+ "komodo-dragon": {
+  "title": "Komodo dragon",
+  "rev": 1388106998,
+  "range": "<br />[[Pliocene]]–[[Holocene]],<ref name=\"aust\"/> {{fossilrange|3.8|0}}"
+ },
+ "green-turtle": {
+  "title": "Green sea turtle",
+  "rev": 1390947280,
+  "range": "{{Fossil range|0.21|0|ref=<ref>{{cite web|url=https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=173399|title=Chelonia mydas (green turtle)|website=Paleobiology Database}}</ref>}}"
+ },
+ "nile-crocodile": {
+  "title": "Nile crocodile",
+  "rev": 1389408068,
+  "range": "[[Late Miocene]]–[[Holocene|Present]], {{fossil_range|7|0|ref=<ref name= Storrs/>}}"
+ },
+ "herrerasaurus": {
+  "title": "Herrerasaurus",
+  "rev": 1378598197,
+  "range": "[[Late Triassic]] ([[Carnian]]), {{fossil range|231.4|228.91}}{{period fossil range|Triassic|231.4|228.91}}"
+ },
+ "diplodocus": {
+  "title": "Diplodocus",
+  "rev": 1391975321,
+  "range": "[[Late Jurassic]] ([[Kimmeridgian]]), {{Fossilrange|152.07|149.1}}"
+ },
+ "stegosaurus": {
+  "title": "Stegosaurus",
+  "rev": 1391992523,
+  "range": "[[Late Jurassic]] ([[Kimmeridgian]] to [[Tithonian]]), {{Fossil range|155|145|latest=145}}{{Period fossil range|Jurassic|155|145|latest=145}}"
+ },
+ "triceratops": {
+  "title": "Triceratops",
+  "rev": 1392751711,
+  "range": "[[Late Cretaceous]] {{Geological range|69|66|ref=<ref name=\"hcfage\"/>|earliest=70}}{{period fossil range|Cretaceous|68|66}}"
+ },
+ "parasaurolophus": {
+  "title": "Parasaurolophus",
+  "rev": 1391019260,
+  "range": "[[Late Cretaceous]]  ([[Campanian]]), {{fossilrange|76.5|73|latest=66}}{{period fossil range|Cretaceous|76.5|73|latest=66}} <small> Possible record during the [[Maastrichtian]] </small>"
+ },
+ "spinosaurus": {
+  "title": "Spinosaurus",
+  "rev": 1392644546,
+  "range": "[[Late Cretaceous]],<br />{{Fossil range|earliest=Albian|Cenomanian|Cenomanian|[[Cenomanian]] (possible [[Albian]] records)<ref name=\"BufOua02\" /><ref name=\"Taquet1998\">{{Cite journal |last1=Taquet |first1=P. |last2=and Russell |first2=D.A. |year=1998 |title=New data on spinosaurid dinosaurs from the Early Cretaceous of the Sahara |url=http://lesdinos.free.fr/spi329.pdf |journal=Comptes Rendus de l'Académie des Sciences, Série IIA |volume=327 |issue=5 |pages=347–353 |bibcode=1998CRASE.327..347T |doi=10.1016/S1251-8050(98)80054-2 |access-date=September 22, 2010}}</ref>}}\n{{Period fossil range|Cretaceous|Cenomanian|earliest=Albian}}"
+ },
+ "tyrannosaurus": {
+  "title": "Tyrannosaurus",
+  "rev": 1392842180,
+  "range": "[[Late Cretaceous]]<br />(late [[Maastrichtian]]), {{Fossil range|earliest=77|69.4|66}}{{Period fossil range|Cretaceous|earliest=77|69.4|66}} Possible middle [[Campanian]] record"
+ },
+ "velociraptor": {
+  "title": "Velociraptor",
+  "rev": 1392665823,
+  "range": "[[Late Cretaceous]] ([[Campanian]]), ~{{fossil range|75|71}}{{Period fossil range|Cretaceous|75|71}} Possible later [[Maastrichtian]] record<ref name=\"auto\">{{Cite book |title=Feathered dragons: studies on the transition from dinosaurs to birds |date=2004 |publisher=Indiana University Press |isbn=978-0-253-34373-4 |editor-last=Currie |editor-first=Philip J. |series=Life of the past |location=Bloomington}}</ref>"
+ },
+ "archaeopteryx": {
+  "title": "Archaeopteryx",
+  "rev": 1391665370,
+  "range": "[[Late Jurassic]] ([[Tithonian]]), {{fossil range|150.8|148.5}} {{Period fossil range|Jurassic|150.8|148.5}}"
+ },
+ "ostrich": {
+  "title": "Common ostrich",
+  "rev": 1392432831,
+  "range": "{{Geological range|15|0}}{{small|Early [[Miocene]] to [[Holocene|Present]]}}"
+ },
+ "chicken": {
+  "title": "Red junglefowl",
+  "rev": 1386482643,
+  "range": null
+ },
+ "dodo": {
+  "title": "Dodo",
+  "rev": 1392548871,
+  "range": "{{Geological range|Northgrippian|0.000364|[[Middle Holocene]]<ref name=Rijsdijk2011/> - [[1662]] AD<ref name=IUCN2012/>}}\n{{Period fossil range|Quaternary|Northgrippian|0.000364}}"
+ },
+ "emperor-penguin": {
+  "title": "Emperor penguin",
+  "rev": 1391702559,
+  "range": null
+ },
+ "raven": {
+  "title": "Common raven",
+  "rev": 1390739129,
+  "range": "{{fossilrange|Middle Pleistocene|Recent}}"
+ },
+ "dimetrodon": {
+  "title": "Dimetrodon",
+  "rev": 1388523142,
+  "range": "[[Permian]], [[Cisuralian]] ([[Asselian]])–[[Guadalupian]] ([[Roadian]]), {{fossil range|294.1|271|ref=<ref name=BromackerAge>{{cite journal |last1= Marchetti |first1= Lorenzo |last2= Stubenrauch |first2= Jakob |last3= Käßner |first3= Alexandra |last4= Tichomirowa |first4= Marion |last5= König |first5= Sophie |last6= Pint |first6= Anna |last7= Voigt |first7= Thomas |date= July 2026 |title= First high-precision radioisotopic age from the Permian Bromacker lagerstätte (Tambach Formation, Germany) and implications for biochronology and biota evolution |url= https://linkinghub.elsevier.com/retrieve/pii/S1342937X26000675 |journal= Gondwana Research |volume= 155 |pages= 283–299 |doi= 10.1016/j.gr.2026.02.005 |bibcode= 2026GondR.155..283M |issn= 1342-937X |url-access= subscription |access-date= }}</ref><ref name=ExtinctionTimes /><ref name=PBDB/>}}\n{{period fossil range|Permian|294.1|271}}"
+ },
+ "lystrosaurus": {
+  "title": "Lystrosaurus",
+  "rev": 1392312224,
+  "range": "[[Late Permian]] ([[Lopingian]]){{snd}}[[Early Triassic]] ([[Olenekian]]), {{Fossil range|253.48|248|ref=<ref name=RobertGastaldo/><ref>{{Cite journal |last=Rubidge |first=Bruce S. |last2=Erwin |first2=Douglas H. |last3=Ramezani |first3=Jahandar |last4=Bowring |first4=Samuel A. |last5=de Klerk |first5=William J. |date=2013 |title=High-precision temporal calibration of Late Permian vertebrate biostratigraphy: U-Pb zircon constraints from the Karoo Supergroup, South Africa |url=https://www.researchgate.net/publication/235425592 |journal=Geology |volume=41 |issue=3 |pages=363-366}}</ref><ref name=\"JosephEastman\">{{Cite book |last=Eastman |first=Joseph T. |title=Antarctic Fish Biology: Evolution in a Unique Environment |url=https://books.google.com/books?id=xEjgBAAAQBAJ&dq=Lystrosaurus+248+243&pg=PA29 |year=2013 |publisher=Elsevier Science |isbn=9781483288444 |pages=29}}</ref>}}{{Period fossil range|Permian-Triassic|253.48|248}}"
+ },
+ "thrinaxodon": {
+  "title": "Thrinaxodon",
+  "rev": 1378281726,
+  "range": "[[Early Triassic]], {{Fossil range|251|247}}"
+ },
+ "morganucodon": {
+  "title": "Morganucodon",
+  "rev": 1387250626,
+  "range": "[[Late Triassic]]-[[Middle Jurassic]] {{Fossilrange|Rhaetian|Bathonian}}"
+ },
+ "platypus": {
+  "title": "Platypus",
+  "rev": 1385840908,
+  "range": "{{Fossil range/linked|Pliocene|Recent}}"
+ },
+ "red-kangaroo": {
+  "title": "Red kangaroo",
+  "rev": 1390514854,
+  "range": "{{Fossil range|2|0}}<small>Early [[Pleistocene]] – Recent</small>"
+ },
+ "armadillo": {
+  "title": "Nine-banded armadillo",
+  "rev": 1391927139,
+  "range": null
+ },
+ "african-elephant": {
+  "title": "African bush elephant",
+  "rev": 1391128713,
+  "range": "{{Fossilrange|Pleistocene|Recent}}"
+ },
+ "woolly-mammoth": {
+  "title": "Woolly mammoth",
+  "rev": 1391436922,
+  "range": "{{longitem|style=line-height:1.25em|{{nowrap|[[Middle Pleistocene]] – Late [[Holocene]]}} {{fossil range|0.4|0.004|{{nowrap|(c. 400,000–2000 BC)<ref name=\"Mammoth evolution\" /><ref name=\"Mammoth-Pyramid\" />}}}}}}{{period fossil range|Quaternary|0.4|0.004}}"
+ },
+ "house-mouse": {
+  "title": "House mouse",
+  "rev": 1391536414,
+  "range": null
+ },
+ "flying-fox": {
+  "title": "Large flying fox",
+  "rev": 1387276153,
+  "range": null
+ },
+ "dog": {
+  "title": "Dog",
+  "rev": 1392798529,
+  "range": "{{fossil range|0.0142|0}} [[Late Pleistocene]] (14,200 years ago) to present<ref name=Thalmann2018 />"
+ },
+ "cat": {
+  "title": "Cat",
+  "rev": 1392603044,
+  "range": "{{fossil range|0.0095|0}}<br/> [[Holocene]] to present (9,500 years ago)"
+ },
+ "horse": {
+  "title": "Horse",
+  "rev": 1387623215,
+  "range": null
+ },
+ "hippo": {
+  "title": "Hippopotamus",
+  "rev": 1392586698,
+  "range": "{{fossilrange|Pleistocene|Recent}}"
+ },
+ "indohyus": {
+  "title": "Indohyus",
+  "rev": 1390003304,
+  "range": "[[Eocene]] ([[Lutetian]]), {{fossilrange|48.7|45.4}}{{Period fossil range|Paleogene|48.7|45.4}}"
+ },
+ "pakicetus": {
+  "title": "Pakicetus",
+  "rev": 1389931674,
+  "range": "[[Eocene]] ([[Ypresian]]), {{Fossil range|48.7|45.4|ref=<ref>{{Cite journal|last1=Bajpai|first1=S.|last2=Gingerich|first2=P. D.|date=22 December 1998|title=A new Eocene archaeocete (Mammalia, Cetacea) from India and the time of origin of whales|journal=Proceedings of the National Academy of Sciences|language=en|volume=95|issue=26|pages=15464–15468|doi=10.1073/pnas.95.26.15464|issn=0027-8424|pmc=28065|pmid=9860991|bibcode=1998PNAS...9515464B|doi-access=free}}</ref><ref name=\":1\" />}}{{Period fossil range|Paleogene|48.7|45.4}}"
+ },
+ "ambulocetus": {
+  "title": "Ambulocetus",
+  "rev": 1390356459,
+  "range": "[[Eocene]] ([[Lutetian]]), {{Fossil range|48|47}} {{Period fossil range|Paleogene|48|47}}"
+ },
+ "basilosaurus": {
+  "title": "Basilosaurus",
+  "rev": 1391433662,
+  "range": "[[Eocene]] ([[Bartonian]] to [[Priabonian]]),<ref>{{cite web |title=Dir Abu Lifa (Eocene of Egypt) |url=https://paleobiodb.org/classic/basicCollectionSearch?collection_no=40516&is_real_user=1 |website=PBDB |publisher=Mark Uhen |access-date=14 May 2019 |archive-date=18 July 2020 |archive-url=https://web.archive.org/web/20200718085053/https://www.paleobiodb.org/classic/basicCollectionSearch?collection_no=40516&is_real_user=1 |url-status=live }}</ref> {{Fossil range|41.3|33.9}}{{period fossil range|Paleogene|41.3|33.9}}"
+ },
+ "blue-whale": {
+  "title": "Blue whale",
+  "rev": 1392663898,
+  "range": "[[Calabrian (stage)|Early Pleistocene]] – Recent {{fossil range|1.5|0|ref=<ref name=\"Bianucci_etal_2019\" />}}"
+ },
+ "australopithecus": {
+  "title": "Australopithecus afarensis",
+  "rev": 1385819967,
+  "range": "{{nowrap|[[Zanclean]] – [[Piacenzian]]}}<br />{{Fossil range|3.9|2.9}}"
+ },
+ "neanderthal": {
+  "title": "Neanderthal",
+  "rev": 1392045650,
+  "range": "[[Middle Pleistocene|Middle]]–[[Late Pleistocene]]<ref name=Richards2021/> {{Fossil range|0.24|0.04}}{{Period fossil range|Quaternary|0.24|0.04}}"
+ },
+ "chimpanzee": {
+  "title": "Chimpanzee",
+  "rev": 1392638578,
+  "range": "{{fossilrange|4|0|earliest=6}}<ref name=\"McBreartƒy2005\">{{cite journal |last1=McBrearty |first1=S. |last2=Jablonski |first2=N. G. |title=First Fossil Chimpanzee |journal=Nature |volume=437 |issue=7055 |year=2005 |issn=0028-0836 |doi=10.1038/nature04008 |pmid=16136135 |pages=105–108 |bibcode=2005Natur.437..105M |s2cid=4423286}}</ref>"
+ },
+ "human": {
+  "title": "Human",
+  "rev": 1392776241,
+  "range": "{{Fossil range|0.3|0}}{{period fossil range|Quaternary|0.3|0}} [[Chibanian]] – [[Holocene|present]]"
+ }
+}

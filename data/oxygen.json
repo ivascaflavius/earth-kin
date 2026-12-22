@@ -1,0 +1,55 @@
+{
+ "unit": "% of the atmosphere",
+ "note": "Broad ranges stated in one paper (GEOCARBSULFOR model and proxies). Not a digitised curve. Gaps are deliberate.",
+ "bands": [
+  {
+   "from": 538.8,
+   "to": 460,
+   "lo": 2,
+   "hi": 11,
+   "src": "krause-2018",
+   "basis": "\"oscillated between ~2 and 11% atm during the Cambrian to mid-Ordovician\"; 460 is our rounding of mid-Ordovician"
+  },
+  {
+   "from": 393,
+   "to": 393,
+   "lo": 14.5,
+   "hi": 14.5,
+   "src": "krause-2018",
+   "basis": "nadir of ~14.5% in the mid-Devonian"
+  },
+  {
+   "from": 300,
+   "to": 300,
+   "lo": 25,
+   "hi": 30,
+   "src": "krause-2018",
+   "basis": "models broadly agree on a Permo-Carboniferous peak"
+  },
+  {
+   "from": 247,
+   "to": 237,
+   "lo": 18.5,
+   "hi": 30,
+   "src": "krause-2018",
+   "basis": "mid-Triassic: charcoal proxy ~18.5%, model ~30%. Disputed; ages are the ICS Middle Triassic"
+  }
+ ],
+ "after300": {
+  "min": 18,
+  "src": "krause-2018",
+  "basis": "\"remained above ~18% atm thereafter\""
+ },
+ "steps": [
+  {
+   "before": 2400,
+   "text": "almost none",
+   "status": "wording needs a source"
+  },
+  {
+   "from": 2400,
+   "text": "a little, after the Great Oxidation at about 2.4 billion years ago",
+   "src": "betts-2018"
+  }
+ ]
+}

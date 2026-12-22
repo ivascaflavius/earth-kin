@@ -1,0 +1,4594 @@
+[
+ {
+  "id": "life",
+  "parent": null,
+  "name": "Life",
+  "common": "All life"
+ },
+ {
+  "id": "bacteria",
+  "parent": "life",
+  "name": "Bacteria",
+  "common": "Bacteria"
+ },
+ {
+  "id": "cyanobacteria",
+  "parent": "bacteria",
+  "name": "Cyanobacteria",
+  "common": "Cyanobacteria"
+ },
+ {
+  "id": "prochlorococcus",
+  "parent": "cyanobacteria",
+  "name": "Prochlorococcus marinus",
+  "common": "Ocean cyanobacterium",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 771087,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Cyanobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "gloeomargarita",
+  "parent": "cyanobacteria",
+  "name": "Gloeomargarita lithophora",
+  "common": "Freshwater cyanobacterium",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 417894,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Cyanobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "proteobacteria",
+  "parent": "bacteria",
+  "name": "Proteobacteria",
+  "common": "Proteobacteria"
+ },
+ {
+  "id": "e-coli",
+  "parent": "proteobacteria",
+  "name": "Escherichia coli",
+  "common": "E. coli",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 474506,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Proteobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "rickettsia",
+  "parent": "proteobacteria",
+  "name": "Rickettsia prowazekii",
+  "common": "Typhus bacterium",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 320599,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Proteobacteria:O",
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "bacillus",
+  "parent": "bacteria",
+  "name": "Bacillus subtilis",
+  "common": "Hay bacillus",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 1084928,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "streptomyces",
+  "parent": "bacteria",
+  "name": "Streptomyces coelicolor",
+  "common": "Soil streptomycete",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 102276,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "deinococcus",
+  "parent": "bacteria",
+  "name": "Deinococcus radiodurans",
+  "common": "Radiation-resistant bacterium",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 563955,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "thermotoga",
+  "parent": "bacteria",
+  "name": "Thermotoga maritima",
+  "common": "Hot-vent bacterium",
+  "tip": true,
+  "group": "Bacteria",
+  "status": "living",
+  "ott": 1044370,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Bacteria:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "archaea-and-eukaryotes",
+  "parent": "life",
+  "name": null,
+  "common": "Archaea, including complex life"
+ },
+ {
+  "id": "methanocaldococcus",
+  "parent": "archaea-and-eukaryotes",
+  "name": "Methanocaldococcus jannaschii",
+  "common": "Methane-making archaeon",
+  "tip": true,
+  "group": "Archaea",
+  "status": "living",
+  "ott": 44033,
+  "pbdb": null,
+  "placement": {
+   "supported": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "halobacterium",
+  "parent": "archaea-and-eukaryotes",
+  "name": "Halobacterium salinarum",
+  "common": "Salt-loving archaeon",
+  "tip": true,
+  "group": "Archaea",
+  "status": "living",
+  "ott": 33192,
+  "pbdb": null,
+  "placement": {
+   "supported": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sulfolobus",
+  "parent": "archaea-and-eukaryotes",
+  "name": "Sulfolobus acidocaldarius",
+  "common": "Hot-spring archaeon",
+  "tip": true,
+  "group": "Archaea",
+  "status": "living",
+  "ott": 98118,
+  "pbdb": null,
+  "placement": {
+   "supported": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "asgard-and-eukaryotes",
+  "parent": "archaea-and-eukaryotes",
+  "name": null,
+  "common": "Asgard archaea and complex life"
+ },
+ {
+  "id": "asgard",
+  "parent": "asgard-and-eukaryotes",
+  "name": "Promethearchaeum syntrophicum",
+  "common": "Asgard archaeon",
+  "tip": true,
+  "group": "Archaea",
+  "status": "living",
+  "ott": null,
+  "pbdb": null,
+  "placement": {
+   "supported": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "eukaryota",
+  "parent": "asgard-and-eukaryotes",
+  "name": "Eukaryota",
+  "common": "Complex-celled life"
+ },
+ {
+  "id": "giardia",
+  "parent": "eukaryota",
+  "name": "Giardia intestinalis",
+  "common": "Giardia",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 694358,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "euglena",
+  "parent": "eukaryota",
+  "name": "Euglena gracilis",
+  "common": "Euglena",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 1073327,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "coccolithophore",
+  "parent": "eukaryota",
+  "name": "Emiliania huxleyi",
+  "common": "Coccolithophore",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 695761,
+  "pbdb": "421517",
+  "placement": {
+   "supported": [
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sar",
+  "parent": "eukaryota",
+  "name": "SAR",
+  "common": "Kelps, ciliates and kin"
+ },
+ {
+  "id": "giant-kelp",
+  "parent": "sar",
+  "name": "Macrocystis pyrifera",
+  "common": "Giant kelp",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 753585,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "alveolata",
+  "parent": "sar",
+  "name": "Alveolata",
+  "common": "Alveolates"
+ },
+ {
+  "id": "paramecium",
+  "parent": "alveolata",
+  "name": "Paramecium caudatum",
+  "common": "Slipper animalcule",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 568125,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Alveolata:O",
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "plasmodium",
+  "parent": "alveolata",
+  "name": "Plasmodium falciparum",
+  "common": "Malaria parasite",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 201128,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Alveolata:O",
+    "SAR:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "archaeplastida",
+  "parent": "eukaryota",
+  "name": "Archaeplastida",
+  "common": "Plants and their algal kin"
+ },
+ {
+  "id": "bangiomorpha",
+  "parent": "archaeplastida",
+  "name": "Bangiomorpha pubescens",
+  "common": "Bangiomorpha",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "extinct",
+  "ott": 5403474,
+  "pbdb": "462557",
+  "placement": {
+   "supported": [
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "chloroplastida",
+  "parent": "archaeplastida",
+  "name": "Chloroplastida",
+  "common": "Green plants"
+ },
+ {
+  "id": "chlamydomonas",
+  "parent": "chloroplastida",
+  "name": "Chlamydomonas reinhardtii",
+  "common": "Green alga",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 33153,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "streptophyta",
+  "parent": "chloroplastida",
+  "name": "Streptophyta",
+  "common": "Land plants and stoneworts"
+ },
+ {
+  "id": "stonewort",
+  "parent": "streptophyta",
+  "name": "Chara braunii",
+  "common": "Stonewort",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 179069,
+  "pbdb": "98316",
+  "placement": {
+   "supported": [
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "embryophyta",
+  "parent": "streptophyta",
+  "name": "Embryophyta",
+  "common": "Land plants"
+ },
+ {
+  "id": "liverwort",
+  "parent": "embryophyta",
+  "name": "Marchantia polymorpha",
+  "common": "Common liverwort",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 56596,
+  "pbdb": "337904",
+  "placement": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "vascular-total",
+  "parent": "embryophyta",
+  "name": null,
+  "common": "Vascular plants and early kin"
+ },
+ {
+  "id": "cooksonia",
+  "parent": "vascular-total",
+  "name": "Cooksonia pertoni",
+  "common": "Cooksonia",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": 7718404,
+  "pbdb": "391161",
+  "placement": {
+   "supported": [
+    "Embryophyta:P",
+    "Streptophyta:P",
+    "Chloroplastida:P",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Archaeplastida"
+   ]
+  }
+ },
+ {
+  "id": "rhynia",
+  "parent": "vascular-total",
+  "name": "Rhynia gwynne-vaughanii",
+  "common": "Rhynia",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "414039",
+  "placement": {
+   "supported": [
+    "Embryophyta:P",
+    "Streptophyta:P",
+    "Chloroplastida:P",
+    "Eukaryota:P"
+   ],
+   "unsupported": [
+    "Archaeplastida"
+   ]
+  }
+ },
+ {
+  "id": "lepidodendron",
+  "parent": "vascular-total",
+  "name": "Lepidodendron aculeatum",
+  "common": "Scale tree",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": 5154630,
+  "pbdb": "125629",
+  "placement": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "euphyllophyta",
+  "parent": "vascular-total",
+  "name": "Euphyllophyta",
+  "common": "Ferns and seed plants"
+ },
+ {
+  "id": "ferns-horsetails",
+  "parent": "euphyllophyta",
+  "name": null,
+  "common": "Ferns and horsetails"
+ },
+ {
+  "id": "horsetail",
+  "parent": "ferns-horsetails",
+  "name": "Equisetum arvense",
+  "common": "Field horsetail",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 718999,
+  "pbdb": "55064",
+  "placement": {
+   "supported": [
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "bracken",
+  "parent": "ferns-horsetails",
+  "name": "Pteridium aquilinum",
+  "common": "Bracken",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 195639,
+  "pbdb": "319937",
+  "placement": {
+   "supported": [
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "lignophytes",
+  "parent": "euphyllophyta",
+  "name": null,
+  "common": "Seed plants and Archaeopteris"
+ },
+ {
+  "id": "archaeopteris",
+  "parent": "lignophytes",
+  "name": "Archaeopteris",
+  "common": "Archaeopteris",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": 4738368,
+  "pbdb": "249678",
+  "placement": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Euphyllophyta"
+   ]
+  }
+ },
+ {
+  "id": "spermatophyta",
+  "parent": "lignophytes",
+  "name": "Spermatophyta",
+  "common": "Seed plants"
+ },
+ {
+  "id": "glossopteris",
+  "parent": "spermatophyta",
+  "name": "Glossopteris",
+  "common": "Glossopteris",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": 5154238,
+  "pbdb": "157151",
+  "placement": {
+   "supported": [
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": [
+    "Spermatophyta",
+    "Euphyllophyta"
+   ]
+  }
+ },
+ {
+  "id": "acrogymnospermae",
+  "parent": "spermatophyta",
+  "name": "Acrogymnospermae",
+  "common": "Living gymnosperms"
+ },
+ {
+  "id": "sago-cycad",
+  "parent": "acrogymnospermae",
+  "name": "Cycas revoluta",
+  "common": "Sago cycad",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 99246,
+  "pbdb": "344467",
+  "placement": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "ginkgo",
+  "parent": "acrogymnospermae",
+  "name": "Ginkgo biloba",
+  "common": "Ginkgo",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 994084,
+  "pbdb": "55067",
+  "placement": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "giant-sequoia",
+  "parent": "acrogymnospermae",
+  "name": "Sequoiadendron giganteum",
+  "common": "Giant sequoia",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 810380,
+  "pbdb": "396373",
+  "placement": {
+   "supported": [
+    "Acrogymnospermae:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "magnoliopsida",
+  "parent": "spermatophyta",
+  "name": "Magnoliopsida",
+  "common": "Flowering plants"
+ },
+ {
+  "id": "archaefructus",
+  "parent": "magnoliopsida",
+  "name": "Archaefructus liaoningensis",
+  "common": "Archaefructus",
+  "tip": true,
+  "group": "Plants",
+  "status": "extinct",
+  "ott": 3882638,
+  "pbdb": "52852",
+  "placement": {
+   "supported": [
+    "Magnoliopsida:OP",
+    "Spermatophyta:OP",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "amborella",
+  "parent": "magnoliopsida",
+  "name": "Amborella trichopoda",
+  "common": "Amborella",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 303950,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mesangiospermae",
+  "parent": "magnoliopsida",
+  "name": "Mesangiospermae",
+  "common": "Most flowering plants"
+ },
+ {
+  "id": "wheat",
+  "parent": "mesangiospermae",
+  "name": "Triticum aestivum",
+  "common": "Bread wheat",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 31926,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Mesangiospermae:O",
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "eudicotyledons",
+  "parent": "mesangiospermae",
+  "name": "eudicotyledons",
+  "common": "Eudicots"
+ },
+ {
+  "id": "oak",
+  "parent": "eudicotyledons",
+  "name": "Quercus robur",
+  "common": "English oak",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 239659,
+  "pbdb": "54594",
+  "placement": {
+   "supported": [
+    "eudicotyledons:O",
+    "Mesangiospermae:O",
+    "Magnoliopsida:OP",
+    "Spermatophyta:OP",
+    "Euphyllophyta:O",
+    "Embryophyta:OP",
+    "Streptophyta:OP",
+    "Chloroplastida:OP",
+    "Archaeplastida:O",
+    "Eukaryota:OP"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sunflower",
+  "parent": "eudicotyledons",
+  "name": "Helianthus annuus",
+  "common": "Sunflower",
+  "tip": true,
+  "group": "Plants",
+  "status": "living",
+  "ott": 515712,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "eudicotyledons:O",
+    "Mesangiospermae:O",
+    "Magnoliopsida:O",
+    "Spermatophyta:O",
+    "Euphyllophyta:O",
+    "Embryophyta:O",
+    "Streptophyta:O",
+    "Chloroplastida:O",
+    "Archaeplastida:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "amoebozoa",
+  "parent": "eukaryota",
+  "name": "Amoebozoa",
+  "common": "Amoebas and slime moulds"
+ },
+ {
+  "id": "amoeba",
+  "parent": "amoebozoa",
+  "name": "Amoeba proteus",
+  "common": "Giant amoeba",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 68587,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Amoebozoa:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "dictyostelium",
+  "parent": "amoebozoa",
+  "name": "Dictyostelium discoideum",
+  "common": "Social amoeba",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 160850,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Amoebozoa:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "opisthokonta",
+  "parent": "eukaryota",
+  "name": "Opisthokonta",
+  "common": "Animals, fungi and kin"
+ },
+ {
+  "id": "fungi",
+  "parent": "opisthokonta",
+  "name": "Fungi",
+  "common": "Fungi"
+ },
+ {
+  "id": "chytrid",
+  "parent": "fungi",
+  "name": "Batrachochytrium dendrobatidis",
+  "common": "Frog-killing chytrid",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 858873,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mucoromycota",
+  "parent": "fungi",
+  "name": null,
+  "common": "Root-partner fungi and pin moulds"
+ },
+ {
+  "id": "root-fungus",
+  "parent": "mucoromycota",
+  "name": "Rhizophagus irregularis",
+  "common": "Root-partner fungus",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 403130,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "bread-mould",
+  "parent": "mucoromycota",
+  "name": "Rhizopus stolonifer",
+  "common": "Black bread mould",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 219837,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "dikarya",
+  "parent": "fungi",
+  "name": "Dikarya",
+  "common": "Mushrooms, yeasts and moulds"
+ },
+ {
+  "id": "fly-agaric",
+  "parent": "dikarya",
+  "name": "Amanita muscaria",
+  "common": "Fly agaric",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 75257,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "ascomycota",
+  "parent": "dikarya",
+  "name": "Ascomycota",
+  "common": "Sac fungi"
+ },
+ {
+  "id": "bakers-yeast",
+  "parent": "ascomycota",
+  "name": "Saccharomyces cerevisiae",
+  "common": "Baker's yeast",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 356221,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Ascomycota:O",
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "paleopyrenomycites",
+  "parent": "ascomycota",
+  "name": "Paleopyrenomycites devonicus",
+  "common": "Rhynie sac fungus",
+  "tip": true,
+  "group": "Fungi",
+  "status": "extinct",
+  "ott": 4114140,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Ascomycota",
+    "Dikarya"
+   ]
+  }
+ },
+ {
+  "id": "penicillium",
+  "parent": "ascomycota",
+  "name": "Penicillium rubens",
+  "common": "Penicillin mould",
+  "tip": true,
+  "group": "Fungi",
+  "status": "living",
+  "ott": 1034308,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Ascomycota:O",
+    "Dikarya:O",
+    "Fungi:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "holozoa",
+  "parent": "opisthokonta",
+  "name": "Holozoa",
+  "common": "Animals and closest single-celled kin"
+ },
+ {
+  "id": "choanoflagellate",
+  "parent": "holozoa",
+  "name": "Monosiga brevicollis",
+  "common": "Choanoflagellate",
+  "tip": true,
+  "group": "Single-celled and algae",
+  "status": "living",
+  "ott": 281703,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "metazoa",
+  "parent": "holozoa",
+  "name": "Metazoa",
+  "common": "Animals"
+ },
+ {
+  "id": "comb-jelly",
+  "parent": "metazoa",
+  "name": "Mnemiopsis leidyi",
+  "common": "Sea walnut",
+  "tip": true,
+  "group": "Early animals",
+  "status": "living",
+  "ott": 161877,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "trichoplax",
+  "parent": "metazoa",
+  "name": "Trichoplax adhaerens",
+  "common": "Trichoplax",
+  "tip": true,
+  "group": "Early animals",
+  "status": "living",
+  "ott": 570365,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "charnia",
+  "parent": "metazoa",
+  "name": "Charnia masoni",
+  "common": "Charnia",
+  "tip": true,
+  "group": "Early animals",
+  "status": "extinct",
+  "ott": 4723168,
+  "pbdb": "4729",
+  "placement": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "dickinsonia",
+  "parent": "metazoa",
+  "name": "Dickinsonia costata",
+  "common": "Dickinsonia",
+  "tip": true,
+  "group": "Early animals",
+  "status": "extinct",
+  "ott": 6372036,
+  "pbdb": "4717",
+  "placement": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "porifera",
+  "parent": "metazoa",
+  "name": "Porifera",
+  "common": "Sponges"
+ },
+ {
+  "id": "sponge",
+  "parent": "porifera",
+  "name": "Amphimedon queenslandica",
+  "common": "Reef sponge",
+  "tip": true,
+  "group": "Early animals",
+  "status": "living",
+  "ott": 707499,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Porifera:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "archaeocyathus",
+  "parent": "porifera",
+  "name": "Archaeocyathus atlanticus",
+  "common": "Reef-building cup sponge",
+  "tip": true,
+  "group": "Early animals",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "4439",
+  "placement": {
+   "supported": [
+    "Porifera:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "cnidaria",
+  "parent": "metazoa",
+  "name": "Cnidaria",
+  "common": "Jellyfish and corals"
+ },
+ {
+  "id": "moon-jelly",
+  "parent": "cnidaria",
+  "name": "Aurelia aurita",
+  "common": "Moon jelly",
+  "tip": true,
+  "group": "Early animals",
+  "status": "living",
+  "ott": 404481,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Cnidaria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "staghorn-coral",
+  "parent": "cnidaria",
+  "name": "Acropora millepora",
+  "common": "Staghorn coral",
+  "tip": true,
+  "group": "Early animals",
+  "status": "living",
+  "ott": 718262,
+  "pbdb": "6114",
+  "placement": {
+   "supported": [
+    "Cnidaria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "bilateria",
+  "parent": "metazoa",
+  "name": "Bilateria",
+  "common": "Two-sided animals"
+ },
+ {
+  "id": "kimberella",
+  "parent": "bilateria",
+  "name": "Kimberella quadrata",
+  "common": "Kimberella",
+  "tip": true,
+  "group": "Early animals",
+  "status": "extinct",
+  "ott": 6366134,
+  "pbdb": "4691",
+  "placement": {
+   "supported": [
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Bilateria"
+   ]
+  }
+ },
+ {
+  "id": "protostomia",
+  "parent": "bilateria",
+  "name": "Protostomia",
+  "common": "Protostomes"
+ },
+ {
+  "id": "ecdysozoa",
+  "parent": "protostomia",
+  "name": "Ecdysozoa",
+  "common": "Moulting animals"
+ },
+ {
+  "id": "hallucigenia",
+  "parent": "ecdysozoa",
+  "name": "Hallucigenia sparsa",
+  "common": "Hallucigenia",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 6372666,
+  "pbdb": "18884",
+  "placement": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "tardigrade",
+  "parent": "ecdysozoa",
+  "name": "Ramazzottius varieornatus",
+  "common": "Water bear",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 320817,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Ecdysozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "arthropods-total",
+  "parent": "ecdysozoa",
+  "name": null,
+  "common": "Arthropods and early kin"
+ },
+ {
+  "id": "anomalocaris",
+  "parent": "arthropods-total",
+  "name": "Anomalocaris canadensis",
+  "common": "Anomalocaris",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 6520204,
+  "pbdb": "7370",
+  "placement": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "opabinia",
+  "parent": "arthropods-total",
+  "name": "Opabinia regalis",
+  "common": "Opabinia",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 7906305,
+  "pbdb": "7377",
+  "placement": {
+   "supported": [
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "arthropoda",
+  "parent": "arthropods-total",
+  "name": "Arthropoda",
+  "common": "Arthropods"
+ },
+ {
+  "id": "trilobite",
+  "parent": "arthropoda",
+  "name": "Elrathia kingii",
+  "common": "Trilobite (Elrathia)",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 5131023,
+  "pbdb": "20481",
+  "placement": {
+   "supported": [
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "chelicerata",
+  "parent": "arthropoda",
+  "name": "Chelicerata",
+  "common": "Spiders, horseshoe crabs, sea scorpions"
+ },
+ {
+  "id": "horseshoe-crab",
+  "parent": "chelicerata",
+  "name": "Limulus polyphemus",
+  "common": "Atlantic horseshoe crab",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 511973,
+  "pbdb": "18931",
+  "placement": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "eurypterus",
+  "parent": "chelicerata",
+  "name": "Eurypterus remipes",
+  "common": "Sea scorpion",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 5128465,
+  "pbdb": "18968",
+  "placement": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "garden-spider",
+  "parent": "chelicerata",
+  "name": "Araneus diadematus",
+  "common": "European garden spider",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 725241,
+  "pbdb": "257330",
+  "placement": {
+   "supported": [
+    "Chelicerata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mandibulata",
+  "parent": "arthropoda",
+  "name": "Mandibulata",
+  "common": "Insects, crustaceans, millipedes"
+ },
+ {
+  "id": "arthropleura",
+  "parent": "mandibulata",
+  "name": "Arthropleura armata",
+  "common": "Giant millipede",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 6164360,
+  "pbdb": "238291",
+  "placement": {
+   "supported": [
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Mandibulata"
+   ]
+  }
+ },
+ {
+  "id": "pancrustacea",
+  "parent": "mandibulata",
+  "name": "Pancrustacea",
+  "common": "Insects and crustaceans"
+ },
+ {
+  "id": "lobster",
+  "parent": "pancrustacea",
+  "name": "Homarus americanus",
+  "common": "American lobster",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 28247,
+  "pbdb": "22480",
+  "placement": {
+   "supported": [
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "insecta",
+  "parent": "pancrustacea",
+  "name": "Insecta",
+  "common": "Insects"
+ },
+ {
+  "id": "meganeura",
+  "parent": "insecta",
+  "name": "Meganeura monyi",
+  "common": "Meganeura",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "extinct",
+  "ott": 6323921,
+  "pbdb": "175803",
+  "placement": {
+   "supported": [
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "holometabola",
+  "parent": "insecta",
+  "name": "Holometabola",
+  "common": "Insects with a pupa"
+ },
+ {
+  "id": "honeybee",
+  "parent": "holometabola",
+  "name": "Apis mellifera",
+  "common": "Western honeybee",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 461645,
+  "pbdb": "283625",
+  "placement": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "beetles-flies-butterflies",
+  "parent": "holometabola",
+  "name": null,
+  "common": "Beetles, flies, butterflies"
+ },
+ {
+  "id": "ladybird",
+  "parent": "beetles-flies-butterflies",
+  "name": "Coccinella septempunctata",
+  "common": "Seven-spot ladybird",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 343294,
+  "pbdb": "179310",
+  "placement": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "flies-butterflies",
+  "parent": "beetles-flies-butterflies",
+  "name": null,
+  "common": "Flies and butterflies"
+ },
+ {
+  "id": "fruit-fly",
+  "parent": "flies-butterflies",
+  "name": "Drosophila melanogaster",
+  "common": "Fruit fly",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 505714,
+  "pbdb": "139428",
+  "placement": {
+   "supported": [
+    "Holometabola:OP",
+    "Insecta:OP",
+    "Pancrustacea:OP",
+    "Mandibulata:OP",
+    "Arthropoda:OP",
+    "Ecdysozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "monarch",
+  "parent": "flies-butterflies",
+  "name": "Danaus plexippus",
+  "common": "Monarch butterfly",
+  "tip": true,
+  "group": "Arthropods",
+  "status": "living",
+  "ott": 190091,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Holometabola:O",
+    "Insecta:O",
+    "Pancrustacea:O",
+    "Mandibulata:O",
+    "Arthropoda:O",
+    "Ecdysozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "lophotrochozoa",
+  "parent": "protostomia",
+  "name": "Lophotrochozoa",
+  "common": "Molluscs, worms, lamp shells"
+ },
+ {
+  "id": "earthworm",
+  "parent": "lophotrochozoa",
+  "name": "Lumbricus terrestris",
+  "common": "Common earthworm",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 316441,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mollusca",
+  "parent": "lophotrochozoa",
+  "name": "Mollusca",
+  "common": "Molluscs"
+ },
+ {
+  "id": "wiwaxia",
+  "parent": "mollusca",
+  "name": "Wiwaxia corrugata",
+  "common": "Wiwaxia",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "extinct",
+  "ott": 4987729,
+  "pbdb": "7314",
+  "placement": {
+   "supported": [
+    "Mollusca:P",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "garden-snail",
+  "parent": "mollusca",
+  "name": "Cornu aspersum",
+  "common": "Garden snail",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 349699,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Mollusca:O",
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "oyster",
+  "parent": "mollusca",
+  "name": "Magallana gigas",
+  "common": "Pacific oyster",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 987409,
+  "pbdb": "16578",
+  "placement": {
+   "supported": [
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "cephalopoda",
+  "parent": "mollusca",
+  "name": "Cephalopoda",
+  "common": "Cephalopods"
+ },
+ {
+  "id": "nautilus",
+  "parent": "cephalopoda",
+  "name": "Nautilus pompilius",
+  "common": "Chambered nautilus",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 616359,
+  "pbdb": "13243",
+  "placement": {
+   "supported": [
+    "Cephalopoda:OP",
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "ammonites-coleoids",
+  "parent": "cephalopoda",
+  "name": null,
+  "common": "Ammonites, squid and octopuses"
+ },
+ {
+  "id": "ammonite",
+  "parent": "ammonites-coleoids",
+  "name": "Dactylioceras commune",
+  "common": "Ammonite (Dactylioceras)",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "extinct",
+  "ott": 4955062,
+  "pbdb": "14749",
+  "placement": {
+   "supported": [
+    "Cephalopoda:OP",
+    "Mollusca:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "coleoidea",
+  "parent": "ammonites-coleoids",
+  "name": "Coleoidea",
+  "common": "Squid, octopuses, belemnites"
+ },
+ {
+  "id": "belemnite",
+  "parent": "coleoidea",
+  "name": "Belemnitella mucronata",
+  "common": "Belemnite (Belemnitella)",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "15842",
+  "placement": {
+   "supported": [
+    "Coleoidea:P",
+    "Cephalopoda:P",
+    "Mollusca:P",
+    "Lophotrochozoa:P",
+    "Protostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "octopus",
+  "parent": "coleoidea",
+  "name": "Octopus vulgaris",
+  "common": "Common octopus",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 110468,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Coleoidea:O",
+    "Cephalopoda:O",
+    "Mollusca:O",
+    "Lophotrochozoa:O",
+    "Protostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "brachiopoda",
+  "parent": "lophotrochozoa",
+  "name": "Brachiopoda",
+  "common": "Lamp shells"
+ },
+ {
+  "id": "lingula",
+  "parent": "brachiopoda",
+  "name": "Lingula anatina",
+  "common": "Lingula",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "living",
+  "ott": 1027439,
+  "pbdb": "26367",
+  "placement": {
+   "supported": [
+    "Brachiopoda:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mucrospirifer",
+  "parent": "brachiopoda",
+  "name": "Mucrospirifer mucronatus",
+  "common": "Winged brachiopod",
+  "tip": true,
+  "group": "Molluscs and relatives",
+  "status": "extinct",
+  "ott": 4163037,
+  "pbdb": "29445",
+  "placement": {
+   "supported": [
+    "Brachiopoda:OP",
+    "Lophotrochozoa:OP",
+    "Protostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "deuterostomia",
+  "parent": "bilateria",
+  "name": "Deuterostomia",
+  "common": "Deuterostomes"
+ },
+ {
+  "id": "ambulacraria",
+  "parent": "deuterostomia",
+  "name": null,
+  "common": "Echinoderms and acorn worms"
+ },
+ {
+  "id": "graptolite",
+  "parent": "ambulacraria",
+  "name": "Didymograptus murchisoni",
+  "common": "Graptolite (Didymograptus)",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "extinct",
+  "ott": 4940357,
+  "pbdb": "33655",
+  "placement": {
+   "supported": [
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "echinodermata",
+  "parent": "ambulacraria",
+  "name": "Echinodermata",
+  "common": "Echinoderms"
+ },
+ {
+  "id": "sea-urchin",
+  "parent": "echinodermata",
+  "name": "Strongylocentrotus purpuratus",
+  "common": "Purple sea urchin",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "living",
+  "ott": 564702,
+  "pbdb": "33065",
+  "placement": {
+   "supported": [
+    "Echinodermata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "starfish",
+  "parent": "echinodermata",
+  "name": "Asterias rubens",
+  "common": "Common starfish",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "living",
+  "ott": 721252,
+  "pbdb": "31411",
+  "placement": {
+   "supported": [
+    "Echinodermata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "chordata",
+  "parent": "deuterostomia",
+  "name": "Chordata",
+  "common": "Chordates"
+ },
+ {
+  "id": "pikaia",
+  "parent": "chordata",
+  "name": "Pikaia gracilens",
+  "common": "Pikaia",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "34105",
+  "placement": {
+   "supported": [
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "lancelet",
+  "parent": "chordata",
+  "name": "Branchiostoma lanceolatum",
+  "common": "Lancelet",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "living",
+  "ott": 801608,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "olfactores",
+  "parent": "chordata",
+  "name": null,
+  "common": "Sea squirts and vertebrates"
+ },
+ {
+  "id": "sea-squirt",
+  "parent": "olfactores",
+  "name": "Ciona intestinalis",
+  "common": "Sea squirt",
+  "tip": true,
+  "group": "Echinoderms and early chordates",
+  "status": "living",
+  "ott": 744224,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "vertebrata",
+  "parent": "olfactores",
+  "name": "Vertebrata",
+  "common": "Vertebrates"
+ },
+ {
+  "id": "haikouichthys",
+  "parent": "vertebrata",
+  "name": "Haikouichthys ercaicunensis",
+  "common": "Haikouichthys",
+  "tip": true,
+  "group": "Fish",
+  "status": "extinct",
+  "ott": 4143635,
+  "pbdb": "91608",
+  "placement": {
+   "supported": [
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sea-lamprey",
+  "parent": "vertebrata",
+  "name": "Petromyzon marinus",
+  "common": "Sea lamprey",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 227494,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "jawed-total",
+  "parent": "vertebrata",
+  "name": null,
+  "common": "Jawed vertebrates and armoured kin"
+ },
+ {
+  "id": "cephalaspis",
+  "parent": "jawed-total",
+  "name": "Cephalaspis lyelli",
+  "common": "Armoured jawless fish",
+  "tip": true,
+  "group": "Fish",
+  "status": "extinct",
+  "ott": 6139074,
+  "pbdb": "150011",
+  "placement": {
+   "supported": [
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "gnathostomata",
+  "parent": "jawed-total",
+  "name": "Gnathostomata",
+  "common": "Jawed vertebrates"
+ },
+ {
+  "id": "dunkleosteus",
+  "parent": "gnathostomata",
+  "name": "Dunkleosteus terrelli",
+  "common": "Dunkleosteus",
+  "tip": true,
+  "group": "Fish",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "34328",
+  "placement": {
+   "supported": [
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "lamniformes",
+  "parent": "gnathostomata",
+  "name": "Lamniformes",
+  "common": "Mackerel sharks"
+ },
+ {
+  "id": "great-white",
+  "parent": "lamniformes",
+  "name": "Carcharodon carcharias",
+  "common": "Great white shark",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 554297,
+  "pbdb": "83174",
+  "placement": {
+   "supported": [
+    "Lamniformes:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "megalodon",
+  "parent": "lamniformes",
+  "name": "Otodus megalodon",
+  "common": "Megalodon",
+  "tip": true,
+  "group": "Fish",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "381671",
+  "placement": {
+   "supported": [
+    "Lamniformes:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "bony-vertebrates",
+  "parent": "gnathostomata",
+  "name": null,
+  "common": "Bony vertebrates"
+ },
+ {
+  "id": "actinopterygii",
+  "parent": "bony-vertebrates",
+  "name": "Actinopterygii",
+  "common": "Ray-finned fishes"
+ },
+ {
+  "id": "zebrafish",
+  "parent": "actinopterygii",
+  "name": "Danio rerio",
+  "common": "Zebrafish",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 1005914,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Actinopterygii:O",
+    "Gnathostomata:O",
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "seahorse",
+  "parent": "actinopterygii",
+  "name": "Hippocampus hippocampus",
+  "common": "Short-snouted seahorse",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 630167,
+  "pbdb": "35862",
+  "placement": {
+   "supported": [
+    "Actinopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sarcopterygii",
+  "parent": "bony-vertebrates",
+  "name": "Sarcopterygii",
+  "common": "Lobe-finned vertebrates"
+ },
+ {
+  "id": "coelacanth",
+  "parent": "sarcopterygii",
+  "name": "Latimeria chalumnae",
+  "common": "Coelacanth",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 773491,
+  "pbdb": "320869",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "lungfish-tetrapods",
+  "parent": "sarcopterygii",
+  "name": null,
+  "common": "Lungfish and four-limbed animals"
+ },
+ {
+  "id": "lungfish",
+  "parent": "lungfish-tetrapods",
+  "name": "Neoceratodus forsteri",
+  "common": "Australian lungfish",
+  "tip": true,
+  "group": "Fish",
+  "status": "living",
+  "ott": 773500,
+  "pbdb": "91691",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "tetrapodomorpha",
+  "parent": "lungfish-tetrapods",
+  "name": null,
+  "common": "Four-limbed animals and fish kin"
+ },
+ {
+  "id": "eusthenopteron",
+  "parent": "tetrapodomorpha",
+  "name": "Eusthenopteron foordi",
+  "common": "Eusthenopteron",
+  "tip": true,
+  "group": "Fish",
+  "status": "extinct",
+  "ott": 7667260,
+  "pbdb": "34918",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "elpistostegalia",
+  "parent": "tetrapodomorpha",
+  "name": null,
+  "common": "Tiktaalik and limbed animals"
+ },
+ {
+  "id": "tiktaalik",
+  "parent": "elpistostegalia",
+  "name": "Tiktaalik roseae",
+  "common": "Tiktaalik",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "77132",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "limbed-1",
+  "parent": "elpistostegalia",
+  "name": null,
+  "common": "Limbed vertebrates"
+ },
+ {
+  "id": "acanthostega",
+  "parent": "limbed-1",
+  "name": "Acanthostega gunnari",
+  "common": "Acanthostega",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "extinct",
+  "ott": 6158510,
+  "pbdb": "227000",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "limbed-2",
+  "parent": "limbed-1",
+  "name": null,
+  "common": "Ichthyostega and later limbed vertebrates"
+ },
+ {
+  "id": "ichthyostega",
+  "parent": "limbed-2",
+  "name": "Ichthyostega stensioei",
+  "common": "Ichthyostega",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "extinct",
+  "ott": 6159263,
+  "pbdb": "36965",
+  "placement": {
+   "supported": [
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "tetrapoda",
+  "parent": "limbed-2",
+  "name": "Tetrapoda",
+  "common": "Four-limbed vertebrates"
+ },
+ {
+  "id": "amphibia",
+  "parent": "tetrapoda",
+  "name": "Amphibia",
+  "common": "Amphibians"
+ },
+ {
+  "id": "eryops",
+  "parent": "amphibia",
+  "name": "Eryops megacephalus",
+  "common": "Eryops",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "extinct",
+  "ott": 4126334,
+  "pbdb": "37011",
+  "placement": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "living-amphibians",
+  "parent": "amphibia",
+  "name": null,
+  "common": "Frogs and salamanders"
+ },
+ {
+  "id": "axolotl",
+  "parent": "living-amphibians",
+  "name": "Ambystoma mexicanum",
+  "common": "Axolotl",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "living",
+  "ott": 984726,
+  "pbdb": "362458",
+  "placement": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "common-frog",
+  "parent": "living-amphibians",
+  "name": "Rana temporaria",
+  "common": "Common frog",
+  "tip": true,
+  "group": "Amphibians and early tetrapods",
+  "status": "living",
+  "ott": 14718,
+  "pbdb": "288767",
+  "placement": {
+   "supported": [
+    "Amphibia:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "amniota",
+  "parent": "tetrapoda",
+  "name": "Amniota",
+  "common": "Amniotes"
+ },
+ {
+  "id": "synapsida",
+  "parent": "amniota",
+  "name": "Synapsida",
+  "common": "Mammals and early kin"
+ },
+ {
+  "id": "dimetrodon",
+  "parent": "synapsida",
+  "name": "Dimetrodon limbatus",
+  "common": "Dimetrodon",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4126330,
+  "pbdb": "38904",
+  "placement": {
+   "supported": [
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "therapsida",
+  "parent": "synapsida",
+  "name": "Therapsida",
+  "common": "Therapsids"
+ },
+ {
+  "id": "lystrosaurus",
+  "parent": "therapsida",
+  "name": "Lystrosaurus murrayi",
+  "common": "Lystrosaurus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4126426,
+  "pbdb": "39049",
+  "placement": {
+   "supported": [
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "cynodontia",
+  "parent": "therapsida",
+  "name": "Cynodontia",
+  "common": "Cynodonts"
+ },
+ {
+  "id": "thrinaxodon",
+  "parent": "cynodontia",
+  "name": "Thrinaxodon liorhinus",
+  "common": "Thrinaxodon",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4946130,
+  "pbdb": "39179",
+  "placement": {
+   "supported": [
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mammaliaformes",
+  "parent": "cynodontia",
+  "name": "Mammaliaformes",
+  "common": "Mammals and closest kin"
+ },
+ {
+  "id": "morganucodon",
+  "parent": "mammaliaformes",
+  "name": "Morganucodon watsoni",
+  "common": "Morganucodon",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "39753",
+  "placement": {
+   "supported": [
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:P",
+    "Tetrapoda:P",
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "mammalia",
+  "parent": "mammaliaformes",
+  "name": "Mammalia",
+  "common": "Mammals"
+ },
+ {
+  "id": "platypus",
+  "parent": "mammalia",
+  "name": "Ornithorhynchus anatinus",
+  "common": "Platypus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 962377,
+  "pbdb": "166835",
+  "placement": {
+   "supported": [
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "theria",
+  "parent": "mammalia",
+  "name": "Theria",
+  "common": "Marsupials and placentals"
+ },
+ {
+  "id": "red-kangaroo",
+  "parent": "theria",
+  "name": "Osphranter rufus",
+  "common": "Red kangaroo",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 897696,
+  "pbdb": "162528",
+  "placement": {
+   "supported": [
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "placentalia",
+  "parent": "theria",
+  "name": "Placentalia",
+  "common": "Placental mammals"
+ },
+ {
+  "id": "armadillo",
+  "parent": "placentalia",
+  "name": "Dasypus novemcinctus",
+  "common": "Nine-banded armadillo",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 796672,
+  "pbdb": "161184",
+  "placement": {
+   "supported": [
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "elephantidae",
+  "parent": "placentalia",
+  "name": "Elephantidae",
+  "common": "Elephants and mammoths"
+ },
+ {
+  "id": "african-elephant",
+  "parent": "elephantidae",
+  "name": "Loxodonta africana",
+  "common": "African bush elephant",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 541936,
+  "pbdb": "157818",
+  "placement": {
+   "supported": [
+    "Elephantidae:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "woolly-mammoth",
+  "parent": "elephantidae",
+  "name": "Mammuthus primigenius",
+  "common": "Woolly mammoth",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 106258,
+  "pbdb": "47880",
+  "placement": {
+   "supported": [
+    "Elephantidae:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "boreoeutheria",
+  "parent": "placentalia",
+  "name": "Boreoeutheria",
+  "common": "Boreoeutherians"
+ },
+ {
+  "id": "euarchontoglires",
+  "parent": "boreoeutheria",
+  "name": "Euarchontoglires",
+  "common": "Primates, rodents and kin"
+ },
+ {
+  "id": "house-mouse",
+  "parent": "euarchontoglires",
+  "name": "Mus musculus",
+  "common": "House mouse",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 542509,
+  "pbdb": "104205",
+  "placement": {
+   "supported": [
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "homininae",
+  "parent": "euarchontoglires",
+  "name": "Homininae",
+  "common": "Humans, chimpanzees and kin"
+ },
+ {
+  "id": "chimpanzee",
+  "parent": "homininae",
+  "name": "Pan troglodytes",
+  "common": "Chimpanzee",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 417950,
+  "pbdb": "157891",
+  "placement": {
+   "supported": [
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "hominina",
+  "parent": "homininae",
+  "name": "Hominina",
+  "common": "Human line"
+ },
+ {
+  "id": "australopithecus",
+  "parent": "hominina",
+  "name": "Australopithecus afarensis",
+  "common": "Australopithecus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 3607710,
+  "pbdb": "83055",
+  "placement": {
+   "supported": [
+    "Homininae:P",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  }
+ },
+ {
+  "id": "homo",
+  "parent": "hominina",
+  "name": "Homo",
+  "common": "Humans"
+ },
+ {
+  "id": "neanderthal",
+  "parent": "homo",
+  "name": "Homo neanderthalensis",
+  "common": "Neanderthal",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 83926,
+  "pbdb": "83087",
+  "placement": {
+   "supported": [
+    "Homo:OP",
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  }
+ },
+ {
+  "id": "human",
+  "parent": "homo",
+  "name": "Homo sapiens",
+  "common": "Human",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 770315,
+  "pbdb": "83088",
+  "placement": {
+   "supported": [
+    "Homo:OP",
+    "Homininae:OP",
+    "Euarchontoglires:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Hominina"
+   ]
+  }
+ },
+ {
+  "id": "laurasiatheria",
+  "parent": "boreoeutheria",
+  "name": "Laurasiatheria",
+  "common": "Bats, carnivores, hoofed mammals, whales"
+ },
+ {
+  "id": "flying-fox",
+  "parent": "laurasiatheria",
+  "name": "Pteropus vampyrus",
+  "common": "Large flying fox",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 448935,
+  "pbdb": null,
+  "placement": {
+   "supported": [
+    "Laurasiatheria:O",
+    "Boreoeutheria:O",
+    "Theria:O",
+    "Mammalia:O",
+    "Amniota:O",
+    "Tetrapoda:O",
+    "Sarcopterygii:O",
+    "Gnathostomata:O",
+    "Vertebrata:O",
+    "Chordata:O",
+    "Deuterostomia:O",
+    "Bilateria:O",
+    "Metazoa:O",
+    "Holozoa:O",
+    "Opisthokonta:O",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Placentalia",
+    "Mammaliaformes",
+    "Cynodontia",
+    "Therapsida",
+    "Synapsida"
+   ]
+  }
+ },
+ {
+  "id": "horse",
+  "parent": "laurasiatheria",
+  "name": "Equus caballus",
+  "common": "Horse",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 1068218,
+  "pbdb": "46259",
+  "placement": {
+   "supported": [
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "carnivora",
+  "parent": "laurasiatheria",
+  "name": "Carnivora",
+  "common": "Carnivores"
+ },
+ {
+  "id": "dog",
+  "parent": "carnivora",
+  "name": "Canis lupus familiaris",
+  "common": "Dog",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 247333,
+  "pbdb": "44860",
+  "placement": {
+   "supported": [
+    "Carnivora:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "cat",
+  "parent": "carnivora",
+  "name": "Felis catus",
+  "common": "Cat",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 563166,
+  "pbdb": "41055",
+  "placement": {
+   "supported": [
+    "Carnivora:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "artiodactyla",
+  "parent": "laurasiatheria",
+  "name": "Artiodactyla",
+  "common": "Even-toed hoofed mammals and whales"
+ },
+ {
+  "id": "hippo",
+  "parent": "artiodactyla",
+  "name": "Hippopotamus amphibius",
+  "common": "Hippopotamus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 510762,
+  "pbdb": "77338",
+  "placement": {
+   "supported": [
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "whales-indohyus",
+  "parent": "artiodactyla",
+  "name": null,
+  "common": "Whales and Indohyus"
+ },
+ {
+  "id": "indohyus",
+  "parent": "whales-indohyus",
+  "name": "Indohyus indirae",
+  "common": "Indohyus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4944836,
+  "pbdb": "42349",
+  "placement": {
+   "supported": [
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "cetacea",
+  "parent": "whales-indohyus",
+  "name": "Cetacea",
+  "common": "Whales"
+ },
+ {
+  "id": "pakicetus",
+  "parent": "cetacea",
+  "name": "Pakicetus inachus",
+  "common": "Pakicetus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4942571,
+  "pbdb": "42935",
+  "placement": {
+   "supported": [
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "whales-2",
+  "parent": "cetacea",
+  "name": null,
+  "common": "Ambulocetus and later whales"
+ },
+ {
+  "id": "ambulocetus",
+  "parent": "whales-2",
+  "name": "Ambulocetus natans",
+  "common": "Ambulocetus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 3612381,
+  "pbdb": "36660",
+  "placement": {
+   "supported": [
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "pelagiceti",
+  "parent": "whales-2",
+  "name": "Pelagiceti",
+  "common": "Fully aquatic whales"
+ },
+ {
+  "id": "basilosaurus",
+  "parent": "pelagiceti",
+  "name": "Basilosaurus cetoides",
+  "common": "Basilosaurus",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "extinct",
+  "ott": 4942613,
+  "pbdb": "36681",
+  "placement": {
+   "supported": [
+    "Pelagiceti:P",
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "blue-whale",
+  "parent": "pelagiceti",
+  "name": "Balaenoptera musculus",
+  "common": "Blue whale",
+  "tip": true,
+  "group": "Mammals and relatives",
+  "status": "living",
+  "ott": 226190,
+  "pbdb": "70697",
+  "placement": {
+   "supported": [
+    "Pelagiceti:P",
+    "Cetacea:OP",
+    "Artiodactyla:OP",
+    "Laurasiatheria:OP",
+    "Boreoeutheria:OP",
+    "Placentalia:P",
+    "Theria:OP",
+    "Mammalia:OP",
+    "Mammaliaformes:P",
+    "Cynodontia:P",
+    "Therapsida:P",
+    "Synapsida:P",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sauropsida",
+  "parent": "amniota",
+  "name": "Sauropsida",
+  "common": "Reptiles and birds"
+ },
+ {
+  "id": "ichthyosaurus",
+  "parent": "sauropsida",
+  "name": "Ichthyosaurus communis",
+  "common": "Ichthyosaurus",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "extinct",
+  "ott": 4946339,
+  "pbdb": "36558",
+  "placement": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "plesiosaurus",
+  "parent": "sauropsida",
+  "name": "Plesiosaurus dolichodeirus",
+  "common": "Plesiosaurus",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "extinct",
+  "ott": 4128303,
+  "pbdb": "100059",
+  "placement": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "green-turtle",
+  "parent": "sauropsida",
+  "name": "Chelonia mydas",
+  "common": "Green sea turtle",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "living",
+  "ott": 559133,
+  "pbdb": "173399",
+  "placement": {
+   "supported": [
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "lepidosauria",
+  "parent": "sauropsida",
+  "name": "Lepidosauria",
+  "common": "Lizards, snakes, tuatara"
+ },
+ {
+  "id": "tuatara",
+  "parent": "lepidosauria",
+  "name": "Sphenodon punctatus",
+  "common": "Tuatara",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "living",
+  "ott": 35890,
+  "pbdb": "92231",
+  "placement": {
+   "supported": [
+    "Lepidosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "squamata",
+  "parent": "lepidosauria",
+  "name": "Squamata",
+  "common": "Lizards and snakes"
+ },
+ {
+  "id": "komodo-dragon",
+  "parent": "squamata",
+  "name": "Varanus komodoensis",
+  "common": "Komodo dragon",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "living",
+  "ott": 1091028,
+  "pbdb": "374206",
+  "placement": {
+   "supported": [
+    "Squamata:OP",
+    "Lepidosauria:O",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mosasaurus",
+  "parent": "squamata",
+  "name": "Mosasaurus hoffmannii",
+  "common": "Mosasaurus",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "extinct",
+  "ott": null,
+  "pbdb": "36402",
+  "placement": {
+   "supported": [
+    "Squamata:P",
+    "Sauropsida:P",
+    "Amniota:P",
+    "Tetrapoda:P",
+    "Sarcopterygii:P",
+    "Gnathostomata:P",
+    "Vertebrata:P",
+    "Chordata:P",
+    "Deuterostomia:P",
+    "Bilateria:P",
+    "Metazoa:P",
+    "Opisthokonta:P"
+   ],
+   "unsupported": [
+    "Lepidosauria",
+    "Holozoa",
+    "Eukaryota"
+   ]
+  }
+ },
+ {
+  "id": "archosauria",
+  "parent": "sauropsida",
+  "name": "Archosauria",
+  "common": "Crocodiles, dinosaurs, birds"
+ },
+ {
+  "id": "nile-crocodile",
+  "parent": "archosauria",
+  "name": "Crocodylus niloticus",
+  "common": "Nile crocodile",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "living",
+  "ott": 35864,
+  "pbdb": "158096",
+  "placement": {
+   "supported": [
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "avemetatarsalia",
+  "parent": "archosauria",
+  "name": null,
+  "common": "Pterosaurs and dinosaurs"
+ },
+ {
+  "id": "pteranodon",
+  "parent": "avemetatarsalia",
+  "name": "Pteranodon longiceps",
+  "common": "Pteranodon",
+  "tip": true,
+  "group": "Other reptiles",
+  "status": "extinct",
+  "ott": 4946947,
+  "pbdb": "38502",
+  "placement": {
+   "supported": [
+    "Archosauria:P",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "dinosauria",
+  "parent": "avemetatarsalia",
+  "name": "Dinosauria",
+  "common": "Dinosaurs"
+ },
+ {
+  "id": "ornithischia",
+  "parent": "dinosauria",
+  "name": "Ornithischia",
+  "common": "Bird-hipped dinosaurs"
+ },
+ {
+  "id": "stegosaurus",
+  "parent": "ornithischia",
+  "name": "Stegosaurus stenops",
+  "common": "Stegosaurus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 6150455,
+  "pbdb": "38814",
+  "placement": {
+   "supported": [
+    "Ornithischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "cerapoda",
+  "parent": "ornithischia",
+  "name": "Cerapoda",
+  "common": "Horned and duck-billed dinosaurs"
+ },
+ {
+  "id": "triceratops",
+  "parent": "cerapoda",
+  "name": "Triceratops horridus",
+  "common": "Triceratops",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4947056,
+  "pbdb": "38862",
+  "placement": {
+   "supported": [
+    "Cerapoda:P",
+    "Ornithischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "parasaurolophus",
+  "parent": "cerapoda",
+  "name": "Parasaurolophus walkeri",
+  "common": "Parasaurolophus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4128536,
+  "pbdb": "38766",
+  "placement": {
+   "supported": [
+    "Cerapoda:P",
+    "Ornithischia:OP",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "saurischia",
+  "parent": "dinosauria",
+  "name": "Saurischia",
+  "common": "Lizard-hipped dinosaurs"
+ },
+ {
+  "id": "herrerasaurus",
+  "parent": "saurischia",
+  "name": "Herrerasaurus ischigualastensis",
+  "common": "Herrerasaurus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4946937,
+  "pbdb": "38511",
+  "placement": {
+   "supported": [
+    "Saurischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "diplodocus",
+  "parent": "saurischia",
+  "name": "Diplodocus carnegii",
+  "common": "Diplodocus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4946873,
+  "pbdb": "38669",
+  "placement": {
+   "supported": [
+    "Saurischia:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "theropoda",
+  "parent": "saurischia",
+  "name": "Theropoda",
+  "common": "Theropods"
+ },
+ {
+  "id": "spinosaurus",
+  "parent": "theropoda",
+  "name": "Spinosaurus aegyptiacus",
+  "common": "Spinosaurus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4130098,
+  "pbdb": "38598",
+  "placement": {
+   "supported": [
+    "Theropoda:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Saurischia"
+   ]
+  }
+ },
+ {
+  "id": "coelurosauria",
+  "parent": "theropoda",
+  "name": "Coelurosauria",
+  "common": "Coelurosaurs"
+ },
+ {
+  "id": "tyrannosaurus",
+  "parent": "coelurosauria",
+  "name": "Tyrannosaurus rex",
+  "common": "Tyrannosaurus",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 664349,
+  "pbdb": "38613",
+  "placement": {
+   "supported": [
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "paraves",
+  "parent": "coelurosauria",
+  "name": "Paraves",
+  "common": "Birds and raptors"
+ },
+ {
+  "id": "velociraptor",
+  "parent": "paraves",
+  "name": "Velociraptor mongoliensis",
+  "common": "Velociraptor",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 4946064,
+  "pbdb": "38564",
+  "placement": {
+   "supported": [
+    "Paraves:P",
+    "Coelurosauria:P",
+    "Theropoda:P",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Saurischia"
+   ]
+  }
+ },
+ {
+  "id": "avialae",
+  "parent": "paraves",
+  "name": "Avialae",
+  "common": "Birds and closest kin"
+ },
+ {
+  "id": "archaeopteryx",
+  "parent": "avialae",
+  "name": "Archaeopteryx lithographica",
+  "common": "Archaeopteryx",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "extinct",
+  "ott": 3604082,
+  "pbdb": "39240",
+  "placement": {
+   "supported": [
+    "Avialae:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Paraves"
+   ]
+  }
+ },
+ {
+  "id": "aves",
+  "parent": "avialae",
+  "name": "Aves",
+  "common": "Living birds"
+ },
+ {
+  "id": "ostrich",
+  "parent": "aves",
+  "name": "Struthio camelus",
+  "common": "Common ostrich",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "living",
+  "ott": 647692,
+  "pbdb": "223891",
+  "placement": {
+   "supported": [
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  }
+ },
+ {
+  "id": "neognathae",
+  "parent": "aves",
+  "name": "Neognathae",
+  "common": "Most living birds"
+ },
+ {
+  "id": "chicken",
+  "parent": "neognathae",
+  "name": "Gallus gallus",
+  "common": "Chicken",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "living",
+  "ott": 153563,
+  "pbdb": "368033",
+  "placement": {
+   "supported": [
+    "Neognathae:O",
+    "Aves:O",
+    "Avialae:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Paraves"
+   ]
+  }
+ },
+ {
+  "id": "neoaves",
+  "parent": "neognathae",
+  "name": "Neoaves",
+  "common": "Neoavian birds"
+ },
+ {
+  "id": "dodo",
+  "parent": "neoaves",
+  "name": "Raphus cucullatus",
+  "common": "Dodo",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "recently extinct",
+  "ott": 455687,
+  "pbdb": "92329",
+  "placement": {
+   "supported": [
+    "Neoaves:P",
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  }
+ },
+ {
+  "id": "emperor-penguin",
+  "parent": "neoaves",
+  "name": "Aptenodytes forsteri",
+  "common": "Emperor penguin",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "living",
+  "ott": 494370,
+  "pbdb": "39713",
+  "placement": {
+   "supported": [
+    "Neoaves:P",
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Avialae"
+   ]
+  }
+ },
+ {
+  "id": "raven",
+  "parent": "neoaves",
+  "name": "Corvus corax",
+  "common": "Common raven",
+  "tip": true,
+  "group": "Dinosaurs and birds",
+  "status": "living",
+  "ott": 140425,
+  "pbdb": "133788",
+  "placement": {
+   "supported": [
+    "Neognathae:OP",
+    "Aves:OP",
+    "Paraves:P",
+    "Coelurosauria:OP",
+    "Theropoda:OP",
+    "Saurischia:O",
+    "Dinosauria:OP",
+    "Archosauria:OP",
+    "Sauropsida:OP",
+    "Amniota:OP",
+    "Tetrapoda:OP",
+    "Sarcopterygii:OP",
+    "Gnathostomata:OP",
+    "Vertebrata:OP",
+    "Chordata:OP",
+    "Deuterostomia:OP",
+    "Bilateria:OP",
+    "Metazoa:OP",
+    "Holozoa:O",
+    "Opisthokonta:OP",
+    "Eukaryota:O"
+   ],
+   "unsupported": [
+    "Neoaves",
+    "Avialae"
+   ]
+  }
+ }
+]

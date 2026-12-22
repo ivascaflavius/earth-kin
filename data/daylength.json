@@ -1,0 +1,102 @@
+{
+ "unit": "hours",
+ "note": "Methods disagree. Show the points with their errors. ages in Ma.",
+ "points": [
+  {
+   "age": 0,
+   "hours": 24.0,
+   "err": 0,
+   "method": "today",
+   "src": null
+  },
+  {
+   "age": 70,
+   "hours": 23.5,
+   "err": null,
+   "method": "daily layers in a fossil shell, 372 days a year",
+   "src": "agu-2020"
+  },
+  {
+   "age": 650,
+   "hours": 20.94,
+   "err": null,
+   "method": "cyclostratigraphy model",
+   "src": "cyclo650-2024"
+  },
+  {
+   "age": 650,
+   "hours": 21.9,
+   "err": 0.4,
+   "method": "tidal layers, Elatina; dated 640 Ma in the text and 650 Ma in the table of the paper read",
+   "src": "daher-2021"
+  },
+  {
+   "age": 755,
+   "hours": 18.9,
+   "err": 1,
+   "method": "tidal layers, Big Cottonwood; interpretation disputed",
+   "src": "daher-2021"
+  },
+  {
+   "age": 1100,
+   "hours": 18.9,
+   "err": 0.4,
+   "method": "cyclostratigraphy, Nanfen",
+   "src": "cyclo-meso-2024"
+  },
+  {
+   "age": 1215,
+   "hours": 18.86,
+   "err": 0.17,
+   "method": "cyclostratigraphy, Yemahe",
+   "src": "cyclo-meso-2024"
+  },
+  {
+   "age": 1480,
+   "hours": 18.12,
+   "err": 0.19,
+   "method": "cyclostratigraphy, Wumishan",
+   "src": "cyclo-meso-2024"
+  },
+  {
+   "age": 1634,
+   "hours": 17.82,
+   "err": 0.15,
+   "method": "cyclostratigraphy, Chuanlinggou",
+   "src": "cyclo-meso-2024"
+  },
+  {
+   "age": 2449,
+   "hours": 18.8,
+   "err": 1.1,
+   "method": "banded iron layers, Weeli Wolli",
+   "src": "daher-2021"
+  },
+  {
+   "age": 2460,
+   "hours": 16.9,
+   "err": 0.2,
+   "method": "cyclostratigraphy, Joffre",
+   "src": "bif-2022"
+  }
+ ],
+ "model": {
+  "from": 2200,
+  "to": 600,
+  "hours": 19.5,
+  "src": "thermal-tide-2023",
+  "note": "Most likely model: day length stuck near 19.5 hours"
+ },
+ "unverified": [
+  {
+   "age": 400,
+   "hours": 22,
+   "why": "no readable source found"
+  },
+  {
+   "age": "1000-2000",
+   "hours": 19,
+   "why": "Mitchell & Kirscher 2023: its page needs idp.nature.com, which is blocked"
+  }
+ ]
+}

@@ -1,0 +1,2677 @@
+{
+ "source": "ics-chart",
+ "version": "2026-06",
+ "units": [
+  {
+   "id": "Precambrian",
+   "name": "Precambrian",
+   "rank": "Super-Eon",
+   "ranks": [
+    "Super-Eon"
+   ],
+   "start": 4567.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 538.8,
+   "endMargin": 0.6,
+   "colour": "#F74370",
+   "parent": null
+  },
+  {
+   "id": "Hadean",
+   "name": "Hadean",
+   "rank": "Eon",
+   "ranks": [
+    "Eon"
+   ],
+   "start": 4567.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 4031.0,
+   "endMargin": 3.0,
+   "colour": "#AE027E",
+   "parent": "Precambrian"
+  },
+  {
+   "id": "Archean",
+   "name": "Archean",
+   "rank": "Eon",
+   "ranks": [
+    "Eon"
+   ],
+   "start": 4031.0,
+   "startMargin": 3.0,
+   "startNote": null,
+   "end": 2500.0,
+   "endMargin": null,
+   "colour": "#F0047F",
+   "parent": "Precambrian"
+  },
+  {
+   "id": "Eoarchean",
+   "name": "Eoarchean",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 4031.0,
+   "startMargin": 3.0,
+   "startNote": null,
+   "end": 3600.0,
+   "endMargin": null,
+   "colour": "#DA037F",
+   "parent": "Archean"
+  },
+  {
+   "id": "Paleoarchean",
+   "name": "Paleoarchean",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 3600.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 3200.0,
+   "endMargin": null,
+   "colour": "#F4449F",
+   "parent": "Archean"
+  },
+  {
+   "id": "Mesoarchean",
+   "name": "Mesoarchean",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 3200.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2800.0,
+   "endMargin": null,
+   "colour": "#F768A9",
+   "parent": "Archean"
+  },
+  {
+   "id": "Neoarchean",
+   "name": "Neoarchean",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 2800.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2500.0,
+   "endMargin": null,
+   "colour": "#F99BC1",
+   "parent": "Archean"
+  },
+  {
+   "id": "Proterozoic",
+   "name": "Proterozoic",
+   "rank": "Eon",
+   "ranks": [
+    "Eon"
+   ],
+   "start": 2500.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 538.8,
+   "endMargin": 0.6,
+   "colour": "#F73563",
+   "parent": "Precambrian"
+  },
+  {
+   "id": "Paleoproterozoic",
+   "name": "Paleoproterozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 2500.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1600.0,
+   "endMargin": null,
+   "colour": "#F74370",
+   "parent": "Proterozoic"
+  },
+  {
+   "id": "Siderian",
+   "name": "Siderian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 2500.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2300.0,
+   "endMargin": null,
+   "colour": "#F74F7C",
+   "parent": "Paleoproterozoic"
+  },
+  {
+   "id": "Rhyacian",
+   "name": "Rhyacian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 2300.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2050.0,
+   "endMargin": null,
+   "colour": "#F75B89",
+   "parent": "Paleoproterozoic"
+  },
+  {
+   "id": "Orosirian",
+   "name": "Orosirian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 2050.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1800.0,
+   "endMargin": null,
+   "colour": "#F76898",
+   "parent": "Paleoproterozoic"
+  },
+  {
+   "id": "Statherian",
+   "name": "Statherian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 1800.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1600.0,
+   "endMargin": null,
+   "colour": "#F875A7",
+   "parent": "Paleoproterozoic"
+  },
+  {
+   "id": "Mesoproterozoic",
+   "name": "Mesoproterozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 1600.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1000.0,
+   "endMargin": null,
+   "colour": "#FDB462",
+   "parent": "Proterozoic"
+  },
+  {
+   "id": "Calymmian",
+   "name": "Calymmian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 1600.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1400.0,
+   "endMargin": null,
+   "colour": "#FDC07A",
+   "parent": "Mesoproterozoic"
+  },
+  {
+   "id": "Ectasian",
+   "name": "Ectasian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 1400.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1200.0,
+   "endMargin": null,
+   "colour": "#FDCC8A",
+   "parent": "Mesoproterozoic"
+  },
+  {
+   "id": "Stenian",
+   "name": "Stenian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 1200.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1000.0,
+   "endMargin": null,
+   "colour": "#FED99A",
+   "parent": "Mesoproterozoic"
+  },
+  {
+   "id": "Neoproterozoic",
+   "name": "Neoproterozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 1000.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 538.8,
+   "endMargin": 0.6,
+   "colour": "#FEB342",
+   "parent": "Proterozoic"
+  },
+  {
+   "id": "Tonian",
+   "name": "Tonian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 1000.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 720.0,
+   "endMargin": null,
+   "colour": "#FEBF4E",
+   "parent": "Neoproterozoic"
+  },
+  {
+   "id": "Cryogenian",
+   "name": "Cryogenian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 720.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 635.0,
+   "endMargin": null,
+   "colour": "#FECC5C",
+   "parent": "Neoproterozoic"
+  },
+  {
+   "id": "Ediacaran",
+   "name": "Ediacaran",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 635.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 538.8,
+   "endMargin": 0.6,
+   "colour": "#FED96A",
+   "parent": "Neoproterozoic"
+  },
+  {
+   "id": "Phanerozoic",
+   "name": "Phanerozoic",
+   "rank": "Eon",
+   "ranks": [
+    "Eon"
+   ],
+   "start": 538.8,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 0.0,
+   "endMargin": null,
+   "colour": "#9AD9DD",
+   "parent": null
+  },
+  {
+   "id": "Paleozoic",
+   "name": "Paleozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 538.8,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 251.902,
+   "endMargin": 0.024,
+   "colour": "#99C08D",
+   "parent": "Phanerozoic"
+  },
+  {
+   "id": "Cambrian",
+   "name": "Cambrian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 538.8,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 486.85,
+   "endMargin": 1.5,
+   "colour": "#7FA056",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "Terreneuvian",
+   "name": "Terreneuvian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 538.8,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 521.0,
+   "endMargin": null,
+   "colour": "#8CB06C",
+   "parent": "Cambrian"
+  },
+  {
+   "id": "Fortunian",
+   "name": "Fortunian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 538.8,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 529.0,
+   "endMargin": null,
+   "colour": "#99B575",
+   "parent": "Terreneuvian"
+  },
+  {
+   "id": "CambrianStage2",
+   "name": "Stage 2",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 529.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 521.0,
+   "endMargin": null,
+   "colour": "#A6BA80",
+   "parent": "Terreneuvian"
+  },
+  {
+   "id": "CambrianSeries2",
+   "name": "Series 2",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 521.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 506.5,
+   "endMargin": null,
+   "colour": "#99C078",
+   "parent": "Cambrian"
+  },
+  {
+   "id": "CambrianStage3",
+   "name": "Stage 3",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 521.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 514.5,
+   "endMargin": null,
+   "colour": "#A6C583",
+   "parent": "CambrianSeries2"
+  },
+  {
+   "id": "CambrianStage4",
+   "name": "Stage 4",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 514.5,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 506.5,
+   "endMargin": null,
+   "colour": "#B3CA8E",
+   "parent": "CambrianSeries2"
+  },
+  {
+   "id": "Miaolingian",
+   "name": "Miaolingian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 506.5,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 497.0,
+   "endMargin": null,
+   "colour": "#A6CF86",
+   "parent": "Cambrian"
+  },
+  {
+   "id": "Wuliuan",
+   "name": "Wuliuan",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 506.5,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 504.5,
+   "endMargin": null,
+   "colour": "#B3D492",
+   "parent": "Miaolingian"
+  },
+  {
+   "id": "Drumian",
+   "name": "Drumian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 504.5,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 500.5,
+   "endMargin": null,
+   "colour": "#BFD99D",
+   "parent": "Miaolingian"
+  },
+  {
+   "id": "Guzhangian",
+   "name": "Guzhangian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 500.5,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 497.0,
+   "endMargin": null,
+   "colour": "#CCDFAA",
+   "parent": "Miaolingian"
+  },
+  {
+   "id": "Furongian",
+   "name": "Furongian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 497.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 486.85,
+   "endMargin": 1.5,
+   "colour": "#B3E095",
+   "parent": "Cambrian"
+  },
+  {
+   "id": "Paibian",
+   "name": "Paibian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 497.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 494.2,
+   "endMargin": null,
+   "colour": "#CCEBAE",
+   "parent": "Furongian"
+  },
+  {
+   "id": "Jiangshanian",
+   "name": "Jiangshanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 494.2,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 491.0,
+   "endMargin": null,
+   "colour": "#D9F0BB",
+   "parent": "Furongian"
+  },
+  {
+   "id": "CambrianStage10",
+   "name": "Stage 10",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 491.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 486.85,
+   "endMargin": 1.5,
+   "colour": "#E6F5C9",
+   "parent": "Furongian"
+  },
+  {
+   "id": "Ordovician",
+   "name": "Ordovician",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 486.85,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 443.1,
+   "endMargin": 1.0,
+   "colour": "#009270",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "LowerOrdovician",
+   "name": "Lower Ordovician",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 486.85,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 471.3,
+   "endMargin": 1.4,
+   "colour": "#1A9D6F",
+   "parent": "Ordovician"
+  },
+  {
+   "id": "Tremadocian",
+   "name": "Tremadocian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 486.85,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 477.1,
+   "endMargin": 1.2,
+   "colour": "#33A97E",
+   "parent": "LowerOrdovician"
+  },
+  {
+   "id": "Floian",
+   "name": "Floian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 477.1,
+   "startMargin": 1.2,
+   "startNote": null,
+   "end": 471.3,
+   "endMargin": 1.4,
+   "colour": "#41B087",
+   "parent": "LowerOrdovician"
+  },
+  {
+   "id": "MiddleOrdovician",
+   "name": "Middle Ordovician",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 471.3,
+   "startMargin": 1.4,
+   "startNote": null,
+   "end": 458.2,
+   "endMargin": 0.7,
+   "colour": "#4DB47E",
+   "parent": "Ordovician"
+  },
+  {
+   "id": "Dapingian",
+   "name": "Dapingian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 471.3,
+   "startMargin": 1.4,
+   "startNote": null,
+   "end": 469.4,
+   "endMargin": 0.9,
+   "colour": "#66C092",
+   "parent": "MiddleOrdovician"
+  },
+  {
+   "id": "Darriwilian",
+   "name": "Darriwilian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 469.4,
+   "startMargin": 0.9,
+   "startNote": null,
+   "end": 458.2,
+   "endMargin": 0.7,
+   "colour": "#74C69C",
+   "parent": "MiddleOrdovician"
+  },
+  {
+   "id": "UpperOrdovician",
+   "name": "Upper Ordovician",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 458.2,
+   "startMargin": 0.7,
+   "startNote": null,
+   "end": 443.1,
+   "endMargin": 1.0,
+   "colour": "#7FCA93",
+   "parent": "Ordovician"
+  },
+  {
+   "id": "Sandbian",
+   "name": "Sandbian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 458.2,
+   "startMargin": 0.7,
+   "startNote": null,
+   "end": 452.8,
+   "endMargin": 0.7,
+   "colour": "#8CD094",
+   "parent": "UpperOrdovician"
+  },
+  {
+   "id": "Katian",
+   "name": "Katian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 452.8,
+   "startMargin": 0.7,
+   "startNote": null,
+   "end": 445.2,
+   "endMargin": 0.9,
+   "colour": "#99D69F",
+   "parent": "UpperOrdovician"
+  },
+  {
+   "id": "Hirnantian",
+   "name": "Hirnantian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 445.2,
+   "startMargin": 0.9,
+   "startNote": null,
+   "end": 443.1,
+   "endMargin": 1.0,
+   "colour": "#A6DBAB",
+   "parent": "UpperOrdovician"
+  },
+  {
+   "id": "Silurian",
+   "name": "Silurian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 443.1,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 419.62,
+   "endMargin": 1.36,
+   "colour": "#B3E1B6",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "Llandovery",
+   "name": "Llandovery",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 443.1,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 432.9,
+   "endMargin": 1.2,
+   "colour": "#99D7B3",
+   "parent": "Silurian"
+  },
+  {
+   "id": "Rhuddanian",
+   "name": "Rhuddanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 443.1,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 440.5,
+   "endMargin": 1.0,
+   "colour": "#A6DCB5",
+   "parent": "Llandovery"
+  },
+  {
+   "id": "Aeronian",
+   "name": "Aeronian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 440.5,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 438.6,
+   "endMargin": 1.0,
+   "colour": "#B3E1C2",
+   "parent": "Llandovery"
+  },
+  {
+   "id": "Telychian",
+   "name": "Telychian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 438.6,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 432.9,
+   "endMargin": 1.2,
+   "colour": "#BFE6CF",
+   "parent": "Llandovery"
+  },
+  {
+   "id": "Wenlock",
+   "name": "Wenlock",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 432.9,
+   "startMargin": 1.2,
+   "startNote": null,
+   "end": 426.7,
+   "endMargin": 1.5,
+   "colour": "#B3E1C2",
+   "parent": "Silurian"
+  },
+  {
+   "id": "Sheinwoodian",
+   "name": "Sheinwoodian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 432.9,
+   "startMargin": 1.2,
+   "startNote": null,
+   "end": 430.6,
+   "endMargin": 1.3,
+   "colour": "#BFE6C3",
+   "parent": "Wenlock"
+  },
+  {
+   "id": "Homerian",
+   "name": "Homerian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 430.6,
+   "startMargin": 1.3,
+   "startNote": null,
+   "end": 426.7,
+   "endMargin": 1.5,
+   "colour": "#CCEBD1",
+   "parent": "Wenlock"
+  },
+  {
+   "id": "Ludlow",
+   "name": "Ludlow",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 426.7,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 419.62,
+   "endMargin": 1.36,
+   "colour": "#BFE6CF",
+   "parent": "Silurian"
+  },
+  {
+   "id": "Gorstian",
+   "name": "Gorstian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 426.7,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 425.0,
+   "endMargin": 1.5,
+   "colour": "#CCECDD",
+   "parent": "Ludlow"
+  },
+  {
+   "id": "Ludfordian",
+   "name": "Ludfordian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 425.0,
+   "startMargin": 1.5,
+   "startNote": null,
+   "end": 422.7,
+   "endMargin": 1.6,
+   "colour": "#D9F0DF",
+   "parent": "Ludlow"
+  },
+  {
+   "id": "Pridoli",
+   "name": "Pridoli",
+   "rank": "Epoch",
+   "ranks": [
+    "Age",
+    "Epoch"
+   ],
+   "start": 422.7,
+   "startMargin": 1.6,
+   "startNote": null,
+   "end": 419.62,
+   "endMargin": 1.36,
+   "colour": "#E6F5E1",
+   "parent": "Silurian"
+  },
+  {
+   "id": "Devonian",
+   "name": "Devonian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 419.62,
+   "startMargin": 1.36,
+   "startNote": null,
+   "end": 358.86,
+   "endMargin": 0.19,
+   "colour": "#CB8C37",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "LowerDevonian",
+   "name": "Lower Devonian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 419.62,
+   "startMargin": 1.36,
+   "startNote": null,
+   "end": 393.47,
+   "endMargin": 0.99,
+   "colour": "#E5AC4D",
+   "parent": "Devonian"
+  },
+  {
+   "id": "Lochkovian",
+   "name": "Lochkovian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 419.62,
+   "startMargin": 1.36,
+   "startNote": null,
+   "end": 413.02,
+   "endMargin": 1.91,
+   "colour": "#E5B75A",
+   "parent": "LowerDevonian"
+  },
+  {
+   "id": "Pragian",
+   "name": "Pragian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 413.02,
+   "startMargin": 1.91,
+   "startNote": null,
+   "end": 410.62,
+   "endMargin": 1.95,
+   "colour": "#E5C468",
+   "parent": "LowerDevonian"
+  },
+  {
+   "id": "Emsian",
+   "name": "Emsian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 410.62,
+   "startMargin": 1.95,
+   "startNote": null,
+   "end": 393.47,
+   "endMargin": 0.99,
+   "colour": "#E5D075",
+   "parent": "LowerDevonian"
+  },
+  {
+   "id": "MiddleDevonian",
+   "name": "Middle Devonian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 393.47,
+   "startMargin": 0.99,
+   "startNote": null,
+   "end": 382.31,
+   "endMargin": 1.36,
+   "colour": "#F1C868",
+   "parent": "Devonian"
+  },
+  {
+   "id": "Eifelian",
+   "name": "Eifelian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 393.47,
+   "startMargin": 0.99,
+   "startNote": null,
+   "end": 387.95,
+   "endMargin": 1.04,
+   "colour": "#F1D576",
+   "parent": "MiddleDevonian"
+  },
+  {
+   "id": "Givetian",
+   "name": "Givetian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 387.95,
+   "startMargin": 1.04,
+   "startNote": null,
+   "end": 382.31,
+   "endMargin": 1.36,
+   "colour": "#F1E185",
+   "parent": "MiddleDevonian"
+  },
+  {
+   "id": "UpperDevonian",
+   "name": "Upper Devonian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 382.31,
+   "startMargin": 1.36,
+   "startNote": null,
+   "end": 358.86,
+   "endMargin": 0.19,
+   "colour": "#F1E19D",
+   "parent": "Devonian"
+  },
+  {
+   "id": "Frasnian",
+   "name": "Frasnian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 382.31,
+   "startMargin": 1.36,
+   "startNote": null,
+   "end": 372.15,
+   "endMargin": 0.46,
+   "colour": "#F2EDAD",
+   "parent": "UpperDevonian"
+  },
+  {
+   "id": "Famennian",
+   "name": "Famennian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 372.15,
+   "startMargin": 0.46,
+   "startNote": null,
+   "end": 358.86,
+   "endMargin": 0.19,
+   "colour": "#F2EDB3",
+   "parent": "UpperDevonian"
+  },
+  {
+   "id": "Carboniferous",
+   "name": "Carboniferous",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 358.86,
+   "startMargin": 0.19,
+   "startNote": null,
+   "end": 298.9,
+   "endMargin": 0.15,
+   "colour": "#67A599",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "Mississippian",
+   "name": "Mississippian",
+   "rank": "Sub-Period",
+   "ranks": [
+    "Sub-Period"
+   ],
+   "start": 358.86,
+   "startMargin": 0.19,
+   "startNote": null,
+   "end": 323.4,
+   "endMargin": 0.4,
+   "colour": "#678F66",
+   "parent": "Carboniferous"
+  },
+  {
+   "id": "Tournaisian",
+   "name": "Tournaisian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 358.86,
+   "startMargin": 0.19,
+   "startNote": null,
+   "end": 346.7,
+   "endMargin": 0.4,
+   "colour": "#8CB06C",
+   "parent": "LowerMississippian"
+  },
+  {
+   "id": "LowerMississippian",
+   "name": "Lower Mississippian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 358.86,
+   "startMargin": 0.19,
+   "startNote": null,
+   "end": 346.7,
+   "endMargin": 0.4,
+   "colour": "#80AB6C",
+   "parent": "Mississippian"
+  },
+  {
+   "id": "Visean",
+   "name": "Visean",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 346.7,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 330.3,
+   "endMargin": 0.4,
+   "colour": "#A6B96C",
+   "parent": "MiddleMississippian"
+  },
+  {
+   "id": "MiddleMississippian",
+   "name": "Middle Mississippian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 346.7,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 330.3,
+   "endMargin": 0.4,
+   "colour": "#99B46C",
+   "parent": "Mississippian"
+  },
+  {
+   "id": "Serpukhovian",
+   "name": "Serpukhovian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 330.3,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 323.4,
+   "endMargin": 0.4,
+   "colour": "#BFC26B",
+   "parent": "UpperMississippian"
+  },
+  {
+   "id": "UpperMississippian",
+   "name": "Upper Mississippian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 330.3,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 323.4,
+   "endMargin": 0.4,
+   "colour": "#B3BE6C",
+   "parent": "Mississippian"
+  },
+  {
+   "id": "Pennsylvanian",
+   "name": "Pennsylvanian",
+   "rank": "Sub-Period",
+   "ranks": [
+    "Sub-Period"
+   ],
+   "start": 323.4,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 298.9,
+   "endMargin": 0.15,
+   "colour": "#7EBCC6",
+   "parent": "Carboniferous"
+  },
+  {
+   "id": "Bashkirian",
+   "name": "Bashkirian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 323.4,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 315.2,
+   "endMargin": 0.2,
+   "colour": "#99C2B5",
+   "parent": "LowerPennsylvanian"
+  },
+  {
+   "id": "LowerPennsylvanian",
+   "name": "Lower Pennsylvanian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 323.4,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 315.2,
+   "endMargin": 0.2,
+   "colour": "#8CBEB4",
+   "parent": "Pennsylvanian"
+  },
+  {
+   "id": "Moscovian",
+   "name": "Moscovian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 315.2,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 307.0,
+   "endMargin": 0.1,
+   "colour": "#B3CBB9",
+   "parent": "MiddlePennsylvanian"
+  },
+  {
+   "id": "MiddlePennsylvanian",
+   "name": "Middle Pennsylvanian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 315.2,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 307.0,
+   "endMargin": 0.1,
+   "colour": "#A6C7B7",
+   "parent": "Pennsylvanian"
+  },
+  {
+   "id": "UpperPennsylvanian",
+   "name": "Upper Pennsylvanian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 307.0,
+   "startMargin": 0.1,
+   "startNote": null,
+   "end": 298.9,
+   "endMargin": 0.15,
+   "colour": "#BFD0BA",
+   "parent": "Pennsylvanian"
+  },
+  {
+   "id": "Kasimovian",
+   "name": "Kasimovian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 307.0,
+   "startMargin": 0.1,
+   "startNote": null,
+   "end": 303.7,
+   "endMargin": 0.1,
+   "colour": "#BFD0C5",
+   "parent": "UpperPennsylvanian"
+  },
+  {
+   "id": "Gzhelian",
+   "name": "Gzhelian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 303.7,
+   "startMargin": 0.1,
+   "startNote": null,
+   "end": 298.9,
+   "endMargin": 0.15,
+   "colour": "#CCD4C7",
+   "parent": "UpperPennsylvanian"
+  },
+  {
+   "id": "Permian",
+   "name": "Permian",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 298.9,
+   "startMargin": 0.15,
+   "startNote": null,
+   "end": 251.902,
+   "endMargin": 0.024,
+   "colour": "#F04028",
+   "parent": "Paleozoic"
+  },
+  {
+   "id": "Cisuralian",
+   "name": "Cisuralian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 298.9,
+   "startMargin": 0.15,
+   "startNote": null,
+   "end": 274.4,
+   "endMargin": 0.4,
+   "colour": "#EF5845",
+   "parent": "Permian"
+  },
+  {
+   "id": "Asselian",
+   "name": "Asselian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 298.9,
+   "startMargin": 0.15,
+   "startNote": null,
+   "end": 293.52,
+   "endMargin": 0.17,
+   "colour": "#E36350",
+   "parent": "Cisuralian"
+  },
+  {
+   "id": "Sakmarian",
+   "name": "Sakmarian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 293.52,
+   "startMargin": 0.17,
+   "startNote": null,
+   "end": 290.1,
+   "endMargin": 0.26,
+   "colour": "#E36F5C",
+   "parent": "Cisuralian"
+  },
+  {
+   "id": "Artinskian",
+   "name": "Artinskian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 290.1,
+   "startMargin": 0.26,
+   "startNote": null,
+   "end": 283.3,
+   "endMargin": 0.4,
+   "colour": "#E37B68",
+   "parent": "Cisuralian"
+  },
+  {
+   "id": "Kungurian",
+   "name": "Kungurian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 283.3,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 274.4,
+   "endMargin": 0.4,
+   "colour": "#E38776",
+   "parent": "Cisuralian"
+  },
+  {
+   "id": "Guadalupian",
+   "name": "Guadalupian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 274.4,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 259.857,
+   "endMargin": 0.084,
+   "colour": "#FB745C",
+   "parent": "Permian"
+  },
+  {
+   "id": "Roadian",
+   "name": "Roadian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 274.4,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 266.9,
+   "endMargin": 0.4,
+   "colour": "#FB8069",
+   "parent": "Guadalupian"
+  },
+  {
+   "id": "Wordian",
+   "name": "Wordian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 266.9,
+   "startMargin": 0.4,
+   "startNote": null,
+   "end": 264.28,
+   "endMargin": 0.16,
+   "colour": "#FB8D76",
+   "parent": "Guadalupian"
+  },
+  {
+   "id": "Capitanian",
+   "name": "Capitanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 264.28,
+   "startMargin": 0.16,
+   "startNote": null,
+   "end": 259.857,
+   "endMargin": 0.084,
+   "colour": "#FB9A85",
+   "parent": "Guadalupian"
+  },
+  {
+   "id": "Lopingian",
+   "name": "Lopingian",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 259.857,
+   "startMargin": 0.084,
+   "startNote": null,
+   "end": 251.902,
+   "endMargin": 0.024,
+   "colour": "#FBA794",
+   "parent": "Permian"
+  },
+  {
+   "id": "Wuchiapingian",
+   "name": "Wuchiapingian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 259.857,
+   "startMargin": 0.084,
+   "startNote": null,
+   "end": 254.14,
+   "endMargin": 0.07,
+   "colour": "#FCB4A2",
+   "parent": "Lopingian"
+  },
+  {
+   "id": "Changhsingian",
+   "name": "Changhsingian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 254.14,
+   "startMargin": 0.07,
+   "startNote": null,
+   "end": 251.902,
+   "endMargin": 0.024,
+   "colour": "#FCC0B2",
+   "parent": "Lopingian"
+  },
+  {
+   "id": "Mesozoic",
+   "name": "Mesozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 251.902,
+   "startMargin": 0.024,
+   "startNote": null,
+   "end": 66.0,
+   "endMargin": null,
+   "colour": "#67C5CA",
+   "parent": "Phanerozoic"
+  },
+  {
+   "id": "Triassic",
+   "name": "Triassic",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 251.902,
+   "startMargin": 0.024,
+   "startNote": null,
+   "end": 201.4,
+   "endMargin": 0.2,
+   "colour": "#812B92",
+   "parent": "Mesozoic"
+  },
+  {
+   "id": "LowerTriassic",
+   "name": "Lower Triassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 251.902,
+   "startMargin": 0.024,
+   "startNote": null,
+   "end": 247.0,
+   "endMargin": null,
+   "colour": "#983999",
+   "parent": "Triassic"
+  },
+  {
+   "id": "Induan",
+   "name": "Induan",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 251.902,
+   "startMargin": 0.024,
+   "startNote": null,
+   "end": 250.8,
+   "endMargin": null,
+   "colour": "#A4469F",
+   "parent": "LowerTriassic"
+  },
+  {
+   "id": "Olenekian",
+   "name": "Olenekian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 250.8,
+   "startMargin": null,
+   "startNote": null,
+   "end": 247.0,
+   "endMargin": null,
+   "colour": "#B051A5",
+   "parent": "LowerTriassic"
+  },
+  {
+   "id": "MiddleTriassic",
+   "name": "Middle Triassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 247.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 237.0,
+   "endMargin": null,
+   "colour": "#B168B1",
+   "parent": "Triassic"
+  },
+  {
+   "id": "Anisian",
+   "name": "Anisian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 247.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 241.464,
+   "endMargin": 0.28,
+   "colour": "#BC75B7",
+   "parent": "MiddleTriassic"
+  },
+  {
+   "id": "Ladinian",
+   "name": "Ladinian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 241.464,
+   "startMargin": 0.28,
+   "startNote": null,
+   "end": 237.0,
+   "endMargin": null,
+   "colour": "#C983BF",
+   "parent": "MiddleTriassic"
+  },
+  {
+   "id": "UpperTriassic",
+   "name": "Upper Triassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 237.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 201.4,
+   "endMargin": 0.2,
+   "colour": "#BD8CC3",
+   "parent": "Triassic"
+  },
+  {
+   "id": "Carnian",
+   "name": "Carnian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 237.0,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 227.3,
+   "endMargin": null,
+   "colour": "#C99BCB",
+   "parent": "UpperTriassic"
+  },
+  {
+   "id": "Norian",
+   "name": "Norian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 227.3,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 205.7,
+   "endMargin": null,
+   "colour": "#D6AAD3",
+   "parent": "UpperTriassic"
+  },
+  {
+   "id": "Rhaetian",
+   "name": "Rhaetian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 205.7,
+   "startMargin": null,
+   "startNote": "uncertain",
+   "end": 201.4,
+   "endMargin": 0.2,
+   "colour": "#E3B9DB",
+   "parent": "UpperTriassic"
+  },
+  {
+   "id": "Jurassic",
+   "name": "Jurassic",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 201.4,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 143.1,
+   "endMargin": 0.6,
+   "colour": "#34B2C9",
+   "parent": "Mesozoic"
+  },
+  {
+   "id": "LowerJurassic",
+   "name": "Lower Jurassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 201.4,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 174.7,
+   "endMargin": 0.8,
+   "colour": "#42AED0",
+   "parent": "Jurassic"
+  },
+  {
+   "id": "Hettangian",
+   "name": "Hettangian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 201.4,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 199.5,
+   "endMargin": 0.3,
+   "colour": "#4EB3D3",
+   "parent": "LowerJurassic"
+  },
+  {
+   "id": "Sinemurian",
+   "name": "Sinemurian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 199.5,
+   "startMargin": 0.3,
+   "startNote": null,
+   "end": 192.9,
+   "endMargin": 0.3,
+   "colour": "#67BCD8",
+   "parent": "LowerJurassic"
+  },
+  {
+   "id": "Pliensbachian",
+   "name": "Pliensbachian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 192.9,
+   "startMargin": 0.3,
+   "startNote": null,
+   "end": 184.2,
+   "endMargin": 0.3,
+   "colour": "#80C5DD",
+   "parent": "LowerJurassic"
+  },
+  {
+   "id": "Toarcian",
+   "name": "Toarcian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 184.2,
+   "startMargin": 0.3,
+   "startNote": null,
+   "end": 174.7,
+   "endMargin": 0.8,
+   "colour": "#99CEE3",
+   "parent": "LowerJurassic"
+  },
+  {
+   "id": "MiddleJurassic",
+   "name": "Middle Jurassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 174.7,
+   "startMargin": 0.8,
+   "startNote": null,
+   "end": 161.5,
+   "endMargin": 1.0,
+   "colour": "#80CFD8",
+   "parent": "Jurassic"
+  },
+  {
+   "id": "Aalenian",
+   "name": "Aalenian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 174.7,
+   "startMargin": 0.8,
+   "startNote": null,
+   "end": 170.9,
+   "endMargin": 0.8,
+   "colour": "#9AD9DD",
+   "parent": "MiddleJurassic"
+  },
+  {
+   "id": "Bajocian",
+   "name": "Bajocian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 170.9,
+   "startMargin": 0.8,
+   "startNote": null,
+   "end": 168.2,
+   "endMargin": 1.2,
+   "colour": "#A6DDE0",
+   "parent": "MiddleJurassic"
+  },
+  {
+   "id": "Bathonian",
+   "name": "Bathonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 168.2,
+   "startMargin": 1.2,
+   "startNote": null,
+   "end": 165.3,
+   "endMargin": 1.1,
+   "colour": "#B3E2E3",
+   "parent": "MiddleJurassic"
+  },
+  {
+   "id": "Callovian",
+   "name": "Callovian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 165.3,
+   "startMargin": 1.1,
+   "startNote": null,
+   "end": 161.5,
+   "endMargin": 1.0,
+   "colour": "#BFE7E5",
+   "parent": "MiddleJurassic"
+  },
+  {
+   "id": "UpperJurassic",
+   "name": "Upper Jurassic",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 161.5,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 143.1,
+   "endMargin": 0.6,
+   "colour": "#B3E3EE",
+   "parent": "Jurassic"
+  },
+  {
+   "id": "Oxfordian",
+   "name": "Oxfordian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 161.5,
+   "startMargin": 1.0,
+   "startNote": null,
+   "end": 154.8,
+   "endMargin": 0.8,
+   "colour": "#BFE7F1",
+   "parent": "UpperJurassic"
+  },
+  {
+   "id": "Kimmeridgian",
+   "name": "Kimmeridgian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 154.8,
+   "startMargin": 0.8,
+   "startNote": null,
+   "end": 149.2,
+   "endMargin": 0.7,
+   "colour": "#CCECF4",
+   "parent": "UpperJurassic"
+  },
+  {
+   "id": "Tithonian",
+   "name": "Tithonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 149.2,
+   "startMargin": 0.7,
+   "startNote": null,
+   "end": 143.1,
+   "endMargin": 0.6,
+   "colour": "#D9F1F7",
+   "parent": "UpperJurassic"
+  },
+  {
+   "id": "Cretaceous",
+   "name": "Cretaceous",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 143.1,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 66.0,
+   "endMargin": null,
+   "colour": "#7FC64E",
+   "parent": "Mesozoic"
+  },
+  {
+   "id": "LowerCretaceous",
+   "name": "Lower Cretaceous",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 143.1,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 100.5,
+   "endMargin": 0.1,
+   "colour": "#8CCD57",
+   "parent": "Cretaceous"
+  },
+  {
+   "id": "Berriasian",
+   "name": "Berriasian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 143.1,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 137.05,
+   "endMargin": 0.2,
+   "colour": "#8CCD60",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "Valanginian",
+   "name": "Valanginian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 137.05,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 132.6,
+   "endMargin": 0.6,
+   "colour": "#99D36A",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "Hauterivian",
+   "name": "Hauterivian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 132.6,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 125.77,
+   "endMargin": null,
+   "colour": "#A6D975",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "Barremian",
+   "name": "Barremian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 125.77,
+   "startMargin": null,
+   "startNote": null,
+   "end": 121.4,
+   "endMargin": 0.6,
+   "colour": "#B3DF7F",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "Aptian",
+   "name": "Aptian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 121.4,
+   "startMargin": 0.6,
+   "startNote": null,
+   "end": 113.2,
+   "endMargin": 0.3,
+   "colour": "#BFE48A",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "Albian",
+   "name": "Albian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 113.2,
+   "startMargin": 0.3,
+   "startNote": null,
+   "end": 100.5,
+   "endMargin": 0.1,
+   "colour": "#CCEA97",
+   "parent": "LowerCretaceous"
+  },
+  {
+   "id": "UpperCretaceous",
+   "name": "Upper Cretaceous",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 100.5,
+   "startMargin": 0.1,
+   "startNote": null,
+   "end": 66.0,
+   "endMargin": null,
+   "colour": "#A6D84A",
+   "parent": "Cretaceous"
+  },
+  {
+   "id": "Cenomanian",
+   "name": "Cenomanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 100.5,
+   "startMargin": 0.1,
+   "startNote": null,
+   "end": 93.9,
+   "endMargin": 0.2,
+   "colour": "#B3DE53",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Turonian",
+   "name": "Turonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 93.9,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 89.8,
+   "endMargin": 0.3,
+   "colour": "#BFE35D",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Coniacian",
+   "name": "Coniacian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 89.8,
+   "startMargin": 0.3,
+   "startNote": null,
+   "end": 85.7,
+   "endMargin": 0.2,
+   "colour": "#CCE968",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Santonian",
+   "name": "Santonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 85.7,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 83.6,
+   "endMargin": 0.2,
+   "colour": "#D9EF74",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Campanian",
+   "name": "Campanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 83.6,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 72.2,
+   "endMargin": 0.2,
+   "colour": "#E6F47F",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Maastrichtian",
+   "name": "Maastrichtian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 72.2,
+   "startMargin": 0.2,
+   "startNote": null,
+   "end": 66.0,
+   "endMargin": null,
+   "colour": "#F2FA8C",
+   "parent": "UpperCretaceous"
+  },
+  {
+   "id": "Cenozoic",
+   "name": "Cenozoic",
+   "rank": "Era",
+   "ranks": [
+    "Era"
+   ],
+   "start": 66.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0,
+   "endMargin": null,
+   "colour": "#F2F91D",
+   "parent": "Phanerozoic"
+  },
+  {
+   "id": "Paleogene",
+   "name": "Paleogene",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 66.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 23.04,
+   "endMargin": null,
+   "colour": "#FD9A52",
+   "parent": "Cenozoic"
+  },
+  {
+   "id": "Paleocene",
+   "name": "Paleocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 66.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 56.0,
+   "endMargin": null,
+   "colour": "#FDA75F",
+   "parent": "Paleogene"
+  },
+  {
+   "id": "Danian",
+   "name": "Danian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 66.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 61.66,
+   "endMargin": null,
+   "colour": "#FDB462",
+   "parent": "Paleocene"
+  },
+  {
+   "id": "Selandian",
+   "name": "Selandian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 61.66,
+   "startMargin": null,
+   "startNote": null,
+   "end": 59.24,
+   "endMargin": null,
+   "colour": "#FEBF65",
+   "parent": "Paleocene"
+  },
+  {
+   "id": "Thanetian",
+   "name": "Thanetian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 59.24,
+   "startMargin": null,
+   "startNote": null,
+   "end": 56.0,
+   "endMargin": null,
+   "colour": "#FDBF6F",
+   "parent": "Paleocene"
+  },
+  {
+   "id": "Eocene",
+   "name": "Eocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 56.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 33.9,
+   "endMargin": null,
+   "colour": "#FDB46C",
+   "parent": "Paleogene"
+  },
+  {
+   "id": "Ypresian",
+   "name": "Ypresian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 56.0,
+   "startMargin": null,
+   "startNote": null,
+   "end": 48.07,
+   "endMargin": null,
+   "colour": "#FCA773",
+   "parent": "Eocene"
+  },
+  {
+   "id": "Lutetian",
+   "name": "Lutetian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 48.07,
+   "startMargin": null,
+   "startNote": null,
+   "end": 41.03,
+   "endMargin": null,
+   "colour": "#FDB482",
+   "parent": "Eocene"
+  },
+  {
+   "id": "Bartonian",
+   "name": "Bartonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 41.03,
+   "startMargin": null,
+   "startNote": null,
+   "end": 37.71,
+   "endMargin": null,
+   "colour": "#FDC091",
+   "parent": "Eocene"
+  },
+  {
+   "id": "Priabonian",
+   "name": "Priabonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 37.71,
+   "startMargin": null,
+   "startNote": null,
+   "end": 33.9,
+   "endMargin": null,
+   "colour": "#FDCDA1",
+   "parent": "Eocene"
+  },
+  {
+   "id": "Oligocene",
+   "name": "Oligocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 33.9,
+   "startMargin": null,
+   "startNote": null,
+   "end": 23.04,
+   "endMargin": null,
+   "colour": "#FEC07A",
+   "parent": "Paleogene"
+  },
+  {
+   "id": "Rupelian",
+   "name": "Rupelian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 33.9,
+   "startMargin": null,
+   "startNote": null,
+   "end": 27.3,
+   "endMargin": null,
+   "colour": "#FED99A",
+   "parent": "Oligocene"
+  },
+  {
+   "id": "Chattian",
+   "name": "Chattian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 27.3,
+   "startMargin": null,
+   "startNote": null,
+   "end": 23.04,
+   "endMargin": null,
+   "colour": "#FEE6AA",
+   "parent": "Oligocene"
+  },
+  {
+   "id": "Neogene",
+   "name": "Neogene",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 23.04,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2.58,
+   "endMargin": null,
+   "colour": "#FFE619",
+   "parent": "Cenozoic"
+  },
+  {
+   "id": "Miocene",
+   "name": "Miocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 23.04,
+   "startMargin": null,
+   "startNote": null,
+   "end": 5.333,
+   "endMargin": null,
+   "colour": "#FFFF00",
+   "parent": "Neogene"
+  },
+  {
+   "id": "Aquitanian",
+   "name": "Aquitanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 23.03,
+   "startMargin": null,
+   "startNote": null,
+   "end": 20.45,
+   "endMargin": null,
+   "colour": "#FFFF33",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Burdigalian",
+   "name": "Burdigalian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 20.45,
+   "startMargin": null,
+   "startNote": null,
+   "end": 15.98,
+   "endMargin": null,
+   "colour": "#FFFF41",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Langhian",
+   "name": "Langhian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 15.98,
+   "startMargin": null,
+   "startNote": null,
+   "end": 13.82,
+   "endMargin": null,
+   "colour": "#FFFF4D",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Serravallian",
+   "name": "Serravallian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 13.82,
+   "startMargin": null,
+   "startNote": null,
+   "end": 11.63,
+   "endMargin": null,
+   "colour": "#FFFF59",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Tortonian",
+   "name": "Tortonian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 11.63,
+   "startMargin": null,
+   "startNote": null,
+   "end": 7.246,
+   "endMargin": null,
+   "colour": "#FFFF66",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Messinian",
+   "name": "Messinian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 7.246,
+   "startMargin": null,
+   "startNote": null,
+   "end": 5.333,
+   "endMargin": null,
+   "colour": "#FFFF73",
+   "parent": "Miocene"
+  },
+  {
+   "id": "Pliocene",
+   "name": "Pliocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 5.333,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2.58,
+   "endMargin": null,
+   "colour": "#FFFF99",
+   "parent": "Neogene"
+  },
+  {
+   "id": "Zanclean",
+   "name": "Zanclean",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 5.333,
+   "startMargin": null,
+   "startNote": null,
+   "end": 3.6,
+   "endMargin": null,
+   "colour": "#FFFFB3",
+   "parent": "Pliocene"
+  },
+  {
+   "id": "Piacenzian",
+   "name": "Piacenzian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 3.6,
+   "startMargin": null,
+   "startNote": null,
+   "end": 2.58,
+   "endMargin": null,
+   "colour": "#FFFFBF",
+   "parent": "Pliocene"
+  },
+  {
+   "id": "Quaternary",
+   "name": "Quaternary",
+   "rank": "Period",
+   "ranks": [
+    "Period"
+   ],
+   "start": 2.58,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0,
+   "endMargin": null,
+   "colour": "#F9F97F",
+   "parent": "Cenozoic"
+  },
+  {
+   "id": "Pleistocene",
+   "name": "Pleistocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 2.58,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0117,
+   "endMargin": null,
+   "colour": "#FFEFAF",
+   "parent": "Quaternary"
+  },
+  {
+   "id": "Gelasian",
+   "name": "Gelasian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 2.58,
+   "startMargin": null,
+   "startNote": null,
+   "end": 1.8,
+   "endMargin": null,
+   "colour": "#FFEDB3",
+   "parent": "Pleistocene"
+  },
+  {
+   "id": "Calabrian",
+   "name": "Calabrian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 1.8,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.774,
+   "endMargin": null,
+   "colour": "#FFF2BA",
+   "parent": "Pleistocene"
+  },
+  {
+   "id": "Chibanian",
+   "name": "Chibanian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 0.774,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.129,
+   "endMargin": null,
+   "colour": "#FFF2C7",
+   "parent": "Pleistocene"
+  },
+  {
+   "id": "UpperPleistocene",
+   "name": "Upper Pleistocene",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 0.129,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0117,
+   "endMargin": null,
+   "colour": "#FFF2D3",
+   "parent": "Pleistocene"
+  },
+  {
+   "id": "Holocene",
+   "name": "Holocene",
+   "rank": "Epoch",
+   "ranks": [
+    "Epoch"
+   ],
+   "start": 0.0117,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0,
+   "endMargin": null,
+   "colour": "#FEEBD2",
+   "parent": "Quaternary"
+  },
+  {
+   "id": "Greenlandian",
+   "name": "Greenlandian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 0.0117,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0082,
+   "endMargin": null,
+   "colour": "#FEECDB",
+   "parent": "Holocene"
+  },
+  {
+   "id": "Northgrippian",
+   "name": "Northgrippian",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 0.0082,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0042,
+   "endMargin": null,
+   "colour": "#FDECE4",
+   "parent": "Holocene"
+  },
+  {
+   "id": "Meghalayan",
+   "name": "Meghalayan",
+   "rank": "Age",
+   "ranks": [
+    "Age"
+   ],
+   "start": 0.0042,
+   "startMargin": null,
+   "startNote": null,
+   "end": 0.0,
+   "endMargin": null,
+   "colour": "#FDEDEC",
+   "parent": "Holocene"
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+[
+ {
+  "id": "ics-chart",
+  "cite": "International Commission on Stratigraphy. International Chronostratigraphic Chart, version 2026-06.",
+  "url": "https://github.com/i-c-stratigraphy/chart",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "judd-2024",
+  "cite": "Judd et al. (2024). PhanDA: Phanerozoic temperature and CO2.",
+  "url": "https://github.com/EJJudd/PhanDA",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "merdith-2021",
+  "cite": "Merdith et al. (2021). Extending full-plate tectonic models into deep time: linking the Neoproterozoic and the Phanerozoic.",
+  "url": "https://doi.org/10.5281/zenodo.13635864",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "pbdb",
+  "cite": "The Paleobiology Database.",
+  "url": "https://paleobiodb.org",
+  "licence": "CC BY 4.0 (announced at https://creativecommons.org/2013/12/19/paleobiology-database-now-cc-by/)",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "open-tree",
+  "cite": "Open Tree of Life, taxonomy ott3.7draft3, synthetic tree opentree16.1.",
+  "url": "https://tree.opentreeoflife.org",
+  "licence": "Partly CC0, the rest released without a licence statement",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "phylopic",
+  "cite": "PhyloPic, build 564.",
+  "url": "https://www.phylopic.org",
+  "licence": "Per image; see silhouettes.json",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wikipedia-coords",
+  "cite": "Coordinates from English Wikipedia articles.",
+  "url": "https://en.wikipedia.org",
+  "licence": "CC BY-SA 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "irisarri-2017",
+  "cite": "Irisarri et al. (2017). Phylotranscriptomic consolidation of the jawed vertebrate timetree (data).",
+  "url": "https://zenodo.org/records/4931312",
+  "licence": "CC0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "betts-2018",
+  "cite": "Betts et al. (2018). Integrated genomic and fossil evidence illuminates life's early evolution and eukaryote origin. Nature Ecology & Evolution 2, 1556-1562.",
+  "url": "https://doi.org/10.1038/s41559-018-0644-x",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "morris-2018",
+  "cite": "Morris et al. (2018). The timescale of early land plant evolution. PNAS.",
+  "url": "https://doi.org/10.1073/pnas.1719588115",
+  "licence": "facts cited (article CC BY-NC-ND)",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "dosreis-2015",
+  "cite": "dos Reis et al. (2015). Uncertainty in the timing of origin of animals and the limits of precision in molecular timescales. Current Biology 25, 2939-2950.",
+  "url": "https://doi.org/10.1016/j.cub.2015.09.066",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "garnica-2016",
+  "cite": "Divergence times and phylogenetic patterns of Sebacinales (2016). PLOS ONE.",
+  "url": "https://doi.org/10.1371/journal.pone.0149531",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "stanley-2016",
+  "cite": "Stanley (2016). Estimates of the magnitudes of major marine mass extinctions in earth history. PNAS 113, E6325-E6334.",
+  "url": "https://doi.org/10.1073/pnas.1613094113",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "barnosky-2011",
+  "cite": "Barnosky et al. (2011). Has the Earth's sixth mass extinction already arrived? Nature 471, 51-57. Table 1.",
+  "url": "https://ib.berkeley.edu/labs/barnosky/Barnosky%20et%20al%20Sixth%20Extinction%20Nature.pdf",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "agu-2020",
+  "cite": "American Geophysical Union (2020). Ancient shell shows days were half-hour shorter 70 million years ago. Press release on de Winter et al.",
+  "url": "https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "benton-2015",
+  "cite": "Benton et al. (2015). Constraints on the timescale of animal evolutionary history. Palaeontologia Electronica 18.1.1FC.",
+  "url": "https://palaeo-electronica.org/content/fc-1",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "mahendrarajah-2023",
+  "cite": "ATP synthase evolution on a cross-braced dated tree of life (2023). Nature Communications.",
+  "url": "https://doi.org/10.1038/s41467-023-42924-w",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "kay-2026",
+  "cite": "Dated gene duplications elucidate the evolutionary assembly of eukaryotes (2026). Nature.",
+  "url": "https://doi.org/10.1038/s41586-025-09808-z",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "amoebozoa-2025",
+  "cite": "Amoebozoan testate amoebae illuminate the diversity of heterotrophs and the complexity of ecosystems throughout geological time (2025). PNAS.",
+  "url": "https://doi.org/10.1073/pnas.2319628121",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "fungi-2025",
+  "cite": "A timetree of Fungi dated with fossils and horizontal gene transfers (2025). Nature Ecology & Evolution.",
+  "url": "https://doi.org/10.1038/s41559-025-02851-z",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wang-2016",
+  "cite": "Fossil record of stem groups employed in evaluating the chronogram of insects (2016). Scientific Reports.",
+  "url": "https://doi.org/10.1038/srep38939",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "tanner-2017",
+  "cite": "Molecular clocks indicate turnover and diversification of modern coleoid cephalopods during the Mesozoic Marine Revolution (2017). Proceedings of the Royal Society B.",
+  "url": "https://doi.org/10.1098/rspb.2016.2818",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "therapsid-2026",
+  "cite": "Rethinking therapsid phylogeny through Bayesian and cladistic approaches (2026). Scientific Reports.",
+  "url": "https://doi.org/10.1038/s41598-026-38195-2",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "rohland-2007",
+  "cite": "Proboscidean mitogenomics: chronology and mode of elephant evolution using mastodon as outgroup (2007). PLOS Biology.",
+  "url": "https://doi.org/10.1371/journal.pbio.0050207",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "morocco-2026",
+  "cite": "Early hominins from Morocco basal to the Homo sapiens lineage (2026). Nature.",
+  "url": "https://doi.org/10.1038/s41586-025-09914-y",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "foley-2023",
+  "cite": "A genomic timescale for placental mammal evolution (2023). Science.",
+  "url": "https://doi.org/10.1126/science.abl8189",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "mcgowen-2020",
+  "cite": "Phylogenomic resolution of the cetacean tree of life using target sequence capture (2019). Systematic Biology.",
+  "url": "https://doi.org/10.1093/sysbio/syz068",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "jones-2013",
+  "cite": "Integration of molecules and new fossils supports a Triassic origin for Lepidosauria (2013). BMC Evolutionary Biology.",
+  "url": "https://doi.org/10.1186/1471-2148-13-208",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "evo-squamates-2025",
+  "cite": "Evolutionary rate incongruences in squamates reveal contrasting patterns of evolutionary novelties and innovation (2025). Systematic Biology.",
+  "url": "https://doi.org/10.1093/sysbio/syaf067",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "lloyd-2016",
+  "cite": "Lloyd et al. (2016). Probabilistic divergence time estimation without branch lengths (paper and data). Biology Letters.",
+  "url": "https://zenodo.org/records/4943750",
+  "licence": "CC0 (data)",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "zhang-wang-2019",
+  "cite": "Bayesian tip dating reveals heterogeneous morphological clocks in Mesozoic birds (2019). Royal Society Open Science.",
+  "url": "https://doi.org/10.1098/rsos.182062",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "stiller-2024",
+  "cite": "Complexity of avian evolution revealed by family-level genomes (2024). Nature.",
+  "url": "https://doi.org/10.1038/s41586-024-07323-1",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "carlisle-2024",
+  "cite": "Ediacaran origin and Ediacaran-Cambrian diversification of Metazoa (2024). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.adp7161",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "mounier-2019",
+  "cite": "Deciphering African late middle Pleistocene hominin diversity and the origin of our species (2019). Nature Communications.",
+  "url": "https://doi.org/10.1038/s41467-019-11213-w",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "neanderthal-2025",
+  "cite": "Semicircular canals shed light on bottleneck events in the evolution of the Neanderthal clade (2025). Nature Communications.",
+  "url": "https://doi.org/10.1038/s41467-025-56155-8",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bottner-2024",
+  "cite": "Böttner et al. (2024). Extreme erosion and bulking in a giant submarine gravity flow.",
+  "url": "https://doi.org/10.1126/sciadv.adp2584",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "strullu-2023",
+  "cite": "Strullu-Derrien et al. (2023). A fungal plant pathogen discovered in the Devonian Rhynie Chert.",
+  "url": "https://doi.org/10.1038/s41467-023-43276-1",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "prevec-2022",
+  "cite": "Prevec et al. (2022). South African Lagerstätte reveals middle Permian Gondwanan lakeshore ecosystem in exquisite detail.",
+  "url": "https://doi.org/10.1038/s42003-022-04132-y",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "fielding-2019",
+  "cite": "Fielding et al. (2019). Age and pattern of the southern high-latitude continental end-Permian extinction constrained by multiproxy analysis.",
+  "url": "https://doi.org/10.1038/s41467-018-07934-z",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "ferrer-2023",
+  "cite": "Ferrer et al. (2023). Geographical and life-history traits associated with low and high species richness across angiosperm families.",
+  "url": "https://doi.org/10.3389/fpls.2023.1276727",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "dinan-2023",
+  "cite": "Dinan et al. (2023). The Distribution of Phytoecdysteroids among Terrestrial Vascular Plants: A Comparison of Two Databases and Discussion of the Implications for Plant/Insect Interactions and Plant Protection.",
+  "url": "https://doi.org/10.3390/plants12040776",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "zeng-2014",
+  "cite": "Zeng et al. (2014). Resolution of deep angiosperm phylogeny using conserved nuclear genes and estimates of early divergence times.",
+  "url": "https://doi.org/10.1038/ncomms5956",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "kremer-2020",
+  "cite": "Kremer et al. (2020). Oaks: an evolutionary success story.",
+  "url": "https://doi.org/10.1111/nph.16274",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "shinzato-2020",
+  "cite": "Shinzato et al. (2020). Eighteen Coral Genomes Reveal the Evolutionary Origin of Acropora Strategies to Accommodate Environmental Changes.",
+  "url": "https://doi.org/10.1093/molbev/msaa216",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "pates-2022",
+  "cite": "Pates et al. (2022). New opabiniid diversifies the weirdest wonders of the euarthropod stem group.",
+  "url": "https://doi.org/10.1098/rspb.2021.2093",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "lamsdell-2020",
+  "cite": "Lamsdell et al. (2020). The phylogeny and systematics of Xiphosura.",
+  "url": "https://doi.org/10.7717/peerj.10431",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "alqarni-2011",
+  "cite": "Alqarni et al. (2011). The indigenous honey bees of Saudi Arabia (Hymenoptera, Apidae, Apis mellifera jemenitica Ruttner): Their natural history and role in beekeeping.",
+  "url": "https://doi.org/10.3897/zookeys.134.1677",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "tihelka-2022",
+  "cite": "Tihelka et al. (2022). Was There a Cambrian Explosion on Land? The Case of Arthropod Terrestrialization.",
+  "url": "https://doi.org/10.3390/biology11101516",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "li-2021",
+  "cite": "Li et al. (2021). Genome sequences reveal global dispersal routes and suggest convergent genetic adaptations in seahorse evolution.",
+  "url": "https://doi.org/10.1038/s41467-021-21379-x",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "doeland-2019",
+  "cite": "Doeland et al. (2019). Tooth replacement in early sarcopterygians.",
+  "url": "https://doi.org/10.1098/rsos.191173",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "lemberg-2021",
+  "cite": "Lemberg et al. (2021). The feeding system of Tiktaalik roseae: an intermediate between suction feeding and biting.",
+  "url": "https://doi.org/10.1073/pnas.2016421118",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "estefa-2021",
+  "cite": "Estefa et al. (2021). New light shed on the early evolution of limb-bone growth plate and bone marrow.",
+  "url": "https://doi.org/10.7554/eLife.51581",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "strong-2025",
+  "cite": "Strong et al. (2025). Digital volumetric modeling reveals unique body plan experimentation in the Devonian tetrapod Ichthyostega.",
+  "url": "https://doi.org/10.1016/j.isci.2025.112486",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bino-2019",
+  "cite": "Bino et al. (2019). The platypus: evolutionary history, biology, and an uncertain future.",
+  "url": "https://doi.org/10.1093/jmammal/gyz058",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "ekstrom-2025",
+  "cite": "Ekström et al. (2025). Correlates of Vocal Tract Evolution in Late Pliocene and Pleistocene Hominins.",
+  "url": "https://doi.org/10.1007/s12110-025-09487-9",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "cirilli-2022",
+  "cite": "Cirilli et al. (2022). Evolution of the Family Equidae, Subfamily Equinae, in North, Central and South America, Eurasia and Africa during the Plio-Pleistocene.",
+  "url": "https://doi.org/10.3390/biology11091258",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "vigne-2016",
+  "cite": "Vigne et al. (2016). Earliest “Domestic” Cats in China Identified as Leopard Cat (Prionailurus bengalensis).",
+  "url": "https://doi.org/10.1371/journal.pone.0147295",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "pozzi-2015",
+  "cite": "Pozzi et al. (2015). Primate phylogenetic relationships and divergence dates inferred from complete mitochondrial genomes.",
+  "url": "https://doi.org/10.1016/j.ympev.2014.02.023",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "nery-2013",
+  "cite": "Nery et al. (2013). How to Make a Dolphin: Molecular Signature of Positive Selection in Cetacean Genome.",
+  "url": "https://doi.org/10.1371/journal.pone.0065491",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "gaudry-2017",
+  "cite": "Gaudry et al. (2017). Inactivation of thermogenic UCP1 as a historical contingency in multiple placental mammal clades.",
+  "url": "https://doi.org/10.1126/sciadv.1602878",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wolf-2025",
+  "cite": "Wolf et al. (2025). Ocean‐Wide Conservation Genomics of Blue Whales Suggest New Northern Hemisphere Subspecies.",
+  "url": "https://doi.org/10.1111/mec.17619",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "hand-2015",
+  "cite": "Hand et al. (2015). Miocene Fossils Reveal Ancient Roots for New Zealand’s Endemic Mystacina (Chiroptera) and Its Rainforest Habitat.",
+  "url": "https://doi.org/10.1371/journal.pone.0128871",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "hocknull-2009",
+  "cite": "Hocknull et al. (2009). Dragon's Paradise Lost: Palaeobiogeography, Evolution and Extinction of the Largest-Ever Terrestrial Lizards (Varanidae).",
+  "url": "https://doi.org/10.1371/journal.pone.0007241",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "rio-2021",
+  "cite": "Rio et al. (2021). Phylogenetic analysis of a new morphological dataset elucidates the evolutionary history of Crocodylia and resolves the long-standing gharial problem.",
+  "url": "https://doi.org/10.7717/peerj.12094",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "delfino-2020",
+  "cite": "Delfino et al. (2020). Old African fossils provide new evidence for the origin of the American crocodiles.",
+  "url": "https://doi.org/10.1038/s41598-020-68482-5",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "roberts-2026",
+  "cite": "Roberts et al. (2026). High precision CA-ID-TIMS U-Pb zircon age for the “Dueling Dinosaurs” locality, with implications for regional correlation, basal age and duration of the Hell Creek Formation, Montana.",
+  "url": "https://doi.org/10.1371/journal.pone.0328861",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wakabayashi-2025",
+  "cite": "Wakabayashi et al. (2025). Photon-Counting Detector CT Scan of Dinosaur Fossils: Initial Experience.",
+  "url": "https://doi.org/10.3390/jimaging11060180",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "dalman-2023",
+  "cite": "Dalman et al. (2023). A giant tyrannosaur from the Campanian–Maastrichtian of southern North America and the evolution of tyrannosaurid gigantism.",
+  "url": "https://doi.org/10.1038/s41598-023-47011-0",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "gates-2021",
+  "cite": "Gates et al. (2021). Description and rediagnosis of the crested hadrosaurid (Ornithopoda) dinosaur Parasaurolophus cyrtocristatus on the basis of new cranial remains.",
+  "url": "https://doi.org/10.7717/peerj.10669",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "scarpetta-2024",
+  "cite": "Scarpetta et al. (2024). A Palaeogene stem crotaphytid (Aciprion formosum) and the phylogenetic affinities of early fossil pleurodontan iguanians.",
+  "url": "https://doi.org/10.1098/rsos.221139",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "angst-2017",
+  "cite": "Angst et al. (2017). Bone histology sheds new light on the ecology of the dodo (Raphus cucullatus, Aves, Columbiformes).",
+  "url": "https://doi.org/10.1038/s41598-017-08536-3",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bailes-2007",
+  "cite": "Bailes et al. (2007). Visual pigments in a living fossil, the Australian lungfish Neoceratodus forsteri.",
+  "url": "https://doi.org/10.1186/1471-2148-7-200",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "guo-2023",
+  "cite": "Guo et al. (2023). Paleoenvironments of Late Devonian tetrapods in China.",
+  "url": "https://doi.org/10.1038/s41598-023-47728-y",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "lu-2019",
+  "cite": "Lu et al. (2019). Geochemical Evidence of First Forestation in the Southernmost Euramerica from Upper Devonian (Famennian) Black Shales.",
+  "url": "https://doi.org/10.1038/s41598-019-43993-y",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "engelman-2024",
+  "cite": "Engelman (2024). Reconstructing Dunkleosteus terrelli (Placodermi: Arthrodira): A new look for an iconic Devonian predator. Palaeontologia Electronica.",
+  "url": "https://palaeo-electronica.org/content/2024/5307-dunkleosteus-reconstruction",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "pan-2022",
+  "cite": "Estimating bonobo and chimpanzee evolutionary history from nucleotide site patterns (2022). PNAS.",
+  "url": "https://doi.org/10.1073/pnas.2200858119",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "ledi-2026",
+  "cite": "New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia (2026). Nature.",
+  "url": "https://doi.org/10.1038/s41586-025-09390-4",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "chang-2017",
+  "cite": "The evolutionary and phylogeographic history of woolly mammoths (2017). Scientific Reports.",
+  "url": "https://doi.org/10.1038/srep44585",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "wrangel-2017",
+  "cite": "Mitogenome evolution in the last surviving woolly mammoth population (2017). Evolution Letters.",
+  "url": "https://doi.org/10.1002/evl3.33",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "dogs-2026",
+  "cite": "Genomic history of early dogs in Europe (2026). Nature.",
+  "url": "https://doi.org/10.1038/s41586-026-10112-7",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "dogs-anatolia-2026",
+  "cite": "Dogs were widely distributed across western Eurasia during the Palaeolithic (2026). Nature.",
+  "url": "https://doi.org/10.1038/s41586-026-10170-x",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "antar-2023",
+  "cite": "A diminutive new basilosaurid whale reveals the trajectory of the cetacean life histories during the Eocene (2023). Communications Biology.",
+  "url": "https://doi.org/10.1038/s42003-023-04986-w",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "whiteshark-2023",
+  "cite": "The deep past of the white shark, Carcharodon carcharias, in the Mediterranean Sea (2023). Life.",
+  "url": "https://doi.org/10.3390/life13102085",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "boessenecker-2019",
+  "cite": "The Early Pliocene extinction of the mega-toothed shark Otodus megalodon (2019). PeerJ.",
+  "url": "https://doi.org/10.7717/peerj.6088",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "pimiento-2014",
+  "cite": "When did Carcharocles megalodon become extinct? (2014). PLOS ONE.",
+  "url": "https://doi.org/10.1371/journal.pone.0111086",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "whitesea-2026",
+  "cite": "Discovery of White Sea assemblage fossils from Laurentia (2026). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.aed9916",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "taphonomy-2021",
+  "cite": "Experimental taphonomy of organelles and the fossil record of early eukaryote evolution (2021). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.abe9487",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "harper-2023",
+  "cite": "Late Ordovician mass extinction: Earth, fire and ice (2023). National Science Review.",
+  "url": "https://doi.org/10.1093/nsr/nwad319",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "krause-2018",
+  "cite": "Krause et al. (2018). Stepwise oxygenation of the Paleozoic atmosphere. Nature Communications.",
+  "url": "https://doi.org/10.1038/s41467-018-06383-y",
+  "licence": "CC BY 4.0",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "cyclo650-2024",
+  "cite": "A 650-Myr history of Earth's axial precession frequency and the evolution of the Earth-Moon system derived from cyclostratigraphy (2024). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.ado2412",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "cyclo-meso-2024",
+  "cite": "Earth-Moon dynamics from cyclostratigraphy reveals possible ocean tide resonance in the Mesoproterozoic era (2024). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.adn7674",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "daher-2021",
+  "cite": "Long-term Earth-Moon evolution with high-level orbit and ocean tide models (2021). JGR Planets.",
+  "url": "https://doi.org/10.1029/2021JE006875",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "bif-2022",
+  "cite": "Milankovitch cycles in banded iron formations constrain the Earth-Moon system 2.46 billion years ago (2022). PNAS.",
+  "url": "https://doi.org/10.1073/pnas.2117146119",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ },
+ {
+  "id": "thermal-tide-2023",
+  "cite": "Why the day is 24 hours long: the history of Earth's atmospheric thermal tide, composition, and mean temperature (2023). Science Advances.",
+  "url": "https://doi.org/10.1126/sciadv.add2499",
+  "licence": "facts cited",
+  "read": "2026-12-22"
+ }
+]

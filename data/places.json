@@ -1,0 +1,300 @@
+{
+ "default": "Timișoara",
+ "source": "wikipedia-coords",
+ "places": [
+  {
+   "name": "Athens",
+   "lon": 23.728,
+   "lat": 37.984,
+   "plate": 308,
+   "crustFrom": 319.0
+  },
+  {
+   "name": "Berlin",
+   "lon": 13.405,
+   "lat": 52.52,
+   "plate": 315,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Cairo",
+   "lon": 31.236,
+   "lat": 30.044,
+   "plate": 715,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Cape Town",
+   "lon": 18.424,
+   "lat": -33.925,
+   "plate": 77032,
+   "crustFrom": 500.0
+  },
+  {
+   "name": "Denver",
+   "lon": -104.99,
+   "lat": 39.74,
+   "plate": 101,
+   "crustFrom": 1900.0
+  },
+  {
+   "name": "Honolulu",
+   "lon": -157.85,
+   "lat": 21.3,
+   "plate": 901,
+   "crustFrom": 83.0
+  },
+  {
+   "name": "Jakarta",
+   "lon": 106.83,
+   "lat": -6.18,
+   "plate": 657,
+   "crustFrom": 250.0
+  },
+  {
+   "name": "London",
+   "lon": -0.128,
+   "lat": 51.507,
+   "plate": 315,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Los Angeles",
+   "lon": -118.25,
+   "lat": 34.05,
+   "plate": 101,
+   "crustFrom": 150.0
+  },
+  {
+   "name": "Mexico City",
+   "lon": -99.133,
+   "lat": 19.433,
+   "plate": 215,
+   "crustFrom": 410.0
+  },
+  {
+   "name": "Moscow",
+   "lon": 37.618,
+   "lat": 55.756,
+   "plate": 302,
+   "crustFrom": 3600.0
+  },
+  {
+   "name": "Mumbai",
+   "lon": 72.877,
+   "lat": 19.076,
+   "plate": 501,
+   "crustFrom": 2700.0
+  },
+  {
+   "name": "Nairobi",
+   "lon": 36.817,
+   "lat": -1.286,
+   "plate": 709,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Paris",
+   "lon": 2.352,
+   "lat": 48.857,
+   "plate": 305,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Perth",
+   "lon": 115.9,
+   "lat": -32,
+   "plate": 801,
+   "crustFrom": 3600.0
+  },
+  {
+   "name": "Rome",
+   "lon": 12.483,
+   "lat": 41.893,
+   "plate": 307,
+   "crustFrom": 319.0
+  },
+  {
+   "name": "Reykjavík",
+   "lon": -21.942,
+   "lat": 64.146,
+   "plate": 301,
+   "crustFrom": 0.0
+  },
+  {
+   "name": "Stockholm",
+   "lon": 18.069,
+   "lat": 59.329,
+   "plate": 302,
+   "crustFrom": 3600.0
+  },
+  {
+   "name": "Singapore",
+   "lon": 103.833,
+   "lat": 1.283,
+   "plate": 64701,
+   "crustFrom": 410.0
+  },
+  {
+   "name": "Sydney",
+   "lon": 151.21,
+   "lat": -33.868,
+   "plate": 801,
+   "crustFrom": 450.0
+  },
+  {
+   "name": "Tokyo",
+   "lon": 139.692,
+   "lat": 35.69,
+   "plate": 629,
+   "crustFrom": 250.0
+  },
+  {
+   "name": "Warsaw",
+   "lon": 21.011,
+   "lat": 52.23,
+   "plate": 302,
+   "crustFrom": 3600.0
+  },
+  {
+   "name": "Bucharest",
+   "lon": 26.104,
+   "lat": 44.432,
+   "plate": 319,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Delhi",
+   "lon": 77.23,
+   "lat": 28.61,
+   "plate": 501,
+   "crustFrom": 3300.0
+  },
+  {
+   "name": "Dakar",
+   "lon": -17.447,
+   "lat": 14.693,
+   "plate": 714,
+   "crustFrom": 154.3
+  },
+  {
+   "name": "Antananarivo",
+   "lon": 47.525,
+   "lat": -18.91,
+   "plate": 77021,
+   "crustFrom": 2900.0
+  },
+  {
+   "name": "Bangkok",
+   "lon": 100.494,
+   "lat": 13.752,
+   "plate": 60402,
+   "crustFrom": 410.0
+  },
+  {
+   "name": "Tehran",
+   "lon": 51.39,
+   "lat": 35.689,
+   "plate": 505,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Johannesburg",
+   "lon": 28.046,
+   "lat": -26.204,
+   "plate": 77030,
+   "crustFrom": 3600.0
+  },
+  {
+   "name": "Timișoara",
+   "lon": 21.23,
+   "lat": 45.76,
+   "plate": 337,
+   "crustFrom": 319.0
+  },
+  {
+   "name": "Lagos",
+   "lon": 3.394,
+   "lat": 6.456,
+   "plate": 760,
+   "crustFrom": 1000.0
+  },
+  {
+   "name": "Cluj-Napoca",
+   "lon": 23.583,
+   "lat": 46.767,
+   "plate": 337,
+   "crustFrom": 319.0
+  },
+  {
+   "name": "Bogotá",
+   "lon": -74.072,
+   "lat": 4.711,
+   "plate": 226,
+   "crustFrom": 170.0
+  },
+  {
+   "name": "Dubai",
+   "lon": 55.271,
+   "lat": 25.205,
+   "plate": 503,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Buenos Aires",
+   "lon": -58.381,
+   "lat": -34.604,
+   "plate": 22041,
+   "crustFrom": 1800.0
+  },
+  {
+   "name": "São Paulo",
+   "lon": -46.633,
+   "lat": -23.55,
+   "plate": 201,
+   "crustFrom": 520.0
+  },
+  {
+   "name": "New York City",
+   "lon": -74.006,
+   "lat": 40.713,
+   "plate": 101,
+   "crustFrom": 600.0
+  },
+  {
+   "name": "Istanbul",
+   "lon": 28.955,
+   "lat": 41.014,
+   "plate": 338,
+   "crustFrom": 319.0
+  },
+  {
+   "name": "Beijing",
+   "lon": 116.397,
+   "lat": 39.907,
+   "plate": 601,
+   "crustFrom": 2600.0
+  },
+  {
+   "name": "Auckland",
+   "lon": 174.765,
+   "lat": -36.849,
+   "plate": 806,
+   "crustFrom": 280.0
+  },
+  {
+   "name": "Seoul",
+   "lon": 126.99,
+   "lat": 37.56,
+   "plate": 601,
+   "crustFrom": 1000.0
+  },
+  {
+   "name": "Madrid",
+   "lon": -3.703,
+   "lat": 40.417,
+   "plate": 304,
+   "crustFrom": 600.0
+  }
+ ]
+}
