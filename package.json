@@ -1,0 +1,11 @@
+{
+  "name": "earth-kin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tree of life with a time machine.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/data.test.mjs && node tests/core.test.mjs && node tests/search.test.mjs && node tests/perf.test.mjs && node tests/globe.test.mjs && node tests/play.test.mjs"
+  }
+}

@@ -2,6 +2,8 @@
 
 A tree of life with a time machine. Meet your fellow earthlings, four billion years of them.
 
+### [▶ Open it now](https://ivascaflavius.github.io/earth-kin/)
+
 ![Earth Kin](img/share.png)
 
 150 species, living and extinct, on one tree. Drag time and the tree, the globe and the climate move together. No build step, no framework, no trackers, and no calls to other sites.
@@ -19,18 +21,14 @@ Useful addresses: `?t=66&id=triceratops&view=globe`, `?star=dimetrodon`, `?cousi
 ## Test it
 
 ```bash
-for t in data core search perf globe play; do node tests/$t.test.mjs || break; done
+npm test
 ```
 
 `node tests/browser.test.mjs` opens the site in Chromium and needs Playwright. It checks nine screen sizes, every page, touch gestures, links and offline use. Name a part to run only that: `layout`, `pages`, `touch`, `links` or `offline`.
 
 ## Deploy
 
-GitHub Pages, from the root of the branch you choose (Settings, Pages, "Deploy from a branch"). All paths are relative. Before you publish a change, rebuild the offline list, or returning visitors keep the old files:
-
-```bash
-python3 tools/build_offline.py
-```
+Every push to `main` runs the tests, then publishes to GitHub Pages if they pass (`.github/workflows/pages.yml`). Once per repository, set **Settings → Pages → Source** to **GitHub Actions**. It also rebuilds the offline list with `tools/build_offline.py`, so returning visitors get the new files. All paths are relative.
 
 The share image address in `index.html` is `https://ivascaflavius.github.io/earth-kin/`. Change it if the site lives elsewhere.
 
